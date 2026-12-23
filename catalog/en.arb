@@ -1,0 +1,12 @@
+{
+  "@@locale": "en",
+  "productName": "acasa",
+  "@productName": {
+    "description": "Name of the product. Never translate it."
+  },
+  "exampleFileCount": "{count, plural, one {# file} other {# files}}",
+  "@exampleFileCount": {
+    "description": "Test text that proves plural forms work. Not shown in any app.",
+    "placeholders": { "count": { "example": "20" } }
+  }
+}

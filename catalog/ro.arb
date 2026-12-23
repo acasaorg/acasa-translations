@@ -1,0 +1,13 @@
+{
+  "@@locale": "ro",
+  "productName": "acasa",
+  "@productName": {
+    "x-author": "ai",
+    "x-source": "42a6d1302bda"
+  },
+  "exampleFileCount": "{count, plural, one {# fișier} few {# fișiere} other {# de fișiere}}",
+  "@exampleFileCount": {
+    "x-author": "ai",
+    "x-source": "e60f4a210767"
+  }
+}

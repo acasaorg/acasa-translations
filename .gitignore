@@ -1,0 +1,6 @@
+/dist/
+node_modules/
+.env
+.env.*
+mise.local.toml
+.claude/settings.local.json

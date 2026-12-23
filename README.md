@@ -1,0 +1,39 @@
+# acasa translations
+
+Every text that acasa shows, in every language. One catalogue feeds the web interface now, and later the server's alerts and the phone apps, so the same sentence is translated once.
+
+> **In early development.** The catalogue holds only the product name and one test text. No app uses it yet, and only the output for the web interface exists.
+
+## Layout
+
+| Path | What it holds |
+| --- | --- |
+| [`catalog/en.arb`](catalog/en.arb) | The English source, with a note for translators on every text |
+| [`catalog/ro.arb`](catalog/ro.arb) | One file per language |
+| [`glossary.csv`](glossary.csv) | Fixed words, so that one thing always has one name |
+| [`style/ro.md`](style/ro.md) | How we write in Romanian |
+| [`tools/`](tools) | The checks, and the generator for the web interface |
+
+## Commands
+
+Install [mise](https://mise.jdx.dev), then:
+
+```bash
+mise install
+make check   # must pass before a pull request
+make web     # writes the web interface's files to dist/web
+```
+
+## Add a text or a language
+
+- [Add a text](docs/adding-a-text.md)
+- [Add a language](docs/adding-a-language.md)
+- [How the catalogue files work](docs/catalog-format.md)
+
+## Contributing
+
+Corrections from native speakers are the most useful help. Read the [contribution guide](https://github.com/acasaorg/.github/blob/main/CONTRIBUTING.md) first.
+
+## Licence
+
+[Apache-2.0](LICENSE)
