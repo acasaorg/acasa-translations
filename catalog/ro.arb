@@ -509,5 +509,20 @@
   "@errorNotFound": {
     "x-author": "ai",
     "x-source": "ebf9d1faf1e1"
+  },
+  "brokenTitle": "Pagina aceasta nu mai merge.",
+  "@brokenTitle": {
+    "x-author": "ai",
+    "x-source": "2ffc768d2c18"
+  },
+  "brokenText": "Poate că acasa a fost actualizată între timp. De obicei ajută să reîncarci pagina.",
+  "@brokenText": {
+    "x-author": "ai",
+    "x-source": "4936c3ee456a"
+  },
+  "loadAgain": "Reîncarcă",
+  "@loadAgain": {
+    "x-author": "ai",
+    "x-source": "d62bc4a3f39c"
   }
 }
