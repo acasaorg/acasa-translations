@@ -115,10 +115,10 @@
     "x-author": "ai",
     "x-source": "3136baec2c4c"
   },
-  "damagedText": "Rulează comanda aceasta pe server. Îți arată un cod de configurare nou. Folosește-l aici ca să alegi din nou o parolă de administrator:",
+  "damagedText": "Ai nevoie de un cod de configurare nou ca să alegi din nou o parolă de administrator. Comanda aceasta, rulată pe server, îți arată unul:",
   "@damagedText": {
     "x-author": "ai",
-    "x-source": "e606872ce8dd"
+    "x-source": "4ff5dc3fa3ad"
   },
   "homeFine": "E liniște acasă.",
   "@homeFine": {
@@ -284,5 +284,230 @@
   "@errorHostUnavailable": {
     "x-author": "ai",
     "x-source": "1398d395e520"
+  },
+  "navHome": "Acasă",
+  "@navHome": {
+    "x-author": "ai",
+    "x-source": "3a78695388b3"
+  },
+  "navPeople": "Persoane",
+  "@navPeople": {
+    "x-author": "ai",
+    "x-source": "7db20897053b"
+  },
+  "navAccount": "Contul meu",
+  "@navAccount": {
+    "x-author": "ai",
+    "x-source": "b53181a4d853"
+  },
+  "navLabel": "Pagini",
+  "@navLabel": {
+    "x-author": "ai",
+    "x-source": "9046da16aea9"
+  },
+  "find": "Caută",
+  "@find": {
+    "x-author": "ai",
+    "x-source": "822b2ae4542b"
+  },
+  "findPlaceholder": "Ce cauți?",
+  "@findPlaceholder": {
+    "x-author": "ai",
+    "x-source": "e3ad92be491a"
+  },
+  "findNothing": "Nu s-a găsit nimic.",
+  "@findNothing": {
+    "x-author": "ai",
+    "x-source": "eb1fa11281bc"
+  },
+  "findActions": "Acțiuni",
+  "@findActions": {
+    "x-author": "ai",
+    "x-source": "ff8059dc6752"
+  },
+  "done": "Gata",
+  "@done": {
+    "x-author": "ai",
+    "x-source": "11a6767d5674"
+  },
+  "save": "Salvează",
+  "@save": {
+    "x-author": "ai",
+    "x-source": "1509f561f241"
+  },
+  "remove": "Elimină",
+  "@remove": {
+    "x-author": "ai",
+    "x-source": "c3812fc4acb8"
+  },
+  "peopleIntro": "Fiecare are propriul nume și propria parolă.",
+  "@peopleIntro": {
+    "x-author": "ai",
+    "x-source": "803e2c8d73c6"
+  },
+  "roleAdmin": "Administrator",
+  "@roleAdmin": {
+    "x-author": "ai",
+    "x-source": "c1c224b03cd9"
+  },
+  "roleMember": "Membru",
+  "@roleMember": {
+    "x-author": "ai",
+    "x-source": "7c968fb71f50"
+  },
+  "peopleWaiting": "Încă nu și-a ales o parolă",
+  "@peopleWaiting": {
+    "x-author": "ai",
+    "x-source": "9af19ccb49a8"
+  },
+  "peopleYou": "Tu",
+  "@peopleYou": {
+    "x-author": "ai",
+    "x-source": "08b041935798"
+  },
+  "addPerson": "Adaugă pe cineva",
+  "@addPerson": {
+    "x-author": "ai",
+    "x-source": "66c9881facc6"
+  },
+  "addPersonText": "Va putea folosi aplicațiile, dar nu va administra serverul.",
+  "@addPersonText": {
+    "x-author": "ai",
+    "x-source": "7034d09722a7"
+  },
+  "add": "Adaugă",
+  "@add": {
+    "x-author": "ai",
+    "x-source": "9fd728c66c9a"
+  },
+  "passwordGive": "Parola pentru {name}",
+  "@passwordGive": {
+    "x-author": "ai",
+    "x-source": "7d69f5197172"
+  },
+  "passwordGiveText": "Funcționează 7 zile și doar pentru a-și alege propria parolă. Mai târziu nu o mai poți vedea.",
+  "@passwordGiveText": {
+    "x-author": "ai",
+    "x-source": "d5b1bea6fc1d"
+  },
+  "resetPerson": "Parolă nouă",
+  "@resetPerson": {
+    "x-author": "ai",
+    "x-source": "3dd9df4441fb"
+  },
+  "resetPersonTitle": "Faci o parolă nouă pentru {name}?",
+  "@resetPersonTitle": {
+    "x-author": "ai",
+    "x-source": "6bb3a5947c8e"
+  },
+  "resetPersonText": "Cea veche nu mai funcționează, iar toate dispozitivele acestei persoane sunt deconectate. Altceva nu se schimbă.",
+  "@resetPersonText": {
+    "x-author": "ai",
+    "x-source": "9efdc72ba5f6"
+  },
+  "resetPersonButton": "Fă o parolă nouă",
+  "@resetPersonButton": {
+    "x-author": "ai",
+    "x-source": "ef2d2f79335e"
+  },
+  "rename": "Schimbă numele",
+  "@rename": {
+    "x-author": "ai",
+    "x-source": "e17a84846798"
+  },
+  "renameText": "De acum, {name} se conectează cu numele nou.",
+  "@renameText": {
+    "x-author": "ai",
+    "x-source": "632b294b3413"
+  },
+  "removeTitle": "Elimini contul {name}?",
+  "@removeTitle": {
+    "x-author": "ai",
+    "x-source": "01c1f0250884"
+  },
+  "removeText": "Persoana aceasta nu se mai poate conecta, iar toate dispozitivele ei sunt deconectate. Nu poți anula acest lucru.",
+  "@removeText": {
+    "x-author": "ai",
+    "x-source": "a15ebf251f3a"
+  },
+  "devicesTitle": "Dispozitive conectate",
+  "@devicesTitle": {
+    "x-author": "ai",
+    "x-source": "a07510ca3870"
+  },
+  "deviceThis": "Acest dispozitiv",
+  "@deviceThis": {
+    "x-author": "ai",
+    "x-source": "d052579c6a31"
+  },
+  "deviceUsed": "Folosit ultima dată {ago}",
+  "@deviceUsed": {
+    "x-author": "ai",
+    "x-source": "55e27f3b759f"
+  },
+  "deviceName": "{browser} pe {system}",
+  "@deviceName": {
+    "x-author": "ai",
+    "x-source": "d5b8d0cb2c8f"
+  },
+  "deviceUnknown": "Dispozitiv necunoscut",
+  "@deviceUnknown": {
+    "x-author": "ai",
+    "x-source": "06c4a77e4b3e"
+  },
+  "passwordTitle": "Schimbă parola",
+  "@passwordTitle": {
+    "x-author": "ai",
+    "x-source": "3f9c991f63a9"
+  },
+  "passwordCurrentLabel": "Parola actuală",
+  "@passwordCurrentLabel": {
+    "x-author": "ai",
+    "x-source": "72ed2bd767ce"
+  },
+  "passwordChanged": "Parola a fost schimbată. Toate celelalte dispozitive au fost deconectate.",
+  "@passwordChanged": {
+    "x-author": "ai",
+    "x-source": "ec153e10c94c"
+  },
+  "lookTitle": "Aspect și limbă",
+  "@lookTitle": {
+    "x-author": "ai",
+    "x-source": "0b1d157a3870"
+  },
+  "themeLabel": "Culori",
+  "@themeLabel": {
+    "x-author": "ai",
+    "x-source": "88f20221cac1"
+  },
+  "themeAuto": "Ca pe acest dispozitiv",
+  "@themeAuto": {
+    "x-author": "ai",
+    "x-source": "5c9f52ff9bb4"
+  },
+  "themeLight": "Luminoase",
+  "@themeLight": {
+    "x-author": "ai",
+    "x-source": "dbcd5e7bb7a0"
+  },
+  "themeDark": "Întunecate",
+  "@themeDark": {
+    "x-author": "ai",
+    "x-source": "60acc53f13a5"
+  },
+  "languageLabel": "Limbă",
+  "@languageLabel": {
+    "x-author": "ai",
+    "x-source": "a4fe65264ef7"
+  },
+  "languageAuto": "Ca în acest browser",
+  "@languageAuto": {
+    "x-author": "ai",
+    "x-source": "c647a2a5d02b"
+  },
+  "errorNotFound": "Nu mai există. Poate a fost eliminat de altcineva.",
+  "@errorNotFound": {
+    "x-author": "ai",
+    "x-source": "ebf9d1faf1e1"
   }
 }

@@ -97,7 +97,7 @@
   "@damagedTitle": {
     "description": "Title when the server can't read who its admins are."
   },
-  "damagedText": "Run this command on the server. It shows a new setup code. Use the code here to choose an admin password again:",
+  "damagedText": "You need a new setup code to choose an admin password again. This command on the server shows one:",
   "@damagedText": {
     "description": "Explains damagedTitle. The command follows below, in its own line."
   },
@@ -270,5 +270,218 @@
   "errorHostUnavailable": "One part of the server isn't running, so this doesn't work right now. Restarting the server usually helps.",
   "@errorHostUnavailable": {
     "description": "When the program with root rights doesn't answer."
+  },
+  "navHome": "Home",
+  "@navHome": {
+    "description": "Link to the home page."
+  },
+  "navPeople": "People",
+  "@navPeople": {
+    "description": "Link to the page with everybody who uses the server, and its title. Only for admins."
+  },
+  "navAccount": "My account",
+  "@navAccount": {
+    "description": "Link to the page about oneself, and its title."
+  },
+  "navLabel": "Pages",
+  "@navLabel": {
+    "description": "Name of the navigation for screen readers, and heading above pages in the search."
+  },
+  "find": "Find",
+  "@find": {
+    "description": "Button that opens the search."
+  },
+  "findPlaceholder": "What are you looking for?",
+  "@findPlaceholder": {
+    "description": "Inside the empty search field."
+  },
+  "findNothing": "Nothing found.",
+  "@findNothing": {
+    "description": "In the search, when nothing matches."
+  },
+  "findActions": "Actions",
+  "@findActions": {
+    "description": "Heading above things to do in the search."
+  },
+  "done": "Done",
+  "@done": {
+    "description": "Button that closes a dialog after reading it."
+  },
+  "save": "Save",
+  "@save": {
+    "description": "Button that saves a change."
+  },
+  "remove": "Remove",
+  "@remove": {
+    "description": "Button that removes a person from the server."
+  },
+  "peopleIntro": "Everybody has their own name and password.",
+  "@peopleIntro": {
+    "description": "Below the title of the people page."
+  },
+  "roleAdmin": "Admin",
+  "@roleAdmin": {
+    "description": "What a person may do: everything."
+  },
+  "roleMember": "Member",
+  "@roleMember": {
+    "description": "What a person may do: use the apps, but not manage the server."
+  },
+  "peopleWaiting": "Hasn't chosen a password yet",
+  "@peopleWaiting": {
+    "description": "Beside a person who still has the password that an admin made."
+  },
+  "peopleYou": "You",
+  "@peopleYou": {
+    "description": "Beside oneself in the list of people."
+  },
+  "addPerson": "Add somebody",
+  "@addPerson": {
+    "description": "Button that opens the dialog for a new person, and its title."
+  },
+  "addPersonText": "They can use the apps, but not manage the server.",
+  "@addPersonText": {
+    "description": "In the dialog for a new person."
+  },
+  "add": "Add",
+  "@add": {
+    "description": "Button that adds the new person."
+  },
+  "passwordGive": "Give {name} this password",
+  "@passwordGive": {
+    "description": "Title of the dialog that shows a new password once.",
+    "placeholders": {
+      "name": {
+        "example": "Ion"
+      }
+    }
+  },
+  "passwordGiveText": "It works for 7 days, and only for choosing their own password. You can't see it again later.",
+  "@passwordGiveText": {
+    "description": "Below the title of the dialog that shows a new password once."
+  },
+  "resetPerson": "New password",
+  "@resetPerson": {
+    "description": "Button beside a person who forgot their password."
+  },
+  "resetPersonTitle": "Make a new password for {name}?",
+  "@resetPersonTitle": {
+    "description": "Title of the dialog before the old password stops working.",
+    "placeholders": {
+      "name": {
+        "example": "Ion"
+      }
+    }
+  },
+  "resetPersonText": "The old one stops working, and all their devices are signed out. Nothing else changes.",
+  "@resetPersonText": {
+    "description": "Below resetPersonTitle."
+  },
+  "resetPersonButton": "Make a new password",
+  "@resetPersonButton": {
+    "description": "Button that makes the new password."
+  },
+  "rename": "Change name",
+  "@rename": {
+    "description": "Button beside a person, and title of its dialog."
+  },
+  "renameText": "{name} signs in with the new name from now on.",
+  "@renameText": {
+    "description": "In the dialog for a new name.",
+    "placeholders": {
+      "name": {
+        "example": "Ion"
+      }
+    }
+  },
+  "removeTitle": "Remove {name}?",
+  "@removeTitle": {
+    "description": "Title of the dialog before a person is removed.",
+    "placeholders": {
+      "name": {
+        "example": "Ion"
+      }
+    }
+  },
+  "removeText": "This person can't sign in any more, and all their devices are signed out. You can't undo this.",
+  "@removeText": {
+    "description": "Below removeTitle."
+  },
+  "devicesTitle": "Where you are signed in",
+  "@devicesTitle": {
+    "description": "Heading above the list of browsers and phones of a person."
+  },
+  "deviceThis": "This device",
+  "@deviceThis": {
+    "description": "Beside the browser that shows the page."
+  },
+  "deviceUsed": "Last used {ago}",
+  "@deviceUsed": {
+    "description": "Beside another browser or phone. {ago} is a time such as '5 minutes ago'.",
+    "placeholders": {
+      "ago": {
+        "example": "5 minutes ago"
+      }
+    }
+  },
+  "deviceName": "{browser} on {system}",
+  "@deviceName": {
+    "description": "Name of a browser in the list.",
+    "placeholders": {
+      "browser": {
+        "example": "Firefox"
+      },
+      "system": {
+        "example": "Linux"
+      }
+    }
+  },
+  "deviceUnknown": "Unknown device",
+  "@deviceUnknown": {
+    "description": "When the name of a browser or phone isn't clear."
+  },
+  "passwordTitle": "Change password",
+  "@passwordTitle": {
+    "description": "Heading above the form for a new password."
+  },
+  "passwordCurrentLabel": "Current password",
+  "@passwordCurrentLabel": {
+    "description": "Label of the field for the old password."
+  },
+  "passwordChanged": "Your password is changed. All other devices are signed out.",
+  "@passwordChanged": {
+    "description": "After changing the password."
+  },
+  "lookTitle": "Look and language",
+  "@lookTitle": {
+    "description": "Heading above the settings of this browser."
+  },
+  "themeLabel": "Colours",
+  "@themeLabel": {
+    "description": "Label of the choice between light and dark."
+  },
+  "themeAuto": "Like this device",
+  "@themeAuto": {
+    "description": "Choice for colours that follow the device."
+  },
+  "themeLight": "Light",
+  "@themeLight": {
+    "description": "Choice for light colours."
+  },
+  "themeDark": "Dark",
+  "@themeDark": {
+    "description": "Choice for dark colours."
+  },
+  "languageLabel": "Language",
+  "@languageLabel": {
+    "description": "Label of the choice of the language."
+  },
+  "languageAuto": "Like this browser",
+  "@languageAuto": {
+    "description": "Choice for the language of the browser."
+  },
+  "errorNotFound": "It is no longer here. Somebody else may have removed it.",
+  "@errorNotFound": {
+    "description": "When a person or a session is gone already."
   }
 }
