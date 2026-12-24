@@ -524,5 +524,10 @@
   "@loadAgain": {
     "x-author": "ai",
     "x-source": "d62bc4a3f39c"
+  },
+  "errorUpdating": "acasa se actualizează. Încearcă din nou peste un minut.",
+  "@errorUpdating": {
+    "x-author": "ai",
+    "x-source": "494e8333c8f0"
   }
 }

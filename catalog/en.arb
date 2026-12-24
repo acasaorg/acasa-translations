@@ -495,5 +495,9 @@
   "loadAgain": "Load again",
   "@loadAgain": {
     "description": "Button that loads the whole page again."
+  },
+  "errorUpdating": "acasa is being updated. Try again in a minute.",
+  "@errorUpdating": {
+    "description": "When a change of the admins is refused because an update of acasa is open."
   }
 }
