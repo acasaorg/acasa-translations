@@ -50,8 +50,9 @@ One catalogue, four outputs. The same sentence is translated once.
 | Android string resources | Android app | Not yet |
 | Apple string catalogs | iPhone and iPad app | Not yet |
 
+Generated files are committed in the repository that uses them, with the commit they came from and a checksum. Never edit them by hand.
+
 Planned, not built:
 
-- Clients install a fixed version with a checksum. Generated files are committed there and never edited by hand.
 - The API sends codes and values, not sentences, so each app shows errors in its own language.
 - App descriptions stay in `acasa-apps`, next to the app they describe.

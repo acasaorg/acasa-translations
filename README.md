@@ -2,7 +2,7 @@
 
 Every text that acasa shows, in every language. One catalogue feeds the web interface now, and later the server's alerts and the phone apps, so the same sentence is translated once.
 
-> **In early development.** The catalogue holds only the product name and one test text. No app uses it yet, and only the output for the web interface exists.
+> **In early development.** The catalogue holds the texts of the first screens of the web interface. Only the output for the web interface exists.
 
 ## Layout
 
@@ -22,6 +22,7 @@ Install [mise](https://mise.jdx.dev), then:
 mise install
 make check   # must pass before a pull request
 make web     # writes the web interface's files to dist/web
+             # "make texts" in acasa does this for you
 ```
 
 ## Add a text or a language
