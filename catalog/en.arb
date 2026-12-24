@@ -499,5 +499,84 @@
   "errorUpdating": "acasa is being updated. Try again in a minute.",
   "@errorUpdating": {
     "description": "When a change of the admins is refused because an update of acasa is open."
+  },
+  "navStorage": "Storage",
+  "@navStorage": {
+    "description": "Link to the page with the disks of the server, and its title. Only for admins."
+  },
+  "storageIntro": "The disks of your server. This page only looks and never changes them.",
+  "@storageIntro": {
+    "description": "Below the title of the storage page."
+  },
+  "storageLoading": "Looking at the disks",
+  "@storageLoading": {
+    "description": "Read aloud by a screen reader while the storage page waits for the list of disks."
+  },
+  "storageNone": "No disks found. On a rented server or in a container, acasa may not see them.",
+  "@storageNone": {
+    "description": "On the storage page, instead of the list."
+  },
+  "storageProblem": "The disks can't be read right now. Nothing on them has changed.",
+  "@storageProblem": {
+    "description": "On the storage page, when the server failed to list its disks. A button to try again follows."
+  },
+  "diskSystem": "The server runs from it",
+  "@diskSystem": {
+    "description": "What a disk is used for: it holds the system."
+  },
+  "diskPool": "Part of a pool that {system} manages",
+  "@diskPool": {
+    "description": "What a disk is used for. The variable is the name of other software for disks, such as ZFS, mdadm or LVM.",
+    "placeholders": {
+      "system": {
+        "example": "ZFS"
+      }
+    }
+  },
+  "diskLocked": "Encrypted with LUKS",
+  "@diskLocked": {
+    "description": "What a disk is used for. LUKS is the name of the encryption, never translated."
+  },
+  "diskInUse": "In use",
+  "@diskInUse": {
+    "description": "What a disk is used for: files on it are open to the server, or a program uses it."
+  },
+  "diskUnclear": "Treated as in use, because acasa can't tell what is on it",
+  "@diskUnclear": {
+    "description": "What a disk is used for, when it isn't clear. It must never sound as if the disk were free."
+  },
+  "diskData": "Has files on it",
+  "@diskData": {
+    "description": "What a disk is used for: it holds files, and nothing uses it right now."
+  },
+  "diskNothing": "Nothing found on it. That doesn't prove that it is empty.",
+  "@diskNothing": {
+    "description": "What a disk is used for, when nothing was recognised on it. It must never promise that the disk is empty."
+  },
+  "diskReadOnly": "Can only be read",
+  "@diskReadOnly": {
+    "description": "About a disk that refuses to be written."
+  },
+  "diskNoModel": "Disk without a name",
+  "@diskNoModel": {
+    "description": "Instead of the model of a disk that doesn't say it."
+  },
+  "diskSerial": "Serial number {serial}",
+  "@diskSerial": {
+    "description": "The number printed on a disk, so that a person can find the right one.",
+    "placeholders": {
+      "serial": {
+        "example": "WD-WCC7K0000001"
+      }
+    }
+  },
+  "diskLabels": "Labelled {names}",
+  "@diskLabels": {
+    "description": "Names that somebody gave to what is on a disk, as a list.",
+    "placeholders": {
+      "names": {
+        "example": "Photos and Films"
+      }
+    }
   }
 }

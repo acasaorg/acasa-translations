@@ -529,5 +529,85 @@
   "@errorUpdating": {
     "x-author": "ai",
     "x-source": "494e8333c8f0"
+  },
+  "navStorage": "Stocare",
+  "@navStorage": {
+    "x-author": "ai",
+    "x-source": "a69c4dece144"
+  },
+  "storageIntro": "Discurile serverului tău. Pagina aceasta doar le citește și nu le schimbă niciodată.",
+  "@storageIntro": {
+    "x-author": "ai",
+    "x-source": "a804fd126258"
+  },
+  "storageLoading": "Se citesc discurile",
+  "@storageLoading": {
+    "x-author": "ai",
+    "x-source": "55afc607754b"
+  },
+  "storageNone": "Nu am găsit niciun disc. Pe un server închiriat sau într-un container, acasa s-ar putea să nu le vadă.",
+  "@storageNone": {
+    "x-author": "ai",
+    "x-source": "9ce7c0e4cad8"
+  },
+  "storageProblem": "Discurile nu pot fi citite acum. Nimic de pe ele nu s-a schimbat.",
+  "@storageProblem": {
+    "x-author": "ai",
+    "x-source": "99948040b995"
+  },
+  "diskSystem": "Serverul rulează de pe el",
+  "@diskSystem": {
+    "x-author": "ai",
+    "x-source": "70bce417f11f"
+  },
+  "diskPool": "Face parte dintr-un grup de discuri administrat de {system}",
+  "@diskPool": {
+    "x-author": "ai",
+    "x-source": "f44ebc901f7f"
+  },
+  "diskLocked": "Criptat cu LUKS",
+  "@diskLocked": {
+    "x-author": "ai",
+    "x-source": "dfdf51f2987c"
+  },
+  "diskInUse": "În folosință",
+  "@diskInUse": {
+    "x-author": "ai",
+    "x-source": "750af77aa42e"
+  },
+  "diskUnclear": "Tratat ca fiind în folosință, pentru că acasa nu își poate da seama ce este pe el",
+  "@diskUnclear": {
+    "x-author": "ai",
+    "x-source": "82a9f6c48704"
+  },
+  "diskData": "Are fișiere pe el",
+  "@diskData": {
+    "x-author": "ai",
+    "x-source": "652d13f428d9"
+  },
+  "diskNothing": "Nu am găsit nimic pe el. Asta nu dovedește că este gol.",
+  "@diskNothing": {
+    "x-author": "ai",
+    "x-source": "b2f9e52ca0e6"
+  },
+  "diskReadOnly": "Poate fi doar citit",
+  "@diskReadOnly": {
+    "x-author": "ai",
+    "x-source": "2b8526896a13"
+  },
+  "diskNoModel": "Disc fără nume",
+  "@diskNoModel": {
+    "x-author": "ai",
+    "x-source": "dd75b98f5a1b"
+  },
+  "diskSerial": "Număr de serie {serial}",
+  "@diskSerial": {
+    "x-author": "ai",
+    "x-source": "01265744d13f"
+  },
+  "diskLabels": "Etichetat {names}",
+  "@diskLabels": {
+    "x-author": "ai",
+    "x-source": "4958a5a33af8"
   }
 }
