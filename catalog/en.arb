@@ -49,7 +49,7 @@
   "@setupCodeLabel": {
     "description": "Label of the field for the code that proves who installed the server."
   },
-  "setupCodeHelp": "The installer showed it at the end.",
+  "setupCodeHelp": "The installer or the reset command showed it.",
   "@setupCodeHelp": {
     "description": "Below the field for the setup code."
   },
@@ -93,15 +93,15 @@
   "@passwordSave": {
     "description": "Button that saves a new password."
   },
-  "damagedTitle": "Nobody can sign in right now",
+  "damagedTitle": "The admin passwords can't be checked",
   "@damagedTitle": {
     "description": "Title when the server can't read who its admins are."
   },
-  "damagedText": "The server can't read who its admins are. Your files and apps are not affected. Run this command on the server, then set an admin password again:",
+  "damagedText": "Run this command on the server. It shows a new setup code. Use the code here to choose an admin password again:",
   "@damagedText": {
     "description": "Explains damagedTitle. The command follows below, in its own line."
   },
-  "homeFine": "Everything is fine at home.",
+  "homeFine": "All quiet at home.",
   "@homeFine": {
     "description": "The big sentence on the home page when nothing is wrong."
   },
@@ -113,7 +113,7 @@
   "@homeDiskFull": {
     "description": "The big sentence on the home page when little space is left."
   },
-  "homeDiskFullText": "{free} are left. Nothing is lost, but apps can stop saving when it is full. Delete what you no longer need.",
+  "homeDiskFullText": "Only {free} left. Nothing is lost, but apps can stop saving when it is full. Delete what you no longer need.",
   "@homeDiskFullText": {
     "description": "Below homeDiskFull. {free} is a size with its unit.",
     "placeholders": {
@@ -206,7 +206,7 @@
       }
     }
   },
-  "errorGeneral": "Something went wrong. Nothing was changed. Try again.",
+  "errorGeneral": "Something went wrong. Check whether it worked before you try again.",
   "@errorGeneral": {
     "description": "When the app doesn't know the reason."
   },
@@ -214,7 +214,7 @@
   "@errorOffline": {
     "description": "When a button was pressed and the server can't be reached."
   },
-  "errorWrongSetupCode": "This setup code is wrong. Compare it with the one from the installer.",
+  "errorWrongSetupCode": "This setup code is wrong. Compare it with the one that the server showed.",
   "@errorWrongSetupCode": {
     "description": "On the setup page."
   },
@@ -222,7 +222,7 @@
   "@errorAlreadyClaimed": {
     "description": "On the setup page, when somebody else was faster."
   },
-  "errorBadName": "Use a name with 1 to 64 characters.",
+  "errorBadName": "This name doesn't work. Use up to 64 letters, digits or signs that people can see.",
   "@errorBadName": {
     "description": "When a name can't be used."
   },
@@ -234,7 +234,7 @@
   "@errorPasswordTooShort": {
     "description": "When a new password is too short."
   },
-  "errorPasswordTooLong": "This password is too long.",
+  "errorPasswordTooLong": "This password is too long. Use a shorter one.",
   "@errorPasswordTooLong": {
     "description": "When a new password is too long."
   },

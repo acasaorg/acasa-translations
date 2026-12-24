@@ -40,12 +40,12 @@
     "x-author": "ai",
     "x-source": "6aeaa6a53d09"
   },
-  "setupTitle": "Fă serverul al tău",
+  "setupTitle": "Configurează-ți serverul",
   "@setupTitle": {
     "x-author": "ai",
     "x-source": "f1059b91940c"
   },
-  "setupIntro": "Vei fi administrator. Tu alegi aplicațiile și cine le mai poate folosi.",
+  "setupIntro": "Vei fi administrator. Tu alegi aplicațiile și cine altcineva le poate folosi.",
   "@setupIntro": {
     "x-author": "ai",
     "x-source": "cd5a0b17ee4c"
@@ -55,7 +55,7 @@
     "x-author": "ai",
     "x-source": "6f277ebd346b"
   },
-  "setupCodeHelp": "Programul de instalare l-a afișat la sfârșit.",
+  "setupCodeHelp": "Ți l-a arătat programul de instalare sau comanda de resetare.",
   "@setupCodeHelp": {
     "x-author": "ai",
     "x-source": "48e734b3fe15"
@@ -85,7 +85,7 @@
     "x-author": "ai",
     "x-source": "48f0d3d397d4"
   },
-  "firstPasswordTitle": "Alege-ți parola ta",
+  "firstPasswordTitle": "Alege-ți propria parolă",
   "@firstPasswordTitle": {
     "x-author": "ai",
     "x-source": "5ca47f27d6e1"
@@ -110,17 +110,17 @@
     "x-author": "ai",
     "x-source": "e86cf7b88cde"
   },
-  "damagedTitle": "Nimeni nu se poate conecta acum",
+  "damagedTitle": "Parolele de administrator nu pot fi verificate",
   "@damagedTitle": {
     "x-author": "ai",
     "x-source": "367e61faabc5"
   },
-  "damagedText": "Serverul nu poate citi cine sunt administratorii. Fișierele și aplicațiile tale nu sunt afectate. Rulează comanda aceasta pe server, apoi alege din nou o parolă de administrator:",
+  "damagedText": "Rulează comanda aceasta pe server. Îți arată un cod de configurare nou. Folosește-l aici ca să alegi din nou o parolă de administrator:",
   "@damagedText": {
     "x-author": "ai",
     "x-source": "6f1ffe8b21af"
   },
-  "homeFine": "Totul e bine acasă.",
+  "homeFine": "E liniște acasă.",
   "@homeFine": {
     "x-author": "ai",
     "x-source": "ad9b139065bf"
@@ -135,7 +135,7 @@
     "x-author": "ai",
     "x-source": "0d1ff7792b29"
   },
-  "homeDiskFullText": "Au mai rămas {free}. Nu s-a pierdut nimic, dar când se umple, aplicațiile nu mai pot salva. Șterge ce nu-ți mai trebuie.",
+  "homeDiskFullText": "Mai ai doar {free}. Nu s-a pierdut nimic, dar când se umple, aplicațiile nu mai pot salva. Șterge ce nu-ți mai trebuie.",
   "@homeDiskFullText": {
     "x-author": "ai",
     "x-source": "d4658214291f"
@@ -210,7 +210,7 @@
     "x-author": "ai",
     "x-source": "44e5118e5775"
   },
-  "errorGeneral": "Ceva n-a mers. Nu s-a schimbat nimic. Încearcă din nou.",
+  "errorGeneral": "Ceva n-a mers. Verifică dacă s-a făcut înainte să încerci din nou.",
   "@errorGeneral": {
     "x-author": "ai",
     "x-source": "c5470f1e1827"
@@ -220,7 +220,7 @@
     "x-author": "ai",
     "x-source": "ac67ae89e95c"
   },
-  "errorWrongSetupCode": "Codul de configurare e greșit. Compară-l cu cel de la instalare.",
+  "errorWrongSetupCode": "Codul de configurare e greșit. Compară-l cu cel arătat de server.",
   "@errorWrongSetupCode": {
     "x-author": "ai",
     "x-source": "2a9084b86586"
@@ -230,7 +230,7 @@
     "x-author": "ai",
     "x-source": "52a304496f1a"
   },
-  "errorBadName": "Folosește un nume cu 1 până la 64 de caractere.",
+  "errorBadName": "Numele acesta nu merge. Folosește cel mult 64 de litere, cifre sau semne vizibile.",
   "@errorBadName": {
     "x-author": "ai",
     "x-source": "320eaf49970c"
@@ -245,7 +245,7 @@
     "x-author": "ai",
     "x-source": "59cbf7a9ad91"
   },
-  "errorPasswordTooLong": "Parola e prea lungă.",
+  "errorPasswordTooLong": "Parola e prea lungă. Alege una mai scurtă.",
   "@errorPasswordTooLong": {
     "x-author": "ai",
     "x-source": "805b798c7fca"
@@ -265,7 +265,7 @@
     "x-author": "ai",
     "x-source": "7b29031c2dbd"
   },
-  "errorFirstPasswordExpired": "Parola aceasta a funcționat doar 7 zile. Cere alta unui administrator.",
+  "errorFirstPasswordExpired": "Parola aceasta a funcționat doar 7 zile. Cere-i unui administrator alta nouă.",
   "@errorFirstPasswordExpired": {
     "x-author": "ai",
     "x-source": "2b0cb446b306"
@@ -280,7 +280,7 @@
     "x-author": "ai",
     "x-source": "8c82d243f8c5"
   },
-  "errorHostUnavailable": "O parte a serverului nu funcționează, așa că nu merge acum. De obicei ajută repornirea serverului.",
+  "errorHostUnavailable": "O parte a serverului nu funcționează, așa că acțiunea aceasta nu merge acum. De obicei ajută repornirea serverului.",
   "@errorHostUnavailable": {
     "x-author": "ai",
     "x-source": "1398d395e520"
