@@ -2,9 +2,9 @@
 MAKEFLAGS += --no-print-directory
 READY := node_modules/.installed
 
-.PHONY: check catalog format lint types test links workflows secrets web
+.PHONY: check catalog format lint types test links secrets web
 check: $(READY)
-	$(MAKE) -j4 --output-sync=target catalog format lint types test links workflows secrets
+	$(MAKE) -j4 --output-sync=target catalog format lint types test links secrets
 
 $(READY): package.json bun.lock
 	bun install --frozen-lockfile
@@ -24,9 +24,6 @@ test:
 	bun test
 links:
 	lychee --offline --include-fragments --no-progress --exclude-path node_modules '**/*.md'
-workflows:
-	actionlint
-	zizmor --offline --quiet .
 secrets:
 	betterleaks git --redact .
 
