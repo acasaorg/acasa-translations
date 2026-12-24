@@ -1,6 +1,6 @@
 # Adding a text
 
-1. Add the text to `catalog/en.arb` with a description. Say where it appears, and list its variables.
+1. Add the text to `catalog/en.arb` with a description. Say where it appears, and list its variables. A name never ends in "Password" or "Token": the check for leaked secrets would take the text for one. Write `passwordSave`, not `savePassword`.
 2. Translate it in every other language file, following the [glossary](../glossary.csv) and the language's guide in `style/`. Skip a language you can't write: its text shows in English.
 3. Record who wrote each translation:
 
@@ -13,4 +13,6 @@
 
 Changing an English text works the same way. Its translations are then reported as outdated until somebody checks them and runs step 3 again.
 
-Planned, not built: a command in `acasa` that loads your local copy of the catalogue, so you can see a new text while building a screen, and automatic merging of translation pull requests when their checks pass.
+To see a new text while you build a screen, run `make texts` in `acasa`. It loads your local copy from `../acasa-translations`.
+
+Planned, not built: automatic merging of translation pull requests when their checks pass.

@@ -9,5 +9,280 @@
   "@exampleFileCount": {
     "x-author": "ai",
     "x-source": "e60f4a210767"
+  },
+  "cancel": "Renunță",
+  "@cancel": {
+    "x-author": "ai",
+    "x-source": "19766ed6ccb2"
+  },
+  "tryAgain": "Încearcă din nou",
+  "@tryAgain": {
+    "x-author": "ai",
+    "x-source": "d8b8392e2c54"
+  },
+  "nameLabel": "Nume",
+  "@nameLabel": {
+    "x-author": "ai",
+    "x-source": "dcd1d5223f73"
+  },
+  "passwordLabel": "Parolă",
+  "@passwordLabel": {
+    "x-author": "ai",
+    "x-source": "e7cf3ef4f17c"
+  },
+  "passwordHelp": "Cel puțin 12 caractere. Câteva cuvinte la rând se țin minte ușor.",
+  "@passwordHelp": {
+    "x-author": "ai",
+    "x-source": "e862fe3c4b4d"
+  },
+  "passwordShow": "Arată parola",
+  "@passwordShow": {
+    "x-author": "ai",
+    "x-source": "6aeaa6a53d09"
+  },
+  "setupTitle": "Configurează-ți serverul",
+  "@setupTitle": {
+    "x-author": "ai",
+    "x-source": "f1059b91940c"
+  },
+  "setupIntro": "Vei fi administrator. Tu alegi aplicațiile și cine altcineva le poate folosi.",
+  "@setupIntro": {
+    "x-author": "ai",
+    "x-source": "cd5a0b17ee4c"
+  },
+  "setupCodeLabel": "Cod de configurare",
+  "@setupCodeLabel": {
+    "x-author": "ai",
+    "x-source": "6f277ebd346b"
+  },
+  "setupCodeHelp": "Ți l-a arătat programul de instalare sau comanda de resetare.",
+  "@setupCodeHelp": {
+    "x-author": "ai",
+    "x-source": "4b6ebdedb99d"
+  },
+  "setupNameHelp": "Te conectezi cu acest nume.",
+  "@setupNameHelp": {
+    "x-author": "ai",
+    "x-source": "7ecdad71544b"
+  },
+  "setupButton": "Configurează",
+  "@setupButton": {
+    "x-author": "ai",
+    "x-source": "4da10f1fbb17"
+  },
+  "signInTitle": "Bine ai venit acasă",
+  "@signInTitle": {
+    "x-author": "ai",
+    "x-source": "33efc2e837ab"
+  },
+  "signInButton": "Conectează-te",
+  "@signInButton": {
+    "x-author": "ai",
+    "x-source": "bfd402b2f6f3"
+  },
+  "signOut": "Deconectează-te",
+  "@signOut": {
+    "x-author": "ai",
+    "x-source": "48f0d3d397d4"
+  },
+  "firstPasswordTitle": "Alege-ți propria parolă",
+  "@firstPasswordTitle": {
+    "x-author": "ai",
+    "x-source": "5ca47f27d6e1"
+  },
+  "firstPasswordIntro": "Prima ți-a dat-o un administrator. Pe cea nouă n-o va ști nimeni altcineva.",
+  "@firstPasswordIntro": {
+    "x-author": "ai",
+    "x-source": "8b754ed9eed9"
+  },
+  "oldPasswordLabel": "Parola pe care ai primit-o",
+  "@oldPasswordLabel": {
+    "x-author": "ai",
+    "x-source": "aa5fbeac0920"
+  },
+  "newPasswordLabel": "Parolă nouă",
+  "@newPasswordLabel": {
+    "x-author": "ai",
+    "x-source": "3dd9df4441fb"
+  },
+  "passwordSave": "Salvează parola",
+  "@passwordSave": {
+    "x-author": "ai",
+    "x-source": "e86cf7b88cde"
+  },
+  "damagedTitle": "Parolele de administrator nu pot fi verificate",
+  "@damagedTitle": {
+    "x-author": "ai",
+    "x-source": "3136baec2c4c"
+  },
+  "damagedText": "Rulează comanda aceasta pe server. Îți arată un cod de configurare nou. Folosește-l aici ca să alegi din nou o parolă de administrator:",
+  "@damagedText": {
+    "x-author": "ai",
+    "x-source": "e606872ce8dd"
+  },
+  "homeFine": "E liniște acasă.",
+  "@homeFine": {
+    "x-author": "ai",
+    "x-source": "82629c131690"
+  },
+  "homeFineText": "Serverul funcționează.",
+  "@homeFineText": {
+    "x-author": "ai",
+    "x-source": "9ef9348e8867"
+  },
+  "homeDiskFull": "Discul e aproape plin.",
+  "@homeDiskFull": {
+    "x-author": "ai",
+    "x-source": "0d1ff7792b29"
+  },
+  "homeDiskFullText": "Mai ai doar {free}. Nu s-a pierdut nimic, dar când se umple, aplicațiile nu mai pot salva. Șterge ce nu-ți mai trebuie.",
+  "@homeDiskFullText": {
+    "x-author": "ai",
+    "x-source": "87638a77d5da"
+  },
+  "homeOffline": "Nu există conexiune cu serverul.",
+  "@homeOffline": {
+    "x-author": "ai",
+    "x-source": "e824bfc86d09"
+  },
+  "homeOfflineText": "Verifică dacă este pornit și dacă ești în aceeași rețea. Pagina încearcă singură din nou.",
+  "@homeOfflineText": {
+    "x-author": "ai",
+    "x-source": "60cb66707ca3"
+  },
+  "houseLabel": "O casă cu ferestre luminate",
+  "@houseLabel": {
+    "x-author": "ai",
+    "x-source": "e5ae59580da8"
+  },
+  "houseDarkLabel": "O casă cu ferestre întunecate",
+  "@houseDarkLabel": {
+    "x-author": "ai",
+    "x-source": "5a3f5517b327"
+  },
+  "appsTitle": "Aplicațiile tale",
+  "@appsTitle": {
+    "x-author": "ai",
+    "x-source": "13b17cc7974b"
+  },
+  "appsNone": "Încă nu există aplicații.",
+  "@appsNone": {
+    "x-author": "ai",
+    "x-source": "7ca434e17106"
+  },
+  "spaceTitle": "Spațiu",
+  "@spaceTitle": {
+    "x-author": "ai",
+    "x-source": "20eac5aae274"
+  },
+  "spaceFree": "{size} liberi",
+  "@spaceFree": {
+    "x-author": "ai",
+    "x-source": "9be87dc62289"
+  },
+  "spaceUsed": "{used} din {total} ocupați",
+  "@spaceUsed": {
+    "x-author": "ai",
+    "x-source": "86be292e903c"
+  },
+  "memoryTitle": "Memorie",
+  "@memoryTitle": {
+    "x-author": "ai",
+    "x-source": "c3963aedaac6"
+  },
+  "processorTitle": "Procesor",
+  "@processorTitle": {
+    "x-author": "ai",
+    "x-source": "54aac653f06e"
+  },
+  "processorBusy": "Folosit {percent}",
+  "@processorBusy": {
+    "x-author": "ai",
+    "x-source": "e823ae98993f"
+  },
+  "processorTemperature": "{degrees} °C",
+  "@processorTemperature": {
+    "x-author": "ai",
+    "x-source": "8214371d506b"
+  },
+  "lastKnown": "Ultima veste de la server: {ago}",
+  "@lastKnown": {
+    "x-author": "ai",
+    "x-source": "44e5118e5775"
+  },
+  "errorGeneral": "Ceva n-a mers. Verifică dacă s-a făcut înainte să încerci din nou.",
+  "@errorGeneral": {
+    "x-author": "ai",
+    "x-source": "58ceff33239b"
+  },
+  "errorOffline": "Serverul nu răspunde. Verifică dacă este pornit.",
+  "@errorOffline": {
+    "x-author": "ai",
+    "x-source": "ac67ae89e95c"
+  },
+  "errorWrongSetupCode": "Codul de configurare e greșit. Compară-l cu cel arătat de server.",
+  "@errorWrongSetupCode": {
+    "x-author": "ai",
+    "x-source": "2778102a80b2"
+  },
+  "errorAlreadyClaimed": "Serverul are deja un administrator. Conectează-te.",
+  "@errorAlreadyClaimed": {
+    "x-author": "ai",
+    "x-source": "52a304496f1a"
+  },
+  "errorBadName": "Numele acesta nu merge. Folosește cel mult 64 de litere, cifre sau semne vizibile.",
+  "@errorBadName": {
+    "x-author": "ai",
+    "x-source": "595439456a90"
+  },
+  "errorNameTaken": "Cineva de aici are deja acest nume.",
+  "@errorNameTaken": {
+    "x-author": "ai",
+    "x-source": "61d5d026c301"
+  },
+  "errorPasswordTooShort": "Parola e prea scurtă. Folosește cel puțin 12 caractere.",
+  "@errorPasswordTooShort": {
+    "x-author": "ai",
+    "x-source": "59cbf7a9ad91"
+  },
+  "errorPasswordTooLong": "Parola e prea lungă. Alege una mai scurtă.",
+  "@errorPasswordTooLong": {
+    "x-author": "ai",
+    "x-source": "7ed71cf8fb54"
+  },
+  "errorPasswordCommon": "Mulți oameni folosesc parola aceasta, deci e ușor de ghicit. Alege alta.",
+  "@errorPasswordCommon": {
+    "x-author": "ai",
+    "x-source": "e3fce8542871"
+  },
+  "errorPasswordSame": "Aceasta e parola veche. Alege una nouă.",
+  "@errorPasswordSame": {
+    "x-author": "ai",
+    "x-source": "ec806993777e"
+  },
+  "errorWrongSignIn": "Numele sau parola e greșită.",
+  "@errorWrongSignIn": {
+    "x-author": "ai",
+    "x-source": "7b29031c2dbd"
+  },
+  "errorFirstPasswordExpired": "Parola aceasta a funcționat doar 7 zile. Cere-i unui administrator alta nouă.",
+  "@errorFirstPasswordExpired": {
+    "x-author": "ai",
+    "x-source": "2b0cb446b306"
+  },
+  "errorTooManyAttempts": "Prea multe încercări greșite. Încearcă din nou peste {wait}.",
+  "@errorTooManyAttempts": {
+    "x-author": "ai",
+    "x-source": "d34f652e3468"
+  },
+  "errorBusy": "Serverul e ocupat. Încearcă din nou peste o clipă.",
+  "@errorBusy": {
+    "x-author": "ai",
+    "x-source": "8c82d243f8c5"
+  },
+  "errorHostUnavailable": "O parte a serverului nu funcționează, așa că acțiunea aceasta nu merge acum. De obicei ajută repornirea serverului.",
+  "@errorHostUnavailable": {
+    "x-author": "ai",
+    "x-source": "1398d395e520"
   }
 }

@@ -7,6 +7,268 @@
   "exampleFileCount": "{count, plural, one {# file} other {# files}}",
   "@exampleFileCount": {
     "description": "Test text that proves plural forms work. Not shown in any app.",
-    "placeholders": { "count": { "example": "20" } }
+    "placeholders": {
+      "count": {
+        "example": "20"
+      }
+    }
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Button that closes a dialog without doing anything."
+  },
+  "tryAgain": "Try again",
+  "@tryAgain": {
+    "description": "Button after something failed."
+  },
+  "nameLabel": "Name",
+  "@nameLabel": {
+    "description": "Label of the field for a person's name."
+  },
+  "passwordLabel": "Password",
+  "@passwordLabel": {
+    "description": "Label of a password field."
+  },
+  "passwordHelp": "At least 12 characters. A few words in a row are easy to remember.",
+  "@passwordHelp": {
+    "description": "Below the field for a new password."
+  },
+  "passwordShow": "Show password",
+  "@passwordShow": {
+    "description": "Checkbox that makes a typed password readable."
+  },
+  "setupTitle": "Make this server yours",
+  "@setupTitle": {
+    "description": "Title of the first page of a new server, before it has an owner."
+  },
+  "setupIntro": "You will be the admin. You choose the apps, and who else may use them.",
+  "@setupIntro": {
+    "description": "Below the title of the setup page."
+  },
+  "setupCodeLabel": "Setup code",
+  "@setupCodeLabel": {
+    "description": "Label of the field for the code that proves who installed the server."
+  },
+  "setupCodeHelp": "The installer or the reset command showed it.",
+  "@setupCodeHelp": {
+    "description": "Below the field for the setup code."
+  },
+  "setupNameHelp": "You sign in with this name.",
+  "@setupNameHelp": {
+    "description": "Below the name field on the setup page."
+  },
+  "setupButton": "Set up",
+  "@setupButton": {
+    "description": "Button that finishes the setup."
+  },
+  "signInTitle": "Welcome home",
+  "@signInTitle": {
+    "description": "Title of the sign-in page."
+  },
+  "signInButton": "Sign in",
+  "@signInButton": {
+    "description": "Button of the sign-in page."
+  },
+  "signOut": "Sign out",
+  "@signOut": {
+    "description": "Button that ends the session."
+  },
+  "firstPasswordTitle": "Choose your own password",
+  "@firstPasswordTitle": {
+    "description": "Title of the page after signing in with a password that an admin made."
+  },
+  "firstPasswordIntro": "An admin gave you the first one. Nobody else will know the new one.",
+  "@firstPasswordIntro": {
+    "description": "Below the title of the page for choosing a new password."
+  },
+  "oldPasswordLabel": "Password you were given",
+  "@oldPasswordLabel": {
+    "description": "Label of the field for the old password on the page for choosing the first own password."
+  },
+  "newPasswordLabel": "New password",
+  "@newPasswordLabel": {
+    "description": "Label of the field for the new password."
+  },
+  "passwordSave": "Save password",
+  "@passwordSave": {
+    "description": "Button that saves a new password."
+  },
+  "damagedTitle": "The admin passwords can't be checked",
+  "@damagedTitle": {
+    "description": "Title when the server can't read who its admins are."
+  },
+  "damagedText": "Run this command on the server. It shows a new setup code. Use the code here to choose an admin password again:",
+  "@damagedText": {
+    "description": "Explains damagedTitle. The command follows below, in its own line."
+  },
+  "homeFine": "All quiet at home.",
+  "@homeFine": {
+    "description": "The big sentence on the home page when nothing is wrong."
+  },
+  "homeFineText": "The server is running.",
+  "@homeFineText": {
+    "description": "Below homeFine."
+  },
+  "homeDiskFull": "The disk is almost full.",
+  "@homeDiskFull": {
+    "description": "The big sentence on the home page when little space is left."
+  },
+  "homeDiskFullText": "Only {free} left. Nothing is lost, but apps can stop saving when it is full. Delete what you no longer need.",
+  "@homeDiskFullText": {
+    "description": "Below homeDiskFull. {free} is a size with its unit.",
+    "placeholders": {
+      "free": {
+        "example": "3.1 GB"
+      }
+    }
+  },
+  "homeOffline": "No connection to the server.",
+  "@homeOffline": {
+    "description": "The big sentence on the home page when the server doesn't answer."
+  },
+  "homeOfflineText": "Check that it is switched on and that you are on the same network. This page tries again by itself.",
+  "@homeOfflineText": {
+    "description": "Below homeOffline."
+  },
+  "houseLabel": "A house with lit windows",
+  "@houseLabel": {
+    "description": "Description of the picture on the home page, for screen readers."
+  },
+  "houseDarkLabel": "A house with dark windows",
+  "@houseDarkLabel": {
+    "description": "Description of the picture on the home page when the server doesn't answer, for screen readers."
+  },
+  "appsTitle": "Your apps",
+  "@appsTitle": {
+    "description": "Heading above the apps on the home page."
+  },
+  "appsNone": "There are no apps yet.",
+  "@appsNone": {
+    "description": "Shown instead of the apps when none is installed."
+  },
+  "spaceTitle": "Space",
+  "@spaceTitle": {
+    "description": "Heading above the free space of the disk."
+  },
+  "spaceFree": "{size} free",
+  "@spaceFree": {
+    "description": "How much space is left on the disk. {size} is a size with its unit.",
+    "placeholders": {
+      "size": {
+        "example": "2.6 TB"
+      }
+    }
+  },
+  "spaceUsed": "{used} of {total} used",
+  "@spaceUsed": {
+    "description": "Below spaceFree. Both are sizes with their units.",
+    "placeholders": {
+      "used": {
+        "example": "1.4 TB"
+      },
+      "total": {
+        "example": "4 TB"
+      }
+    }
+  },
+  "memoryTitle": "Memory",
+  "@memoryTitle": {
+    "description": "Heading above the used memory (RAM)."
+  },
+  "processorTitle": "Processor",
+  "@processorTitle": {
+    "description": "Heading above how busy the processor is."
+  },
+  "processorBusy": "{percent} busy",
+  "@processorBusy": {
+    "description": "How busy the processor is. {percent} includes the percent sign.",
+    "placeholders": {
+      "percent": {
+        "example": "12%"
+      }
+    }
+  },
+  "processorTemperature": "{degrees} °C",
+  "@processorTemperature": {
+    "description": "Temperature of the processor.",
+    "placeholders": {
+      "degrees": {
+        "example": "52"
+      }
+    }
+  },
+  "lastKnown": "Last heard from the server {ago}",
+  "@lastKnown": {
+    "description": "When the shown numbers are old, because the connection broke. {ago} is a time such as '5 minutes ago'.",
+    "placeholders": {
+      "ago": {
+        "example": "5 minutes ago"
+      }
+    }
+  },
+  "errorGeneral": "Something went wrong. Check whether it worked before you try again.",
+  "@errorGeneral": {
+    "description": "When the app doesn't know the reason."
+  },
+  "errorOffline": "The server doesn't answer. Check that it is switched on.",
+  "@errorOffline": {
+    "description": "When a button was pressed and the server can't be reached."
+  },
+  "errorWrongSetupCode": "This setup code is wrong. Compare it with the one that the server showed.",
+  "@errorWrongSetupCode": {
+    "description": "On the setup page."
+  },
+  "errorAlreadyClaimed": "This server already has an admin. Sign in instead.",
+  "@errorAlreadyClaimed": {
+    "description": "On the setup page, when somebody else was faster."
+  },
+  "errorBadName": "This name doesn't work. Use up to 64 letters, digits or signs that people can see.",
+  "@errorBadName": {
+    "description": "When a name can't be used."
+  },
+  "errorNameTaken": "Somebody here already has this name.",
+  "@errorNameTaken": {
+    "description": "When a name is taken."
+  },
+  "errorPasswordTooShort": "This password is too short. Use at least 12 characters.",
+  "@errorPasswordTooShort": {
+    "description": "When a new password is too short."
+  },
+  "errorPasswordTooLong": "This password is too long. Use a shorter one.",
+  "@errorPasswordTooLong": {
+    "description": "When a new password is too long."
+  },
+  "errorPasswordCommon": "Many people use this password, so it is easy to guess. Choose another one.",
+  "@errorPasswordCommon": {
+    "description": "When a new password is on the list of common ones."
+  },
+  "errorPasswordSame": "This is the old password. Choose a new one.",
+  "@errorPasswordSame": {
+    "description": "When the new password is the same as the old one."
+  },
+  "errorWrongSignIn": "The name or the password is wrong.",
+  "@errorWrongSignIn": {
+    "description": "On the sign-in page."
+  },
+  "errorFirstPasswordExpired": "This password only worked for 7 days. Ask an admin for a new one.",
+  "@errorFirstPasswordExpired": {
+    "description": "When somebody signs in too late with a password that an admin made."
+  },
+  "errorTooManyAttempts": "Too many wrong attempts. Try again in {wait}.",
+  "@errorTooManyAttempts": {
+    "description": "After several wrong passwords. {wait} is a time such as '30 seconds'.",
+    "placeholders": {
+      "wait": {
+        "example": "30 seconds"
+      }
+    }
+  },
+  "errorBusy": "The server is busy. Try again in a moment.",
+  "@errorBusy": {
+    "description": "When too many people sign in at the same time."
+  },
+  "errorHostUnavailable": "One part of the server isn't running, so this doesn't work right now. Restarting the server usually helps.",
+  "@errorHostUnavailable": {
+    "description": "When the program with root rights doesn't answer."
   }
 }
