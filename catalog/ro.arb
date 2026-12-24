@@ -58,7 +58,7 @@
   "setupCodeHelp": "Ți l-a arătat programul de instalare sau comanda de resetare.",
   "@setupCodeHelp": {
     "x-author": "ai",
-    "x-source": "48e734b3fe15"
+    "x-source": "4b6ebdedb99d"
   },
   "setupNameHelp": "Te conectezi cu acest nume.",
   "@setupNameHelp": {
@@ -113,17 +113,17 @@
   "damagedTitle": "Parolele de administrator nu pot fi verificate",
   "@damagedTitle": {
     "x-author": "ai",
-    "x-source": "367e61faabc5"
+    "x-source": "3136baec2c4c"
   },
   "damagedText": "Rulează comanda aceasta pe server. Îți arată un cod de configurare nou. Folosește-l aici ca să alegi din nou o parolă de administrator:",
   "@damagedText": {
     "x-author": "ai",
-    "x-source": "6f1ffe8b21af"
+    "x-source": "e606872ce8dd"
   },
   "homeFine": "E liniște acasă.",
   "@homeFine": {
     "x-author": "ai",
-    "x-source": "ad9b139065bf"
+    "x-source": "82629c131690"
   },
   "homeFineText": "Serverul funcționează.",
   "@homeFineText": {
@@ -138,7 +138,7 @@
   "homeDiskFullText": "Mai ai doar {free}. Nu s-a pierdut nimic, dar când se umple, aplicațiile nu mai pot salva. Șterge ce nu-ți mai trebuie.",
   "@homeDiskFullText": {
     "x-author": "ai",
-    "x-source": "d4658214291f"
+    "x-source": "87638a77d5da"
   },
   "homeOffline": "Nu există conexiune cu serverul.",
   "@homeOffline": {
@@ -213,7 +213,7 @@
   "errorGeneral": "Ceva n-a mers. Verifică dacă s-a făcut înainte să încerci din nou.",
   "@errorGeneral": {
     "x-author": "ai",
-    "x-source": "c5470f1e1827"
+    "x-source": "58ceff33239b"
   },
   "errorOffline": "Serverul nu răspunde. Verifică dacă este pornit.",
   "@errorOffline": {
@@ -223,7 +223,7 @@
   "errorWrongSetupCode": "Codul de configurare e greșit. Compară-l cu cel arătat de server.",
   "@errorWrongSetupCode": {
     "x-author": "ai",
-    "x-source": "2a9084b86586"
+    "x-source": "2778102a80b2"
   },
   "errorAlreadyClaimed": "Serverul are deja un administrator. Conectează-te.",
   "@errorAlreadyClaimed": {
@@ -233,7 +233,7 @@
   "errorBadName": "Numele acesta nu merge. Folosește cel mult 64 de litere, cifre sau semne vizibile.",
   "@errorBadName": {
     "x-author": "ai",
-    "x-source": "320eaf49970c"
+    "x-source": "595439456a90"
   },
   "errorNameTaken": "Cineva de aici are deja acest nume.",
   "@errorNameTaken": {
@@ -248,7 +248,7 @@
   "errorPasswordTooLong": "Parola e prea lungă. Alege una mai scurtă.",
   "@errorPasswordTooLong": {
     "x-author": "ai",
-    "x-source": "805b798c7fca"
+    "x-source": "7ed71cf8fb54"
   },
   "errorPasswordCommon": "Mulți oameni folosesc parola aceasta, deci e ușor de ghicit. Alege alta.",
   "@errorPasswordCommon": {
