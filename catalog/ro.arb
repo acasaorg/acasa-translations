@@ -380,7 +380,7 @@
     "x-author": "ai",
     "x-source": "9fd728c66c9a"
   },
-  "passwordGive": "Dă-i această parolă: {name}",
+  "passwordGive": "Parola pentru {name}",
   "@passwordGive": {
     "x-author": "ai",
     "x-source": "7d69f5197172"
@@ -388,7 +388,7 @@
   "passwordGiveText": "Funcționează 7 zile și doar pentru a-și alege propria parolă. Mai târziu nu o mai poți vedea.",
   "@passwordGiveText": {
     "x-author": "ai",
-    "x-source": "211f9b5839d2"
+    "x-source": "d5b1bea6fc1d"
   },
   "resetPerson": "Parolă nouă",
   "@resetPerson": {
@@ -430,7 +430,7 @@
     "x-author": "ai",
     "x-source": "a15ebf251f3a"
   },
-  "devicesTitle": "Unde ești conectat",
+  "devicesTitle": "Dispozitive conectate",
   "@devicesTitle": {
     "x-author": "ai",
     "x-source": "a07510ca3870"

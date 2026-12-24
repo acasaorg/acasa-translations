@@ -356,7 +356,7 @@
       }
     }
   },
-  "passwordGiveText": "It works for 7 days, and only for choosing an own one. You can't see it again later.",
+  "passwordGiveText": "It works for 7 days, and only for choosing their own password. You can't see it again later.",
   "@passwordGiveText": {
     "description": "Below the title of the dialog that shows a new password once."
   },
