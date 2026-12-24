@@ -115,10 +115,10 @@
     "x-author": "ai",
     "x-source": "3136baec2c4c"
   },
-  "damagedText": "Rulează comanda aceasta pe server. Îți arată un cod de configurare nou. Folosește-l aici ca să alegi din nou o parolă de administrator:",
+  "damagedText": "Ai nevoie de un cod de configurare nou ca să alegi din nou o parolă de administrator. Comanda aceasta, rulată pe server, îți arată unul:",
   "@damagedText": {
     "x-author": "ai",
-    "x-source": "e606872ce8dd"
+    "x-source": "4ff5dc3fa3ad"
   },
   "homeFine": "E liniște acasă.",
   "@homeFine": {

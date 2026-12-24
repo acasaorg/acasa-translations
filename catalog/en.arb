@@ -97,7 +97,7 @@
   "@damagedTitle": {
     "description": "Title when the server can't read who its admins are."
   },
-  "damagedText": "Run this command on the server. It shows a new setup code. Use the code here to choose an admin password again:",
+  "damagedText": "You need a new setup code to choose an admin password again. This command on the server shows one:",
   "@damagedText": {
     "description": "Explains damagedTitle. The command follows below, in its own line."
   },
