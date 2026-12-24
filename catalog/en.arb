@@ -483,5 +483,17 @@
   "errorNotFound": "It is no longer here. Somebody else may have removed it.",
   "@errorNotFound": {
     "description": "When a person or a session is gone already."
+  },
+  "brokenTitle": "This page stopped working.",
+  "@brokenTitle": {
+    "description": "Title in place of a page that failed, for example because its files changed with an update of acasa."
+  },
+  "brokenText": "Perhaps acasa was updated in the meantime. Loading the page again usually helps.",
+  "@brokenText": {
+    "description": "Below brokenTitle."
+  },
+  "loadAgain": "Load again",
+  "@loadAgain": {
+    "description": "Button that loads the whole page again."
   }
 }
