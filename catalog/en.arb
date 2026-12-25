@@ -1615,5 +1615,35 @@
   "errorNotificationSendFailed": "The test alert could not be sent.",
   "@errorNotificationSendFailed": {
     "description": "API error when a test alert fails to deliver."
+  },
+  "activityUpdateApproved": "Approval of the update to {version}",
+  "@activityUpdateApproved": {
+    "description": "An entry on the activity page: an admin confirmed with the password that this version may be installed. A line below says if it was refused.",
+    "placeholders": {
+      "version": {
+        "example": "1.1.0"
+      }
+    }
+  },
+  "activityUpdateList": "Check of the list of updates",
+  "@activityUpdateList": {
+    "description": "An entry on the activity page. It only appears when the list was refused, for example because it doesn't come from acasa. A line below says so."
+  },
+  "activityUpdateStart": "Start of the update to {version}",
+  "@activityUpdateStart": {
+    "description": "An entry on the activity page: the server began to install a new version. Another entry says how the update ended.",
+    "placeholders": {
+      "version": {
+        "example": "1.1.0"
+      }
+    }
+  },
+  "activityTaskUpdate": "Download of an update of acasa",
+  "@activityTaskUpdate": {
+    "description": "An entry on the activity page: a task that fetches a new version and hands it over to be installed."
+  },
+  "activityMore": "At most 100 refusals are recorded in 24 hours. This was the last one, so others may be missing.",
+  "@activityMore": {
+    "description": "Below a refused entry on the activity page, when the server stopped recording refusals for a while."
   }
 }

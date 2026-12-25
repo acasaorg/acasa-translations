@@ -1614,5 +1614,30 @@
   "@errorNotificationSendFailed": {
     "x-author": "ai",
     "x-source": "f4eac22b77ab"
+  },
+  "activityUpdateApproved": "Aprobarea actualizării la {version}",
+  "@activityUpdateApproved": {
+    "x-author": "ai",
+    "x-source": "1b7a1781c4a7"
+  },
+  "activityUpdateList": "Verificarea listei de actualizări",
+  "@activityUpdateList": {
+    "x-author": "ai",
+    "x-source": "24c295fbc9a0"
+  },
+  "activityUpdateStart": "Pornirea actualizării la {version}",
+  "@activityUpdateStart": {
+    "x-author": "ai",
+    "x-source": "7f694d687aa6"
+  },
+  "activityTaskUpdate": "Descărcarea unei actualizări acasa",
+  "@activityTaskUpdate": {
+    "x-author": "ai",
+    "x-source": "129787750511"
+  },
+  "activityMore": "În 24 de ore se înregistrează cel mult 100 de refuzuri. Acesta a fost ultimul, așa că pot lipsi altele.",
+  "@activityMore": {
+    "x-author": "ai",
+    "x-source": "cd91bb96ff41"
   }
 }
