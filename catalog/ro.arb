@@ -984,5 +984,635 @@
   "@errorNoSpace": {
     "x-author": "ai",
     "x-source": "2e8e8f0d7e29"
+  },
+  "alertTestTitle": "Alertă de test de la acasa",
+  "@alertTestTitle": {
+    "x-author": "ai",
+    "x-source": "1f74a824f792"
+  },
+  "alertTestBody": "Aceasta este o alertă de test. Datele tale sunt în siguranță și nu trebuie să faci nimic. Canalul tău de notificări funcționează.",
+  "@alertTestBody": {
+    "x-author": "ai",
+    "x-source": "853c0e193e87"
+  },
+  "alertDiskSpaceLowTitle": "Spațiul pe discul serverului scade",
+  "@alertDiskSpaceLowTitle": {
+    "x-author": "ai",
+    "x-source": "cde14ee1af28"
+  },
+  "alertDiskSpaceLowBody": "Mai sunt doar {free} ({percent}%) liberi pe discul serverului. Datele existente sunt în siguranță, dar încărcările și actualizările se pot opri dacă discul se umple. Eliberează spațiu sau adaugă un disc mai mare.",
+  "@alertDiskSpaceLowBody": {
+    "x-author": "ai",
+    "x-source": "d91fc25f4000"
+  },
+  "alertDiskSpaceCriticalTitle": "Discul serverului este aproape plin",
+  "@alertDiskSpaceCriticalTitle": {
+    "x-author": "ai",
+    "x-source": "f0d6a444314b"
+  },
+  "alertDiskSpaceCriticalBody": "Mai sunt doar {free} ({percent}%) liberi pe discul serverului. Încărcările noi, copiile de siguranță și modificările pot eșua, iar datele nesalvate se pot pierde. Eliberează spațiu imediat.",
+  "@alertDiskSpaceCriticalBody": {
+    "x-author": "ai",
+    "x-source": "6b701a421037"
+  },
+  "alertDiskSpaceOkTitle": "Spațiul pe discul serverului a revenit la normal",
+  "@alertDiskSpaceOkTitle": {
+    "x-author": "ai",
+    "x-source": "bad839cb109c"
+  },
+  "alertDiskSpaceOkBody": "Discul serverului are acum {free} ({percent}%) liberi. Datele tale sunt în siguranță, iar încărcările și actualizările pot continua normal. Nu mai trebuie să faci nimic.",
+  "@alertDiskSpaceOkBody": {
+    "x-author": "ai",
+    "x-source": "e63be55f8d97"
+  },
+  "alertDiskReadonlyTitle": "Discul serverului a trecut în modul doar citire",
+  "@alertDiskReadonlyTitle": {
+    "x-author": "ai",
+    "x-source": "40b8913616c9"
+  },
+  "alertDiskReadonlyBody": "Sistemul de fișiere al serverului este montat doar pentru citire. Îți poți citi datele, dar nu se mai poate salva nimic nou și discul ar putea avea probleme. Verifică starea discului și jurnalele serverului înainte de a reporni.",
+  "@alertDiskReadonlyBody": {
+    "x-author": "ai",
+    "x-source": "365a5c9ac618"
+  },
+  "alertDiskWritableTitle": "Discul serverului permite din nou scrierea",
+  "@alertDiskWritableTitle": {
+    "x-author": "ai",
+    "x-source": "9eef1d1f2ce5"
+  },
+  "alertDiskWritableBody": "Sistemul de fișiere al serverului permite din nou scrierea. Datele pot fi salvate normal. Verifică ultimele copii de siguranță ca să fii sigur că totul este intact.",
+  "@alertDiskWritableBody": {
+    "x-author": "ai",
+    "x-source": "2112243dd599"
+  },
+  "alertBtrfsMissingDeviceTitle": "{count, plural, one {# disc lipsește dintr-un grup de discuri Btrfs} few {# discuri lipsesc dintr-un grup de discuri Btrfs} other {# de discuri lipsesc dintr-un grup de discuri Btrfs}}",
+  "@alertBtrfsMissingDeviceTitle": {
+    "x-author": "ai",
+    "x-source": "9960034a6bd4"
+  },
+  "alertBtrfsMissingDeviceBody": "{count, plural, one {# disc dintr-un grup de discuri Btrfs nu mai răspunde.} few {# discuri dintr-un grup de discuri Btrfs nu mai răspund.} other {# de discuri dintr-un grup de discuri Btrfs nu mai răspund.}} Datele tale riscă să se piardă dacă cedează încă un disc. Verifică cablurile și înlocuiește discul lipsă înainte de a scrie date noi.",
+  "@alertBtrfsMissingDeviceBody": {
+    "x-author": "ai",
+    "x-source": "56b083ea09ed"
+  },
+  "alertBtrfsReadonlyTitle": "{count, plural, one {# grup de discuri Btrfs a trecut în modul doar citire} few {# grupuri de discuri Btrfs au trecut în modul doar citire} other {# de grupuri de discuri Btrfs au trecut în modul doar citire}}",
+  "@alertBtrfsReadonlyTitle": {
+    "x-author": "ai",
+    "x-source": "8e125cf290ea"
+  },
+  "alertBtrfsReadonlyBody": "{count, plural, one {# sistem de fișiere Btrfs a trecut în modul doar citire ca să se protejeze.} few {# sisteme de fișiere Btrfs au trecut în modul doar citire ca să se protejeze.} other {# de sisteme de fișiere Btrfs au trecut în modul doar citire ca să se protejeze.}} Fișierele existente pot fi citite, dar scrierea este blocată. Fă o copie de siguranță a fișierelor importante și verifică starea discurilor.",
+  "@alertBtrfsReadonlyBody": {
+    "x-author": "ai",
+    "x-source": "aff10cedb603"
+  },
+  "alertBtrfsOkTitle": "Stocarea Btrfs este din nou sănătoasă",
+  "@alertBtrfsOkTitle": {
+    "x-author": "ai",
+    "x-source": "8d194ec00992"
+  },
+  "alertBtrfsOkBody": "Toate grupurile de discuri Btrfs montate au toate discurile prezente și permit scrierea. Datele pot fi salvate normal. Nu mai trebuie să faci nimic.",
+  "@alertBtrfsOkBody": {
+    "x-author": "ai",
+    "x-source": "c740e7298a8c"
+  },
+  "alertHostdUnavailableTitle": "Serviciul de sistem nu mai răspunde",
+  "@alertHostdUnavailableTitle": {
+    "x-author": "ai",
+    "x-source": "929da94e6fad"
+  },
+  "alertHostdUnavailableBody": "acasa-hostd nu mai răspunde la cereri. Fișierele tale sunt în siguranță, dar schimbările de administrator, acțiunile pe discuri și actualizările nu pot rula până nu revine. Verifică acasa-hostd pe server cu acasa doctor.",
+  "@alertHostdUnavailableBody": {
+    "x-author": "ai",
+    "x-source": "f5c91da263f3"
+  },
+  "alertHostdAuditBrokenTitle": "Jurnalul de audit nu poate fi scris",
+  "@alertHostdAuditBrokenTitle": {
+    "x-author": "ai",
+    "x-source": "8b5fb9352918"
+  },
+  "alertHostdAuditBrokenBody": "acasa-hostd nu poate scrie în jurnalul de audit. Datele existente sunt în siguranță, dar toate schimbările de administrator sunt oprite până când jurnalul funcționează din nou. Verifică spațiul liber și permisiunile pe server.",
+  "@alertHostdAuditBrokenBody": {
+    "x-author": "ai",
+    "x-source": "21fc8f35d0eb"
+  },
+  "alertHostdCredentialsDamagedTitle": "Datele de conectare ale administratorilor sunt deteriorate",
+  "@alertHostdCredentialsDamagedTitle": {
+    "x-author": "ai",
+    "x-source": "11d73dc96b2f"
+  },
+  "alertHostdCredentialsDamagedBody": "acasa-hostd nu poate citi fișierul cu datele de conectare ale administratorilor. Fișierele tale nu au fost afectate, dar acțiunile de administrator și conectările sunt blocate. Rulează acasa admin reset pe server ca să setezi un nou cont de administrator.",
+  "@alertHostdCredentialsDamagedBody": {
+    "x-author": "ai",
+    "x-source": "a297e481c9bb"
+  },
+  "alertHostdRecoveredTitle": "Serviciul de sistem funcționează din nou",
+  "@alertHostdRecoveredTitle": {
+    "x-author": "ai",
+    "x-source": "0e48c86e986f"
+  },
+  "alertHostdRecoveredBody": "acasa-hostd răspunde din nou normal. Datele tale sunt în siguranță și acțiunile de administrator pot rula ca de obicei. Nu mai trebuie să faci nimic.",
+  "@alertHostdRecoveredBody": {
+    "x-author": "ai",
+    "x-source": "6ea969c26a54"
+  },
+  "alertDatabaseDamagedTitle": "Verificarea bazei de date a serverului a eșuat",
+  "@alertDatabaseDamagedTitle": {
+    "x-author": "ai",
+    "x-source": "9ad94e2e8c90"
+  },
+  "alertDatabaseDamagedBody": "acasa.db a eșuat verificarea de integritate sau nu poate fi citită. Fișierele tale personale nu au fost afectate, dar conturile și setările serverului pot fi afectate. Rulează acasa doctor pe server și restaurează dintr-o copie de siguranță dacă este nevoie.",
+  "@alertDatabaseDamagedBody": {
+    "x-author": "ai",
+    "x-source": "2a64eed3c9cb"
+  },
+  "alertDatabaseOkTitle": "Baza de date a serverului este din nou sănătoasă",
+  "@alertDatabaseOkTitle": {
+    "x-author": "ai",
+    "x-source": "986be3a0d6ce"
+  },
+  "alertDatabaseOkBody": "acasa.db a trecut verificarea de sănătate. Conturile și setările sunt protejate și pot fi citite normal. Nu mai trebuie să faci nimic.",
+  "@alertDatabaseOkBody": {
+    "x-author": "ai",
+    "x-source": "f591bfe2afae"
+  },
+  "alertMemoryLowTitle": "Memoria serverului este aproape plină",
+  "@alertMemoryLowTitle": {
+    "x-author": "ai",
+    "x-source": "430054f1d81a"
+  },
+  "alertMemoryLowBody": "Mai sunt doar {available} de memorie disponibilă. Datele salvate sunt în siguranță, dar aplicațiile care rulează pot încetini sau se pot opri. Închide aplicațiile nefolosite sau repornește serverul dacă situația continuă.",
+  "@alertMemoryLowBody": {
+    "x-author": "ai",
+    "x-source": "8729d81a7b8a"
+  },
+  "alertMemoryOkTitle": "Memoria serverului a revenit la normal",
+  "@alertMemoryOkTitle": {
+    "x-author": "ai",
+    "x-source": "858d9b893cc4"
+  },
+  "alertMemoryOkBody": "Memoria disponibilă a revenit la {available}. Datele tale sunt în siguranță și aplicațiile pot rula normal. Nu mai trebuie să faci nimic.",
+  "@alertMemoryOkBody": {
+    "x-author": "ai",
+    "x-source": "54b9986addc7"
+  },
+  "alertClockWrongTitle": "Ceasul serverului este greșit",
+  "@alertClockWrongTitle": {
+    "x-author": "ai",
+    "x-source": "cdf61a023116"
+  },
+  "alertClockWrongBody": "Ceasul serverului este setat pe anul {year}. Fișierele tale sunt în siguranță, dar conexiunile securizate, actualizările și sarcinile programate pot eșua. Verifică sincronizarea orei pe server.",
+  "@alertClockWrongBody": {
+    "x-author": "ai",
+    "x-source": "6582d3c8747c"
+  },
+  "alertClockOkTitle": "Ceasul serverului este din nou corect",
+  "@alertClockOkTitle": {
+    "x-author": "ai",
+    "x-source": "d7e907390a04"
+  },
+  "alertClockOkBody": "Ceasul serverului arată din nou o oră validă. Datele tale sunt în siguranță, iar conexiunile securizate și actualizările funcționează normal. Nu mai trebuie să faci nimic.",
+  "@alertClockOkBody": {
+    "x-author": "ai",
+    "x-source": "c2b947b988cc"
+  },
+  "alertUnknownTitle": "Alertă de la server: {code}",
+  "@alertUnknownTitle": {
+    "x-author": "ai",
+    "x-source": "1dd873d5921b"
+  },
+  "alertUnknownBody": "Serverul a raportat „{code}”. Este posibil ca datele tale să aibă nevoie de atenție. Deschide acasa pentru mai multe detalii.",
+  "@alertUnknownBody": {
+    "x-author": "ai",
+    "x-source": "7680f9c42f20"
+  },
+  "navAlerts": "Alerte",
+  "@navAlerts": {
+    "x-author": "ai",
+    "x-source": "f62e9267d196"
+  },
+  "navAlertChannels": "Canale de alerte",
+  "@navAlertChannels": {
+    "x-author": "ai",
+    "x-source": "9879918a78d2"
+  },
+  "alertsUnreadLabel": "{count, plural, one {Alerte, # necitită} few {Alerte, # necitite} other {Alerte, # de alerte necitite}}",
+  "@alertsUnreadLabel": {
+    "x-author": "ai",
+    "x-source": "59de99f75bd6"
+  },
+  "alertsIntro": "Probleme și schimbări de stare de pe serverul tău.",
+  "@alertsIntro": {
+    "x-author": "ai",
+    "x-source": "bf23d2dc5561"
+  },
+  "alertsLoading": "Se încarcă alertele",
+  "@alertsLoading": {
+    "x-author": "ai",
+    "x-source": "fdce6efb4993"
+  },
+  "alertsNone": "Nicio alertă acum. Totul este liniștit.",
+  "@alertsNone": {
+    "x-author": "ai",
+    "x-source": "faa55711adca"
+  },
+  "alertsUnread": "Necitită",
+  "@alertsUnread": {
+    "x-author": "ai",
+    "x-source": "1b9f384c1436"
+  },
+  "alertsRead": "Citită",
+  "@alertsRead": {
+    "x-author": "ai",
+    "x-source": "9b9a8d05a7ec"
+  },
+  "alertsMarkRead": "Marchează ca citită",
+  "@alertsMarkRead": {
+    "x-author": "ai",
+    "x-source": "50c8b81faf51"
+  },
+  "alertsMarkAllRead": "Marchează tot ca citit",
+  "@alertsMarkAllRead": {
+    "x-author": "ai",
+    "x-source": "d7592650e1c9"
+  },
+  "alertsDelete": "Șterge",
+  "@alertsDelete": {
+    "x-author": "ai",
+    "x-source": "e2d0a54968ea"
+  },
+  "alertsDeleteTitle": "Ștergi această alertă?",
+  "@alertsDeleteTitle": {
+    "x-author": "ai",
+    "x-source": "b201de10e77e"
+  },
+  "alertsDeleteText": "Va fi ștearsă din lista de alerte. Nu schimbă nimic pe server.",
+  "@alertsDeleteText": {
+    "x-author": "ai",
+    "x-source": "325efaf510a9"
+  },
+  "alertsLimitNotice": "Se afișează {count, plural, one {cea mai nouă # alertă} few {cele mai noi # alerte} other {cele mai noi # de alerte}}. Alertele mai vechi nu sunt afișate aici.",
+  "@alertsLimitNotice": {
+    "x-author": "ai",
+    "x-source": "0dcc6e70de5e"
+  },
+  "alertsShowDeliveries": "Starea livrării",
+  "@alertsShowDeliveries": {
+    "x-author": "ai",
+    "x-source": "045b87610cc6"
+  },
+  "alertsHideDeliveries": "Ascunde starea livrării",
+  "@alertsHideDeliveries": {
+    "x-author": "ai",
+    "x-source": "a3d6c63e5cd3"
+  },
+  "alertsDeliveriesLoading": "Se încarcă starea livrării",
+  "@alertsDeliveriesLoading": {
+    "x-author": "ai",
+    "x-source": "8924cf014b64"
+  },
+  "alertsDeliveriesNone": "Niciun canal nu a trimis această alertă.",
+  "@alertsDeliveriesNone": {
+    "x-author": "ai",
+    "x-source": "02ab42afb92b"
+  },
+  "alertsDeliverySent": "Trimisă",
+  "@alertsDeliverySent": {
+    "x-author": "ai",
+    "x-source": "c16bc82bf1f0"
+  },
+  "alertsDeliveryFailed": "Eșuată",
+  "@alertsDeliveryFailed": {
+    "x-author": "ai",
+    "x-source": "031a8f0f659d"
+  },
+  "alertsDeliveryUnknownChannel": "Canal șters",
+  "@alertsDeliveryUnknownChannel": {
+    "x-author": "ai",
+    "x-source": "fc885bbb25d5"
+  },
+  "alertSeverityInfo": "Informare",
+  "@alertSeverityInfo": {
+    "x-author": "ai",
+    "x-source": "170322a32f3c"
+  },
+  "alertSeverityWarning": "Avertisment",
+  "@alertSeverityWarning": {
+    "x-author": "ai",
+    "x-source": "e981ddae45d8"
+  },
+  "alertSeverityCritical": "Critic",
+  "@alertSeverityCritical": {
+    "x-author": "ai",
+    "x-source": "427dd2969bd1"
+  },
+  "channelsIntro": "Trimite alerte prin e-mail, ntfy sau webhook când ceva are nevoie de atenție.",
+  "@channelsIntro": {
+    "x-author": "ai",
+    "x-source": "99252021c41c"
+  },
+  "channelsManageLink": "Gestionează canalele",
+  "@channelsManageLink": {
+    "x-author": "ai",
+    "x-source": "97d20868156f"
+  },
+  "channelsBackToInbox": "Înapoi la alerte",
+  "@channelsBackToInbox": {
+    "x-author": "ai",
+    "x-source": "a875a8f75a0c"
+  },
+  "channelsLoading": "Se încarcă canalele de notificări",
+  "@channelsLoading": {
+    "x-author": "ai",
+    "x-source": "a8a5f2bd259f"
+  },
+  "channelsNone": "Niciun canal încă. Alertele apar totuși în această listă.",
+  "@channelsNone": {
+    "x-author": "ai",
+    "x-source": "fdda6881e8de"
+  },
+  "channelAdd": "Adaugă canal",
+  "@channelAdd": {
+    "x-author": "ai",
+    "x-source": "62f66a6abadc"
+  },
+  "channelAddText": "Alege cum trimite acest server alerte în afara interfeței web.",
+  "@channelAddText": {
+    "x-author": "ai",
+    "x-source": "4564bdfa4e30"
+  },
+  "channelEdit": "Modifică",
+  "@channelEdit": {
+    "x-author": "ai",
+    "x-source": "464c4ffd019e"
+  },
+  "channelEditTitle": "Modifică {name}",
+  "@channelEditTitle": {
+    "x-author": "ai",
+    "x-source": "2313fe21ea84"
+  },
+  "channelDeleteTitle": "Ștergi {name}?",
+  "@channelDeleteTitle": {
+    "x-author": "ai",
+    "x-source": "a4b982a9e0bc"
+  },
+  "channelDeleteText": "Acest canal nu va mai primi alerte. Alertele deja existente rămân în listă.",
+  "@channelDeleteText": {
+    "x-author": "ai",
+    "x-source": "8f54b38345cb"
+  },
+  "channelTest": "Trimite test",
+  "@channelTest": {
+    "x-author": "ai",
+    "x-source": "22d7b11d40c9"
+  },
+  "channelTestSent": "Alerta de test a fost trimisă.",
+  "@channelTestSent": {
+    "x-author": "ai",
+    "x-source": "26129320cb46"
+  },
+  "channelTestFailed": "Alerta de test a eșuat: {reason}",
+  "@channelTestFailed": {
+    "x-author": "ai",
+    "x-source": "bf2263c56acb"
+  },
+  "channelKindLabel": "Tip",
+  "@channelKindLabel": {
+    "x-author": "ai",
+    "x-source": "f5387f9bb6ed"
+  },
+  "channelKindEmail": "E-mail (SMTP)",
+  "@channelKindEmail": {
+    "x-author": "ai",
+    "x-source": "1ff51d1f7e3b"
+  },
+  "channelKindNtfy": "ntfy",
+  "@channelKindNtfy": {
+    "x-author": "ai",
+    "x-source": "1d8ada3e1183"
+  },
+  "channelKindWebhook": "Webhook",
+  "@channelKindWebhook": {
+    "x-author": "ai",
+    "x-source": "4814f62c108d"
+  },
+  "channelEnabled": "Activ",
+  "@channelEnabled": {
+    "x-author": "ai",
+    "x-source": "92c1cdfdf4cb"
+  },
+  "channelDisabled": "Dezactivat",
+  "@channelDisabled": {
+    "x-author": "ai",
+    "x-source": "75081b593d15"
+  },
+  "channelTurnOn": "Activează",
+  "@channelTurnOn": {
+    "x-author": "ai",
+    "x-source": "5a1f096a0d8d"
+  },
+  "channelTurnOff": "Dezactivează",
+  "@channelTurnOff": {
+    "x-author": "ai",
+    "x-source": "06f0e210b27d"
+  },
+  "channelMinSeverityLabel": "Severitate minimă",
+  "@channelMinSeverityLabel": {
+    "x-author": "ai",
+    "x-source": "4f0b011effef"
+  },
+  "channelLanguageLabel": "Limba alertelor",
+  "@channelLanguageLabel": {
+    "x-author": "ai",
+    "x-source": "5816011f8057"
+  },
+  "channelLanguageEnglish": "Engleză",
+  "@channelLanguageEnglish": {
+    "x-author": "ai",
+    "x-source": "ba118bf7fc9c"
+  },
+  "channelLanguageRomanian": "Română",
+  "@channelLanguageRomanian": {
+    "x-author": "ai",
+    "x-source": "096b861df653"
+  },
+  "channelHostLabel": "Server SMTP",
+  "@channelHostLabel": {
+    "x-author": "ai",
+    "x-source": "72817b3173b3"
+  },
+  "channelPortLabel": "Port",
+  "@channelPortLabel": {
+    "x-author": "ai",
+    "x-source": "72e9a59f5a1d"
+  },
+  "channelTlsLabel": "Criptare",
+  "@channelTlsLabel": {
+    "x-author": "ai",
+    "x-source": "82f4e719a19c"
+  },
+  "channelTlsStarttls": "STARTTLS (recomandat)",
+  "@channelTlsStarttls": {
+    "x-author": "ai",
+    "x-source": "4bad96181503"
+  },
+  "channelTlsTls": "TLS (port 465)",
+  "@channelTlsTls": {
+    "x-author": "ai",
+    "x-source": "d61cb5ad1f14"
+  },
+  "channelTlsNone": "Fără criptare",
+  "@channelTlsNone": {
+    "x-author": "ai",
+    "x-source": "2c0b76023387"
+  },
+  "channelUsernameLabel": "Utilizator (opțional)",
+  "@channelUsernameLabel": {
+    "x-author": "ai",
+    "x-source": "e946bdfe2535"
+  },
+  "channelFromLabel": "Adresa expeditorului",
+  "@channelFromLabel": {
+    "x-author": "ai",
+    "x-source": "d465bcfa3695"
+  },
+  "channelToLabel": "Destinatari",
+  "@channelToLabel": {
+    "x-author": "ai",
+    "x-source": "1e8568a82c26"
+  },
+  "channelToHelp": "Separă mai multe adrese de e-mail prin virgulă.",
+  "@channelToHelp": {
+    "x-author": "ai",
+    "x-source": "a6485e653fac"
+  },
+  "channelNtfyServerLabel": "Adresa serverului ntfy",
+  "@channelNtfyServerLabel": {
+    "x-author": "ai",
+    "x-source": "ac12f7955381"
+  },
+  "channelNtfyTopicLabel": "Subiect (topic)",
+  "@channelNtfyTopicLabel": {
+    "x-author": "ai",
+    "x-source": "7e61847d61d6"
+  },
+  "channelWebhookUrlLabel": "Adresa webhook",
+  "@channelWebhookUrlLabel": {
+    "x-author": "ai",
+    "x-source": "84805a7574a8"
+  },
+  "channelSecretEmailLabel": "Secret SMTP",
+  "@channelSecretEmailLabel": {
+    "x-author": "ai",
+    "x-source": "6d9633c43451"
+  },
+  "channelSecretNtfyLabel": "Secret de acces (opțional)",
+  "@channelSecretNtfyLabel": {
+    "x-author": "ai",
+    "x-source": "1a92452bf14e"
+  },
+  "channelSecretWebhookLabel": "Secret de semnare (opțional)",
+  "@channelSecretWebhookLabel": {
+    "x-author": "ai",
+    "x-source": "844ba7e6d13a"
+  },
+  "channelSecretStored": "Secret salvat",
+  "@channelSecretStored": {
+    "x-author": "ai",
+    "x-source": "3164fd0b3bfc"
+  },
+  "channelSecretNotSet": "Fără secret salvat",
+  "@channelSecretNotSet": {
+    "x-author": "ai",
+    "x-source": "1311615ff0c2"
+  },
+  "channelSecretKeepHelp": "Există deja un secret salvat. Lasă gol ca să îl păstrezi.",
+  "@channelSecretKeepHelp": {
+    "x-author": "ai",
+    "x-source": "ed9ef1b5bf11"
+  },
+  "channelSecretClear": "Șterge secretul salvat",
+  "@channelSecretClear": {
+    "x-author": "ai",
+    "x-source": "c6f7790c257e"
+  },
+  "channelSecretDestinationHelp": "Ai schimbat destinația sau ai oprit criptarea. Introdu din nou secretul sau alege să îl ștergi, ca secretul vechi să nu fie trimis la alt server.",
+  "@channelSecretDestinationHelp": {
+    "x-author": "ai",
+    "x-source": "84ea90f87b6c"
+  },
+  "channelLastSent": "Ultima trimitere {ago}",
+  "@channelLastSent": {
+    "x-author": "ai",
+    "x-source": "14e929f4607e"
+  },
+  "channelNeverSent": "Nu s-a trimis încă",
+  "@channelNeverSent": {
+    "x-author": "ai",
+    "x-source": "28cb78294df5"
+  },
+  "channelLastError": "Ultima eroare: {reason}",
+  "@channelLastError": {
+    "x-author": "ai",
+    "x-source": "2e585cfd39e7"
+  },
+  "channelErrorAuthFailed": "Serverul a respins utilizatorul sau secretul.",
+  "@channelErrorAuthFailed": {
+    "x-author": "ai",
+    "x-source": "c865b10adf66"
+  },
+  "channelErrorTlsFailed": "Nu s-a putut stabili o conexiune TLS securizată.",
+  "@channelErrorTlsFailed": {
+    "x-author": "ai",
+    "x-source": "87782f7e3c66"
+  },
+  "channelErrorConnectionFailed": "Nu s-a putut realiza conexiunea la serverul destinație.",
+  "@channelErrorConnectionFailed": {
+    "x-author": "ai",
+    "x-source": "d0f9898864ed"
+  },
+  "channelErrorTimeout": "Serverul destinație a răspuns prea greu.",
+  "@channelErrorTimeout": {
+    "x-author": "ai",
+    "x-source": "ac741a01f3df"
+  },
+  "channelErrorHttpError": "Serverul destinație a întors o eroare.",
+  "@channelErrorHttpError": {
+    "x-author": "ai",
+    "x-source": "a9fc7c1ce94c"
+  },
+  "channelErrorSmtpFailed": "Serverul de e-mail a refuzat mesajul.",
+  "@channelErrorSmtpFailed": {
+    "x-author": "ai",
+    "x-source": "f1c8445805d9"
+  },
+  "channelErrorInvalidChannel": "Setările canalului nu sunt valide.",
+  "@channelErrorInvalidChannel": {
+    "x-author": "ai",
+    "x-source": "01b510fb8cda"
+  },
+  "channelErrorSendFailed": "Trimiterea alertei a eșuat.",
+  "@channelErrorSendFailed": {
+    "x-author": "ai",
+    "x-source": "85b1c41a649c"
+  },
+  "errorInvalidChannel": "Verifică setările canalului. Dacă ai schimbat serverul sau ai oprit criptarea cât timp există un secret salvat, introdu din nou secretul sau șterge-l.",
+  "@errorInvalidChannel": {
+    "x-author": "ai",
+    "x-source": "aa9aba989b2a"
+  },
+  "errorChannelNotFound": "Acest canal de notificări nu mai există.",
+  "@errorChannelNotFound": {
+    "x-author": "ai",
+    "x-source": "ac4ef347fcf5"
+  },
+  "errorAlertNotFound": "Această alertă nu mai există.",
+  "@errorAlertNotFound": {
+    "x-author": "ai",
+    "x-source": "119b85ef321b"
+  },
+  "errorNotificationSendFailed": "Alerta de test nu a putut fi trimisă.",
+  "@errorNotificationSendFailed": {
+    "x-author": "ai",
+    "x-source": "f4eac22b77ab"
   }
 }

@@ -1007,5 +1007,613 @@
   "errorNoSpace": "There isn't enough space on the disk.",
   "@errorNoSpace": {
     "description": "When something can't start because the disk is too full."
+  },
+  "alertTestTitle": "Test alert from acasa",
+  "@alertTestTitle": {
+    "description": "Title of the test alert sent to verify a notification channel."
+  },
+  "alertTestBody": "This is a test alert. Your data is safe and nothing needs attention. Your notification channel is working.",
+  "@alertTestBody": {
+    "description": "Body of the test alert sent to verify a notification channel."
+  },
+  "alertDiskSpaceLowTitle": "Server disk space is getting low",
+  "@alertDiskSpaceLowTitle": {
+    "description": "Title when free space on the server data disk is low."
+  },
+  "alertDiskSpaceLowBody": "Only {free} ({percent}%) is free on the server disk. Your existing data is safe, but uploads and updates may stop working if the disk fills up. Free up space or add a larger disk.",
+  "@alertDiskSpaceLowBody": {
+    "description": "Body when free space on the server data disk is low.",
+    "placeholders": {
+      "free": {
+        "example": "1.8 GB"
+      },
+      "percent": {
+        "example": "8.4"
+      }
+    }
+  },
+  "alertDiskSpaceCriticalTitle": "Server disk is almost full",
+  "@alertDiskSpaceCriticalTitle": {
+    "description": "Title when free space on the server data disk is critically low."
+  },
+  "alertDiskSpaceCriticalBody": "Only {free} ({percent}%) is free on the server disk. New uploads, backups and settings changes may fail and unsaved work can be lost. Free up space right away.",
+  "@alertDiskSpaceCriticalBody": {
+    "description": "Body when free space on the server data disk is critically low.",
+    "placeholders": {
+      "free": {
+        "example": "600 MB"
+      },
+      "percent": {
+        "example": "2.1"
+      }
+    }
+  },
+  "alertDiskSpaceOkTitle": "Server disk space is back to normal",
+  "@alertDiskSpaceOkTitle": {
+    "description": "Title when free space on the server data disk recovers."
+  },
+  "alertDiskSpaceOkBody": "The server disk now has {free} ({percent}%) free. Your data is safe and uploads and updates can continue normally. No further action is needed.",
+  "@alertDiskSpaceOkBody": {
+    "description": "Body when free space on the server data disk recovers.",
+    "placeholders": {
+      "free": {
+        "example": "42 GB"
+      },
+      "percent": {
+        "example": "38.0"
+      }
+    }
+  },
+  "alertDiskReadonlyTitle": "Server disk switched to read-only",
+  "@alertDiskReadonlyTitle": {
+    "description": "Title when the server data filesystem is mounted read-only."
+  },
+  "alertDiskReadonlyBody": "The server data filesystem is mounted read-only. You can still read your data, but nothing new can be saved and the disk may be failing. Check disk health and server logs before restarting.",
+  "@alertDiskReadonlyBody": {
+    "description": "Body when the server data filesystem is mounted read-only."
+  },
+  "alertDiskWritableTitle": "Server disk is writable again",
+  "@alertDiskWritableTitle": {
+    "description": "Title when the server data filesystem becomes writable again."
+  },
+  "alertDiskWritableBody": "The server data filesystem is writable again. Your data can be saved normally. Check your recent backups to be sure everything is intact.",
+  "@alertDiskWritableBody": {
+    "description": "Body when the server data filesystem becomes writable again."
+  },
+  "alertBtrfsMissingDeviceTitle": "{count, plural, one {# disk is missing from a Btrfs pool} other {# disks are missing from a Btrfs pool}}",
+  "@alertBtrfsMissingDeviceTitle": {
+    "description": "Title when one or more disks in a mounted Btrfs pool are missing.",
+    "placeholders": {
+      "count": {
+        "example": "1"
+      }
+    }
+  },
+  "alertBtrfsMissingDeviceBody": "{count, plural, one {# disk in a Btrfs pool can no longer be reached.} other {# disks in a Btrfs pool can no longer be reached.}} Your data is at risk of loss if another disk fails. Check cables and replace the missing disk before writing more data.",
+  "@alertBtrfsMissingDeviceBody": {
+    "description": "Body when one or more disks in a mounted Btrfs pool are missing.",
+    "placeholders": {
+      "count": {
+        "example": "2"
+      }
+    }
+  },
+  "alertBtrfsReadonlyTitle": "{count, plural, one {# Btrfs pool switched to read-only} other {# Btrfs pools switched to read-only}}",
+  "@alertBtrfsReadonlyTitle": {
+    "description": "Title when one or more mounted Btrfs pools turn read-only.",
+    "placeholders": {
+      "count": {
+        "example": "1"
+      }
+    }
+  },
+  "alertBtrfsReadonlyBody": "{count, plural, one {# Btrfs filesystem turned read-only to protect itself.} other {# Btrfs filesystems turned read-only to protect themselves.}} Your existing files can still be read, but writes are blocked. Back up important files and check disk health.",
+  "@alertBtrfsReadonlyBody": {
+    "description": "Body when one or more mounted Btrfs pools turn read-only.",
+    "placeholders": {
+      "count": {
+        "example": "2"
+      }
+    }
+  },
+  "alertBtrfsOkTitle": "Btrfs storage is healthy again",
+  "@alertBtrfsOkTitle": {
+    "description": "Title when Btrfs storage recovers."
+  },
+  "alertBtrfsOkBody": "All mounted Btrfs pools report every disk present and writable. Your data can be saved normally. No further action is needed.",
+  "@alertBtrfsOkBody": {
+    "description": "Body when Btrfs storage recovers."
+  },
+  "alertHostdUnavailableTitle": "System helper stopped answering",
+  "@alertHostdUnavailableTitle": {
+    "description": "Title when acasa-hostd stops answering health checks."
+  },
+  "alertHostdUnavailableBody": "acasa-hostd is not answering requests. Your files are safe, but admin changes, disk actions and updates cannot run until it comes back. Check acasa-hostd on the server with acasa doctor.",
+  "@alertHostdUnavailableBody": {
+    "description": "Body when acasa-hostd stops answering health checks."
+  },
+  "alertHostdAuditBrokenTitle": "Audit log cannot be written",
+  "@alertHostdAuditBrokenTitle": {
+    "description": "Title when acasa-hostd cannot write to its audit log."
+  },
+  "alertHostdAuditBrokenBody": "acasa-hostd cannot write to its audit log. Your existing data is safe, but all admin changes are paused until the log works again. Check free disk space and permissions on the server.",
+  "@alertHostdAuditBrokenBody": {
+    "description": "Body when acasa-hostd cannot write to its audit log."
+  },
+  "alertHostdCredentialsDamagedTitle": "Admin credentials are damaged",
+  "@alertHostdCredentialsDamagedTitle": {
+    "description": "Title when acasa-hostd reports damaged admin credentials."
+  },
+  "alertHostdCredentialsDamagedBody": "acasa-hostd cannot read the admin credentials file. Your files are untouched, but admin actions and sign-ins are blocked. Run acasa admin reset on the server to set a new admin login.",
+  "@alertHostdCredentialsDamagedBody": {
+    "description": "Body when acasa-hostd reports damaged admin credentials."
+  },
+  "alertHostdRecoveredTitle": "System helper is healthy again",
+  "@alertHostdRecoveredTitle": {
+    "description": "Title when acasa-hostd recovers."
+  },
+  "alertHostdRecoveredBody": "acasa-hostd is answering normally again. Your data is safe and admin actions can run as usual. No further action is needed.",
+  "@alertHostdRecoveredBody": {
+    "description": "Body when acasa-hostd recovers."
+  },
+  "alertDatabaseDamagedTitle": "Server database check failed",
+  "@alertDatabaseDamagedTitle": {
+    "description": "Title when acasa.db fails its health check."
+  },
+  "alertDatabaseDamagedBody": "acasa.db failed its integrity check or cannot be read. Your user files are untouched, but accounts and server settings may be affected. Run acasa doctor on the server and restore from a backup if needed.",
+  "@alertDatabaseDamagedBody": {
+    "description": "Body when acasa.db fails its health check."
+  },
+  "alertDatabaseOkTitle": "Server database is healthy again",
+  "@alertDatabaseOkTitle": {
+    "description": "Title when acasa.db passes its health check again."
+  },
+  "alertDatabaseOkBody": "acasa.db passed its health check. Accounts and settings are readable and private. No further action is needed.",
+  "@alertDatabaseOkBody": {
+    "description": "Body when acasa.db passes its health check again."
+  },
+  "alertMemoryLowTitle": "Server memory is running low",
+  "@alertMemoryLowTitle": {
+    "description": "Title when available server memory drops below the safe floor."
+  },
+  "alertMemoryLowBody": "Only {available} of memory is available. Your stored data is safe, but running apps may slow down or stop. Close unused apps or restart the server if this continues.",
+  "@alertMemoryLowBody": {
+    "description": "Body when available server memory drops below the safe floor.",
+    "placeholders": {
+      "available": {
+        "example": "96 MB"
+      }
+    }
+  },
+  "alertMemoryOkTitle": "Server memory is back to normal",
+  "@alertMemoryOkTitle": {
+    "description": "Title when available server memory recovers."
+  },
+  "alertMemoryOkBody": "Available memory is back to {available}. Your data is safe and apps can run normally. No further action is needed.",
+  "@alertMemoryOkBody": {
+    "description": "Body when available server memory recovers.",
+    "placeholders": {
+      "available": {
+        "example": "1.2 GB"
+      }
+    }
+  },
+  "alertClockWrongTitle": "Server clock is wrong",
+  "@alertClockWrongTitle": {
+    "description": "Title when the server clock year is implausibly old."
+  },
+  "alertClockWrongBody": "The server clock is set to {year}. Your files are safe, but secure connections, updates and scheduled tasks may fail. Check time synchronization on the server.",
+  "@alertClockWrongBody": {
+    "description": "Body when the server clock year is implausibly old.",
+    "placeholders": {
+      "year": {
+        "example": "1970"
+      }
+    }
+  },
+  "alertClockOkTitle": "Server clock is right again",
+  "@alertClockOkTitle": {
+    "description": "Title when the server clock recovers."
+  },
+  "alertClockOkBody": "The server clock is back to a valid time. Your data is safe and secure connections and updates work normally again. No further action is needed.",
+  "@alertClockOkBody": {
+    "description": "Body when the server clock recovers."
+  },
+  "alertUnknownTitle": "Server alert: {code}",
+  "@alertUnknownTitle": {
+    "description": "Fallback title when an alert code is unknown to this version.",
+    "placeholders": {
+      "code": {
+        "example": "custom_alert"
+      }
+    }
+  },
+  "alertUnknownBody": "The server reported \"{code}\". Your data may need attention. Open acasa to see more details.",
+  "@alertUnknownBody": {
+    "description": "Fallback body when an alert code is unknown to this version.",
+    "placeholders": {
+      "code": {
+        "example": "custom_alert"
+      }
+    }
+  },
+  "navAlerts": "Alerts",
+  "@navAlerts": {
+    "description": "Navigation and page title for the alert inbox."
+  },
+  "navAlertChannels": "Alert channels",
+  "@navAlertChannels": {
+    "description": "Navigation and page title for notification channel settings."
+  },
+  "alertsUnreadLabel": "{count, plural, one {Alerts, # unread} other {Alerts, # unread}}",
+  "@alertsUnreadLabel": {
+    "description": "Accessible label on the header link when unread alerts exist.",
+    "placeholders": {
+      "count": {
+        "example": "3"
+      }
+    }
+  },
+  "alertsIntro": "Problems and status changes from your server.",
+  "@alertsIntro": {
+    "description": "Subtitle on the alerts inbox page."
+  },
+  "alertsLoading": "Loading alerts",
+  "@alertsLoading": {
+    "description": "Accessible label for the alerts loading placeholder."
+  },
+  "alertsNone": "No alerts right now. Everything is quiet.",
+  "@alertsNone": {
+    "description": "Shown on the alerts page when the inbox is empty."
+  },
+  "alertsUnread": "Unread",
+  "@alertsUnread": {
+    "description": "Status label for an unread alert."
+  },
+  "alertsRead": "Read",
+  "@alertsRead": {
+    "description": "Status label for a read alert."
+  },
+  "alertsMarkRead": "Mark as read",
+  "@alertsMarkRead": {
+    "description": "Button to mark one alert as read."
+  },
+  "alertsMarkAllRead": "Mark all as read",
+  "@alertsMarkAllRead": {
+    "description": "Button to mark all visible alerts as read."
+  },
+  "alertsDelete": "Delete",
+  "@alertsDelete": {
+    "description": "Button to delete an alert."
+  },
+  "alertsDeleteTitle": "Delete this alert?",
+  "@alertsDeleteTitle": {
+    "description": "Confirmation dialog title before deleting an alert."
+  },
+  "alertsDeleteText": "It will be removed from the inbox. This does not change anything on the server.",
+  "@alertsDeleteText": {
+    "description": "Confirmation dialog explanation before deleting an alert."
+  },
+  "alertsLimitNotice": "Showing the newest {count, plural, one {# alert} other {# alerts}}. Older alerts are not listed here.",
+  "@alertsLimitNotice": {
+    "description": "Notice shown when the inbox reaches the server's 200-alert list limit.",
+    "placeholders": {
+      "count": {
+        "example": "200"
+      }
+    }
+  },
+  "alertsShowDeliveries": "Delivery status",
+  "@alertsShowDeliveries": {
+    "description": "Button to expand per-channel delivery results for an alert."
+  },
+  "alertsHideDeliveries": "Hide delivery status",
+  "@alertsHideDeliveries": {
+    "description": "Button to collapse per-channel delivery results for an alert."
+  },
+  "alertsDeliveriesLoading": "Loading delivery status",
+  "@alertsDeliveriesLoading": {
+    "description": "Shown while loading per-channel delivery results."
+  },
+  "alertsDeliveriesNone": "No channels sent this alert.",
+  "@alertsDeliveriesNone": {
+    "description": "Shown when an alert was not dispatched to any external channel."
+  },
+  "alertsDeliverySent": "Sent",
+  "@alertsDeliverySent": {
+    "description": "Delivery outcome when a channel accepted the alert."
+  },
+  "alertsDeliveryFailed": "Failed",
+  "@alertsDeliveryFailed": {
+    "description": "Delivery outcome when sending to a channel failed."
+  },
+  "alertsDeliveryUnknownChannel": "Removed channel",
+  "@alertsDeliveryUnknownChannel": {
+    "description": "Fallback name when a delivery refers to a deleted channel."
+  },
+  "alertSeverityInfo": "Info",
+  "@alertSeverityInfo": {
+    "description": "Label for info-severity alerts."
+  },
+  "alertSeverityWarning": "Warning",
+  "@alertSeverityWarning": {
+    "description": "Label for warning-severity alerts."
+  },
+  "alertSeverityCritical": "Critical",
+  "@alertSeverityCritical": {
+    "description": "Label for critical-severity alerts."
+  },
+  "channelsIntro": "Send alerts by email, ntfy or webhook when something needs attention.",
+  "@channelsIntro": {
+    "description": "Subtitle on the notification channels page."
+  },
+  "channelsManageLink": "Manage channels",
+  "@channelsManageLink": {
+    "description": "Link from the alert inbox to the channels settings page."
+  },
+  "channelsBackToInbox": "Back to alerts",
+  "@channelsBackToInbox": {
+    "description": "Link from the channels page back to the alert inbox."
+  },
+  "channelsLoading": "Loading notification channels",
+  "@channelsLoading": {
+    "description": "Accessible label for the channels loading placeholder."
+  },
+  "channelsNone": "No channels yet. Alerts still appear in this inbox.",
+  "@channelsNone": {
+    "description": "Shown on the channels page when no notification channels are configured."
+  },
+  "channelAdd": "Add channel",
+  "@channelAdd": {
+    "description": "Button and dialog title to add a notification channel."
+  },
+  "channelAddText": "Choose how this server sends alerts outside the web interface.",
+  "@channelAddText": {
+    "description": "Dialog description when adding a notification channel."
+  },
+  "channelEdit": "Edit",
+  "@channelEdit": {
+    "description": "Button to edit a notification channel."
+  },
+  "channelEditTitle": "Edit {name}",
+  "@channelEditTitle": {
+    "description": "Dialog title when editing a notification channel.",
+    "placeholders": {
+      "name": {
+        "example": "Home email"
+      }
+    }
+  },
+  "channelDeleteTitle": "Delete {name}?",
+  "@channelDeleteTitle": {
+    "description": "Confirmation dialog title when deleting a channel.",
+    "placeholders": {
+      "name": {
+        "example": "Home email"
+      }
+    }
+  },
+  "channelDeleteText": "This channel will stop receiving alerts. Alerts already in the inbox stay.",
+  "@channelDeleteText": {
+    "description": "Confirmation dialog text when deleting a channel."
+  },
+  "channelTest": "Send test",
+  "@channelTest": {
+    "description": "Button to send a test alert through a channel."
+  },
+  "channelTestSent": "Test alert sent.",
+  "@channelTestSent": {
+    "description": "Feedback when a channel test alert succeeds."
+  },
+  "channelTestFailed": "Test alert failed: {reason}",
+  "@channelTestFailed": {
+    "description": "Feedback when a channel test alert fails, with a plain-language reason.",
+    "placeholders": {
+      "reason": {
+        "example": "Could not connect to the destination server."
+      }
+    }
+  },
+  "channelKindLabel": "Kind",
+  "@channelKindLabel": {
+    "description": "Field label for choosing email, ntfy or webhook."
+  },
+  "channelKindEmail": "Email (SMTP)",
+  "@channelKindEmail": {
+    "description": "Channel kind option for SMTP email."
+  },
+  "channelKindNtfy": "ntfy",
+  "@channelKindNtfy": {
+    "description": "Channel kind option for ntfy."
+  },
+  "channelKindWebhook": "Webhook",
+  "@channelKindWebhook": {
+    "description": "Channel kind option for webhook."
+  },
+  "channelEnabled": "Enabled",
+  "@channelEnabled": {
+    "description": "Status or checkbox label for an enabled channel."
+  },
+  "channelDisabled": "Disabled",
+  "@channelDisabled": {
+    "description": "Status label for a disabled channel."
+  },
+  "channelTurnOn": "Turn on",
+  "@channelTurnOn": {
+    "description": "Button to enable a disabled channel."
+  },
+  "channelTurnOff": "Turn off",
+  "@channelTurnOff": {
+    "description": "Button to disable an enabled channel."
+  },
+  "channelMinSeverityLabel": "Minimum severity",
+  "@channelMinSeverityLabel": {
+    "description": "Field label for the minimum alert severity sent by a channel."
+  },
+  "channelLanguageLabel": "Alert language",
+  "@channelLanguageLabel": {
+    "description": "Field label for the language used by email or ntfy alerts."
+  },
+  "channelLanguageEnglish": "English",
+  "@channelLanguageEnglish": {
+    "description": "English language choice for a notification channel."
+  },
+  "channelLanguageRomanian": "Romanian",
+  "@channelLanguageRomanian": {
+    "description": "Romanian language choice for a notification channel."
+  },
+  "channelHostLabel": "SMTP server",
+  "@channelHostLabel": {
+    "description": "Field label for SMTP hostname."
+  },
+  "channelPortLabel": "Port",
+  "@channelPortLabel": {
+    "description": "Field label for SMTP port."
+  },
+  "channelTlsLabel": "Encryption",
+  "@channelTlsLabel": {
+    "description": "Field label for SMTP TLS mode."
+  },
+  "channelTlsStarttls": "STARTTLS (recommended)",
+  "@channelTlsStarttls": {
+    "description": "SMTP STARTTLS option."
+  },
+  "channelTlsTls": "TLS (port 465)",
+  "@channelTlsTls": {
+    "description": "SMTP implicit TLS option."
+  },
+  "channelTlsNone": "None (unencrypted)",
+  "@channelTlsNone": {
+    "description": "SMTP unencrypted option."
+  },
+  "channelUsernameLabel": "Username (optional)",
+  "@channelUsernameLabel": {
+    "description": "Field label for optional SMTP username."
+  },
+  "channelFromLabel": "From address",
+  "@channelFromLabel": {
+    "description": "Field label for SMTP From address."
+  },
+  "channelToLabel": "Recipients",
+  "@channelToLabel": {
+    "description": "Field label for SMTP recipient addresses."
+  },
+  "channelToHelp": "Separate several email addresses with commas.",
+  "@channelToHelp": {
+    "description": "Help text below the SMTP recipients field."
+  },
+  "channelNtfyServerLabel": "ntfy server URL",
+  "@channelNtfyServerLabel": {
+    "description": "Field label for ntfy server URL."
+  },
+  "channelNtfyTopicLabel": "Topic",
+  "@channelNtfyTopicLabel": {
+    "description": "Field label for ntfy topic."
+  },
+  "channelWebhookUrlLabel": "Webhook URL",
+  "@channelWebhookUrlLabel": {
+    "description": "Field label for webhook destination URL."
+  },
+  "channelSecretEmailLabel": "SMTP secret",
+  "@channelSecretEmailLabel": {
+    "description": "Field label for SMTP authentication secret."
+  },
+  "channelSecretNtfyLabel": "Access secret (optional)",
+  "@channelSecretNtfyLabel": {
+    "description": "Field label for ntfy bearer auth secret."
+  },
+  "channelSecretWebhookLabel": "Signing secret (optional)",
+  "@channelSecretWebhookLabel": {
+    "description": "Field label for webhook HMAC signing secret."
+  },
+  "channelSecretStored": "Secret saved",
+  "@channelSecretStored": {
+    "description": "Indicates a channel has a stored secret without revealing it."
+  },
+  "channelSecretNotSet": "No secret saved",
+  "@channelSecretNotSet": {
+    "description": "Indicates a channel has no stored secret."
+  },
+  "channelSecretKeepHelp": "A secret is already saved. Leave empty to keep it.",
+  "@channelSecretKeepHelp": {
+    "description": "Help text on the secret input when editing a channel that already has a secret."
+  },
+  "channelSecretClear": "Remove saved secret",
+  "@channelSecretClear": {
+    "description": "Checkbox to clear a channel's stored secret."
+  },
+  "channelSecretDestinationHelp": "You changed the destination or turned off encryption. Enter the secret again or choose to remove it, so the old secret is never sent to a different server.",
+  "@channelSecretDestinationHelp": {
+    "description": "Shown when editing a channel with a saved secret and changing its destination or disabling SMTP encryption."
+  },
+  "channelLastSent": "Last sent {ago}",
+  "@channelLastSent": {
+    "description": "Shows when a channel last sent an alert.",
+    "placeholders": {
+      "ago": {
+        "example": "5 minutes ago"
+      }
+    }
+  },
+  "channelNeverSent": "Never sent yet",
+  "@channelNeverSent": {
+    "description": "Shown when a channel has never delivered an alert yet."
+  },
+  "channelLastError": "Last error: {reason}",
+  "@channelLastError": {
+    "description": "Shows the last delivery failure on a channel.",
+    "placeholders": {
+      "reason": {
+        "example": "The server rejected the username or secret."
+      }
+    }
+  },
+  "channelErrorAuthFailed": "The server rejected the username or secret.",
+  "@channelErrorAuthFailed": {
+    "description": "Plain-language explanation for auth_failed delivery error."
+  },
+  "channelErrorTlsFailed": "Could not establish a secure TLS connection.",
+  "@channelErrorTlsFailed": {
+    "description": "Plain-language explanation for tls_failed delivery error."
+  },
+  "channelErrorConnectionFailed": "Could not connect to the destination server.",
+  "@channelErrorConnectionFailed": {
+    "description": "Plain-language explanation for connection_failed delivery error."
+  },
+  "channelErrorTimeout": "The destination server took too long to answer.",
+  "@channelErrorTimeout": {
+    "description": "Plain-language explanation for timeout delivery error."
+  },
+  "channelErrorHttpError": "The destination server returned an error response.",
+  "@channelErrorHttpError": {
+    "description": "Plain-language explanation for http_error delivery error."
+  },
+  "channelErrorSmtpFailed": "The mail server refused the message.",
+  "@channelErrorSmtpFailed": {
+    "description": "Plain-language explanation for smtp_failed delivery error."
+  },
+  "channelErrorInvalidChannel": "The channel settings are not valid.",
+  "@channelErrorInvalidChannel": {
+    "description": "Plain-language explanation for invalid_notification_channel delivery error."
+  },
+  "channelErrorSendFailed": "Sending the alert failed.",
+  "@channelErrorSendFailed": {
+    "description": "Plain-language fallback explanation for unknown delivery errors."
+  },
+  "errorInvalidChannel": "Check the channel settings. If you changed the server or turned off encryption while a secret is saved, enter the secret again or remove it.",
+  "@errorInvalidChannel": {
+    "description": "API error shown when creating or updating a notification channel fails validation."
+  },
+  "errorChannelNotFound": "That notification channel no longer exists.",
+  "@errorChannelNotFound": {
+    "description": "API error when a channel was already deleted."
+  },
+  "errorAlertNotFound": "That alert no longer exists.",
+  "@errorAlertNotFound": {
+    "description": "API error when an alert was already deleted."
+  },
+  "errorNotificationSendFailed": "The test alert could not be sent.",
+  "@errorNotificationSendFailed": {
+    "description": "API error when a test alert fails to deliver."
   }
 }
