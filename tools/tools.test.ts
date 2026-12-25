@@ -49,6 +49,19 @@ test("refuses an English text without a description", () => {
   expect(check(bare, bare).errors.join()).toContain("description");
 });
 
+test("refuses Romanian letters with a cedilla", () => {
+  for (const cedilla of ["\u015E", "\u015F", "\u0162", "\u0163"]) {
+    const text = `{n, plural, one {# fi${cedilla}ier} few {# fi${cedilla}iere} other {# de fi${cedilla}iere}}`;
+    expect(check(ro(text), en).errors.join()).toContain("comma below");
+  }
+});
+
+test("accepts Romanian letters with a comma below", () => {
+  const text =
+    "{n, plural, one {# fișier și țară} few {# fișiere și țări} other {# de fișiere și țări}}";
+  expect(check(ro(text), en).errors).toEqual([]);
+});
+
 test("mark puts the note after its text", () => {
   const out = mark('{"@@locale":"ro","bye":"Pa","z":"Z"}', "bye", "Bye", "person");
   expect(Object.keys(parseObject(out))).toEqual(["@@locale", "bye", "@bye", "z"]);
