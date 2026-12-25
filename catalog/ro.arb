@@ -764,5 +764,225 @@
   "@activitySomebody": {
     "x-author": "ai",
     "x-source": "9ae35f75cd88"
+  },
+  "navUpdates": "Actualizări",
+  "@navUpdates": {
+    "x-author": "ai",
+    "x-source": "22e2bada8f1c"
+  },
+  "updateInstalled": "acasa {version} este instalat.",
+  "@updateInstalled": {
+    "x-author": "ai",
+    "x-source": "e7cbb2186bf3"
+  },
+  "updateNone": "acasa este la zi.",
+  "@updateNone": {
+    "x-author": "ai",
+    "x-source": "af1f4f75b630"
+  },
+  "updateNotYet": "Această versiune de acasa nu caută încă actualizări.",
+  "@updateNotYet": {
+    "x-author": "ai",
+    "x-source": "c32b17c14b1d"
+  },
+  "updateOwnBuild": "Cineva a construit singur această versiune de acasa, așa că acasa nu caută actualizări.",
+  "@updateOwnBuild": {
+    "x-author": "ai",
+    "x-source": "699545975ecc"
+  },
+  "updateNotLooked": "acasa nu a căutat încă actualizări.",
+  "@updateNotLooked": {
+    "x-author": "ai",
+    "x-source": "f69c210bd5f2"
+  },
+  "updateUnknown": "acasa nu poate afla dacă există o actualizare.",
+  "@updateUnknown": {
+    "x-author": "ai",
+    "x-source": "3a684fd660ce"
+  },
+  "updateNew": "A apărut acasa {version}.",
+  "@updateNew": {
+    "x-author": "ai",
+    "x-source": "1500ddaef38e"
+  },
+  "updateSecurity": "Repară o problemă de securitate. Instaleaz-o cât mai repede.",
+  "@updateSecurity": {
+    "x-author": "ai",
+    "x-source": "45d62c09b5e0"
+  },
+  "updateWithdrawn": "Versiunea instalată are o greșeală gravă. Instalează una mai nouă imediat ce apare.",
+  "@updateWithdrawn": {
+    "x-author": "ai",
+    "x-source": "641fd35070e2"
+  },
+  "updateBefore": "Descărcarea are {size}. Cât timp acasa este înlocuit, nimeni nu îl poate folosi, cam 15 secunde. Dacă versiunea nouă nu merge, cea veche revine singură.",
+  "@updateBefore": {
+    "x-author": "ai",
+    "x-source": "1b59454f7e5b"
+  },
+  "updateNoSpace": "Mai întâi trebuie eliberați încă {size} pe disc.",
+  "@updateNoSpace": {
+    "x-author": "ai",
+    "x-source": "7c30fef09109"
+  },
+  "updateWentBack": "Această versiune nu a mers pe acest server data trecută.",
+  "@updateWentBack": {
+    "x-author": "ai",
+    "x-source": "d2c5fca4b6e6"
+  },
+  "updateButton": "Actualizează",
+  "@updateButton": {
+    "x-author": "ai",
+    "x-source": "c1c1009d3f37"
+  },
+  "updateTitle": "Actualizezi la acasa {version}?",
+  "@updateTitle": {
+    "x-author": "ai",
+    "x-source": "6b5d8552e3ae"
+  },
+  "updateText": "Descărcarea începe acum, iar restul urmează de la sine.",
+  "@updateText": {
+    "x-author": "ai",
+    "x-source": "a164e827c75e"
+  },
+  "updateDownloading": "Versiunea nouă se descarcă.",
+  "@updateDownloading": {
+    "x-author": "ai",
+    "x-source": "46588f0ae626"
+  },
+  "updateProgress": "{done} din {total}",
+  "@updateProgress": {
+    "x-author": "ai",
+    "x-source": "e7a467ec56da"
+  },
+  "updateStop": "Oprește descărcarea",
+  "@updateStop": {
+    "x-author": "ai",
+    "x-source": "da2daf7a9d28"
+  },
+  "updateInstalling": "Versiunea nouă se instalează. Această pagină revine singură.",
+  "@updateInstalling": {
+    "x-author": "ai",
+    "x-source": "614cb410b2b8"
+  },
+  "updateStopped": "Descărcarea a fost oprită. Nu s-a schimbat nimic.",
+  "@updateStopped": {
+    "x-author": "ai",
+    "x-source": "5e1a85f48d21"
+  },
+  "updateProofGone": "Descărcarea a durat prea mult. Pornește-o din nou cu parola ta și continuă de unde a rămas.",
+  "@updateProofGone": {
+    "x-author": "ai",
+    "x-source": "e7470df66782"
+  },
+  "updateWorked": "Acum rulează acasa {version}.",
+  "@updateWorked": {
+    "x-author": "ai",
+    "x-source": "ebbf1be0b7a2"
+  },
+  "updateFailed": "Actualizarea nu a reușit.",
+  "@updateFailed": {
+    "x-author": "ai",
+    "x-source": "3a0b0832ae35"
+  },
+  "updateFailedText": "acasa {version} a revenit, cu toate datele.",
+  "@updateFailedText": {
+    "x-author": "ai",
+    "x-source": "807824999f40"
+  },
+  "updateReason": "Pentru cine se pricepe la servere: {reason}",
+  "@updateReason": {
+    "x-author": "ai",
+    "x-source": "d0a7bf817d38"
+  },
+  "updateShow": "Vezi actualizările",
+  "@updateShow": {
+    "x-author": "ai",
+    "x-source": "471fe08727ea"
+  },
+  "updateLookTitle": "Căutarea actualizărilor",
+  "@updateLookTitle": {
+    "x-author": "ai",
+    "x-source": "f1067859a57b"
+  },
+  "updateLooked": "Ultima căutare: {ago}",
+  "@updateLooked": {
+    "x-author": "ai",
+    "x-source": "48ff0df8499e"
+  },
+  "updateLookedWell": "A reușit ultima dată {ago}",
+  "@updateLookedWell": {
+    "x-author": "ai",
+    "x-source": "72ce6426458b"
+  },
+  "updateLook": "Caută acum",
+  "@updateLook": {
+    "x-author": "ai",
+    "x-source": "117488bdf07d"
+  },
+  "updateDaily": "Caută o dată pe zi",
+  "@updateDaily": {
+    "x-author": "ai",
+    "x-source": "3330c97ffbae"
+  },
+  "updateDailyHelp": "acasa nu trimite nimic despre acest server.",
+  "@updateDailyHelp": {
+    "x-author": "ai",
+    "x-source": "6ef5e9eb6e18"
+  },
+  "updateOverdue": "acasa nu mai poate afla despre actualizări.",
+  "@updateOverdue": {
+    "x-author": "ai",
+    "x-source": "2e1eade4e563"
+  },
+  "updateUnreachable": "Site-ul cu actualizări nu răspunde. Verifică conexiunea serverului la internet.",
+  "@updateUnreachable": {
+    "x-author": "ai",
+    "x-source": "7c532dc95b3d"
+  },
+  "updateUntrusted": "Ce a venit nu pare să fie de la acasa, așa că nu este folosit. Serverul tău a rămas neschimbat.",
+  "@updateUntrusted": {
+    "x-author": "ai",
+    "x-source": "b0bbab13579c"
+  },
+  "updateEnded": "Cea mai nouă listă de actualizări este prea veche. Poate că cineva ascunde una mai nouă sau ceasul serverului este greșit. Arată {time}.",
+  "@updateEnded": {
+    "x-author": "ai",
+    "x-source": "24999ee3164d"
+  },
+  "updateClock": "Ceasul serverului a rămas în urmă, așa că acasa nu poate verifica actualizările. Arată {time}.",
+  "@updateClock": {
+    "x-author": "ai",
+    "x-source": "04f89553bf6c"
+  },
+  "updatingTitle": "acasa se actualizează.",
+  "@updatingTitle": {
+    "x-author": "ai",
+    "x-source": "62c0701bb90e"
+  },
+  "updatingText": "Această pagină revine singură, de obicei în mai puțin de un minut.",
+  "@updatingText": {
+    "x-author": "ai",
+    "x-source": "a6c38937a5fc"
+  },
+  "updatingLongTitle": "acasa nu a revenit.",
+  "@updatingLongTitle": {
+    "x-author": "ai",
+    "x-source": "7fac6e504a17"
+  },
+  "updatingLongText": "Cineva trebuie să se uite la server. De obicei ajută să îl repornești.",
+  "@updatingLongText": {
+    "x-author": "ai",
+    "x-source": "68d7ee5d9626"
+  },
+  "errorUpdateChanged": "Între timp, versiunea nouă este alta. Uită-te la ea înainte să o instalezi.",
+  "@errorUpdateChanged": {
+    "x-author": "ai",
+    "x-source": "c3369fd54090"
+  },
+  "errorNoSpace": "Nu este destul spațiu pe disc.",
+  "@errorNoSpace": {
+    "x-author": "ai",
+    "x-source": "2e8e8f0d7e29"
   }
 }
