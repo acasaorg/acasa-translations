@@ -2,6 +2,7 @@ import { expect, test } from "bun:test";
 
 import { fingerprint, parseCatalog, parseObject } from "./catalog.ts";
 import { check } from "./check.ts";
+import { goMessages } from "./go.ts";
 import { mark } from "./mark.ts";
 import { webMessages } from "./web.ts";
 
@@ -128,4 +129,21 @@ test("mark puts the note after its text", () => {
 
 test("the web gets English for a missing text", () => {
   expect(webMessages(ro(good), en)).toEqual({ files: good, bye: "Bye" });
+});
+
+test("go output compiles ICU plurals and falls back to English for missing texts", () => {
+  expect(goMessages(ro(good), en)).toEqual({
+    files: [
+      {
+        t: "plural",
+        n: "n",
+        opts: {
+          one: [{ t: "pound" }, { t: "text", v: " fișier" }],
+          few: [{ t: "pound" }, { t: "text", v: " fișiere" }],
+          other: [{ t: "pound" }, { t: "text", v: " de fișiere" }],
+        },
+      },
+    ],
+    bye: [{ t: "text", v: "Bye" }],
+  });
 });

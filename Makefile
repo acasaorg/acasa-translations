@@ -2,7 +2,7 @@
 MAKEFLAGS += --no-print-directory
 READY := node_modules/.installed
 
-.PHONY: check catalog format lint types test links secrets web
+.PHONY: check catalog format lint types test links secrets web go
 check: $(READY)
 	$(MAKE) -j4 --output-sync=target catalog format lint types test links secrets
 
@@ -30,3 +30,7 @@ secrets:
 # Writes the files that the web interface uses to dist/web.
 web: $(READY)
 	bun tools/web.ts dist/web
+
+# Writes the pre-parsed ICU files that Go uses to dist/go.
+go: $(READY)
+	bun tools/go.ts dist/go

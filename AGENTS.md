@@ -30,4 +30,5 @@ This repository holds every interface text of acasa, for the web, server message
 - `mise install`: installs the pinned tools
 - `make check`: format, lint, types, tests, catalogue, links and leaked secrets. Must pass before you say a task is done
 - `make web`: writes the web interface's files to `dist/web`
+- `make go`: writes the Go pre-parsed ICU files to `dist/go`
 - `bun tools/mark.ts <language> <name> ai|person`: records who wrote a translation

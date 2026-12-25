@@ -46,7 +46,7 @@ One catalogue, four outputs. The same sentence is translated once.
 | Output | For | Exists |
 | --- | --- | --- |
 | JSON for react-intl | Web interface | Yes, `make web` |
-| Go | Emails, ntfy and other alerts | Not yet |
+| Go pre-parsed ICU JSON | Emails, ntfy and other alerts | Yes, `make go` |
 | Android string resources | Android app | Not yet |
 | Apple string catalogs | iPhone and iPad app | Not yet |
 
