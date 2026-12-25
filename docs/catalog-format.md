@@ -35,7 +35,7 @@ Messages use ICU format, because languages count differently. Romanian needs thr
 
 ## What the check does
 
-**Fails on:** text that is not valid ICU, a missing plural form, variables that differ from English, an English text without a description, a translation without an author, and a text that doesn't exist in English.
+**Fails on:** text that is not valid ICU, a missing plural form, variables that differ from English, an English text without a description, a translation without an author, a text that doesn't exist in English, and in Romanian ş, ţ, Ş or Ţ with a cedilla instead of ș and ț with a comma below.
 
 **Only reports:** missing and outdated translations. A missing text shows in English and never blocks a release.
 
