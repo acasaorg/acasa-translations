@@ -62,6 +62,58 @@ test("accepts Romanian letters with a comma below", () => {
   expect(check(ro(text), en).errors).toEqual([]);
 });
 
+test("refuses a note without a text", () => {
+  const orphan = parseCatalog(
+    "en",
+    '{"@@locale":"en","@orphan":{"description":"There is no text"}}',
+  );
+  expect(check(orphan, en).errors.join()).toContain("has a note but no text");
+});
+
+test("refuses a name that is not camelCase", () => {
+  const bad = parseCatalog(
+    "en",
+    '{"@@locale":"en","bad-name":"Hi","@bad-name":{"description":"Bad name"}}',
+  );
+  expect(check(bad, bad).errors.join()).toContain("camelCase");
+});
+
+test("refuses an English note whose placeholders differ from the text", () => {
+  const bad = parseCatalog(
+    "en",
+    '{"@@locale":"en","hi":"Hi {name}","@hi":{"description":"Bad placeholders","placeholders":{}}}',
+  );
+  expect(check(bad, bad).errors.join()).toContain("placeholders");
+});
+
+test("refuses a translation that does not exist in English", () => {
+  const ghost = parseCatalog(
+    "ro",
+    JSON.stringify({
+      "@@locale": "ro",
+      ghost: "Boo",
+      "@ghost": { "x-author": "ai", "x-source": fingerprint("Boo") },
+    }),
+  );
+  expect(check(ghost, en).errors.join()).toContain("does not exist in English");
+});
+
+test("refuses a translation without x-author", () => {
+  const noAuthor = parseCatalog(
+    "ro",
+    JSON.stringify({
+      "@@locale": "ro",
+      files: good,
+      "@files": { "x-source": fingerprint(files) },
+    }),
+  );
+  expect(check(noAuthor, en).errors.join()).toContain("x-author");
+});
+
+test("refuses a catalog whose @@locale is wrong", () => {
+  expect(() => parseCatalog("ro", '{"@@locale":"en"}')).toThrow("@@locale");
+});
+
 test("mark puts the note after its text", () => {
   const out = mark('{"@@locale":"ro","bye":"Pa","z":"Z"}', "bye", "Bye", "person");
   expect(Object.keys(parseObject(out))).toEqual(["@@locale", "bye", "@bye", "z"]);
