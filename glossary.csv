@@ -2,3 +2,8 @@ english,romanian,meaning
 share,partajare,A folder that other devices on the home network can open
 pool,grup de discuri,Several disks that work as one
 snapshot,instantaneu,A frozen copy of the data at one moment
+admin,administrator,A person who manages the whole server and the people on it
+member,membru,A person who uses apps but cannot manage the server
+app,aplicație,A program on the server that people can open
+device,dispozitiv,A browser or phone where a person is signed in
+setup code,cod de configurare,The code that proves who installed the server
