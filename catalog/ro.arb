@@ -609,5 +609,160 @@
   "@diskLabels": {
     "x-author": "ai",
     "x-source": "4958a5a33af8"
+  },
+  "navActivity": "Activitate",
+  "@navActivity": {
+    "x-author": "ai",
+    "x-source": "38da1505ca83"
+  },
+  "activityIntro": "Ce s-a întâmplat pe serverul tău, începând cu cele mai noi. Pagina aceasta doar arată și nu poate schimba nimic.",
+  "@activityIntro": {
+    "x-author": "ai",
+    "x-source": "a87e92cd7803"
+  },
+  "activityLink": "Vezi ce s-a întâmplat pe serverul tău",
+  "@activityLink": {
+    "x-author": "ai",
+    "x-source": "5d850e447868"
+  },
+  "activityLoading": "Se caută ce s-a întâmplat",
+  "@activityLoading": {
+    "x-author": "ai",
+    "x-source": "3affa2abafc6"
+  },
+  "activityNone": "Încă nu s-a întâmplat nimic.",
+  "@activityNone": {
+    "x-author": "ai",
+    "x-source": "f279f39eb2e3"
+  },
+  "activityOlder": "Arată-le pe cele mai vechi",
+  "@activityOlder": {
+    "x-author": "ai",
+    "x-source": "b5ece2e02e68"
+  },
+  "activityIncomplete": "Lipsesc schimbările făcute de administratori, pentru că o parte a serverului nu rulează. De obicei ajută să repornești serverul.",
+  "@activityIncomplete": {
+    "x-author": "ai",
+    "x-source": "0bd84766d9af"
+  },
+  "activityDamaged": "{count, plural, one {O înregistrare nu poate fi citită și lipsește aici.} few {# înregistrări nu pot fi citite și lipsesc aici.} other {# de înregistrări nu pot fi citite și lipsesc aici.}}",
+  "@activityDamaged": {
+    "x-author": "ai",
+    "x-source": "cc2a88b4b53b"
+  },
+  "activitySetup": "Configurarea serverului",
+  "@activitySetup": {
+    "x-author": "ai",
+    "x-source": "45de926249f2"
+  },
+  "activityAdminNew": "Administrator nou: {name}",
+  "@activityAdminNew": {
+    "x-author": "ai",
+    "x-source": "805d9c050a9c"
+  },
+  "activityAdminPhrase": "Parolă nouă pentru administratorul {name}",
+  "@activityAdminPhrase": {
+    "x-author": "ai",
+    "x-source": "c3e77bb024a9"
+  },
+  "activityAdminGone": "Nu mai este administrator: {name}",
+  "@activityAdminGone": {
+    "x-author": "ai",
+    "x-source": "5e4a56f6c6ae"
+  },
+  "activityAdminsReset": "Resetarea tuturor administratorilor",
+  "@activityAdminsReset": {
+    "x-author": "ai",
+    "x-source": "33d4bcb02cdd"
+  },
+  "activityStartDamaged": "La pornire, parolele de administrator nu au putut fi verificate",
+  "@activityStartDamaged": {
+    "x-author": "ai",
+    "x-source": "a3db7b143852"
+  },
+  "activityUpdate": "Actualizarea acasa de la {from} la {to}",
+  "@activityUpdate": {
+    "x-author": "ai",
+    "x-source": "a9d8491b59c2"
+  },
+  "activityUpdateFailed": "Nu a reușit. acasa a rămas la versiunea {from}.",
+  "@activityUpdateFailed": {
+    "x-author": "ai",
+    "x-source": "f3f07c2f4100"
+  },
+  "activityUnknown": "Ceva ce această versiune de acasa nu cunoaște: {action}",
+  "@activityUnknown": {
+    "x-author": "ai",
+    "x-source": "e039539485fd"
+  },
+  "activityTask": "Sarcina {kind} pentru {subject}",
+  "@activityTask": {
+    "x-author": "ai",
+    "x-source": "28b21f7b3970"
+  },
+  "activityStarted": "A început. Nu se știe cum s-a încheiat.",
+  "@activityStarted": {
+    "x-author": "ai",
+    "x-source": "8eaf0d4e9fc9"
+  },
+  "activityRunning": "Încă în desfășurare",
+  "@activityRunning": {
+    "x-author": "ai",
+    "x-source": "d5777537ea59"
+  },
+  "activityFailed": "Nu a reușit",
+  "@activityFailed": {
+    "x-author": "ai",
+    "x-source": "d12965728e90"
+  },
+  "activityInterrupted": "Întreruptă, pentru că serverul s-a oprit",
+  "@activityInterrupted": {
+    "x-author": "ai",
+    "x-source": "40576ce38db8"
+  },
+  "activityRefused": "Refuzat",
+  "@activityRefused": {
+    "x-author": "ai",
+    "x-source": "66b873543aeb"
+  },
+  "activityLocked": "Refuzat, după mai multe încercări greșite la rând",
+  "@activityLocked": {
+    "x-author": "ai",
+    "x-source": "a9b722b417ee"
+  },
+  "activityWrongFor": "Cineva a introdus o parolă greșită pentru {name}",
+  "@activityWrongFor": {
+    "x-author": "ai",
+    "x-source": "bd54cffd8804"
+  },
+  "activityResult": "Rezultat: {result}",
+  "@activityResult": {
+    "x-author": "ai",
+    "x-source": "4800d087a7fc"
+  },
+  "activityBy": "de {name}",
+  "@activityBy": {
+    "x-author": "ai",
+    "x-source": "77567cd0f1b1"
+  },
+  "activityBySetupCode": "cu codul de configurare",
+  "@activityBySetupCode": {
+    "x-author": "ai",
+    "x-source": "69fe0daeec08"
+  },
+  "activityByRoot": "cu o comandă pe server",
+  "@activityByRoot": {
+    "x-author": "ai",
+    "x-source": "f8e9d0d12139"
+  },
+  "activityNobody": "un cont șters",
+  "@activityNobody": {
+    "x-author": "ai",
+    "x-source": "37b92926028c"
+  },
+  "activitySomebody": "un cont",
+  "@activitySomebody": {
+    "x-author": "ai",
+    "x-source": "9ae35f75cd88"
   }
 }

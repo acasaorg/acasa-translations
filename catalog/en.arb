@@ -578,5 +578,190 @@
         "example": "Photos and Films"
       }
     }
+  },
+  "navActivity": "Activity",
+  "@navActivity": {
+    "description": "Link to the page that shows what happened on the server, and its title. Only for admins."
+  },
+  "activityIntro": "What happened on your server, newest first. This page only shows it and can't change it.",
+  "@activityIntro": {
+    "description": "Below the title of the activity page."
+  },
+  "activityLink": "See what happened on your server",
+  "@activityLink": {
+    "description": "Link on the home page to the activity page."
+  },
+  "activityLoading": "Looking up what happened",
+  "@activityLoading": {
+    "description": "Read aloud by a screen reader while the activity page waits for the list."
+  },
+  "activityNone": "Nothing has happened yet.",
+  "@activityNone": {
+    "description": "On the activity page, when the list is empty."
+  },
+  "activityOlder": "Show older ones",
+  "@activityOlder": {
+    "description": "Button below the list on the activity page. It adds older entries."
+  },
+  "activityIncomplete": "What admins changed is missing here, because one part of the server isn't running. Restarting the server usually helps.",
+  "@activityIncomplete": {
+    "description": "On the activity page, when the program with root rights doesn't answer. Tasks are still shown."
+  },
+  "activityDamaged": "{count, plural, one {One entry can't be read and is missing here.} other {# entries can't be read and are missing here.}}",
+  "@activityDamaged": {
+    "description": "On the activity page, when lines of the server's log are damaged, for example after a power cut.",
+    "placeholders": {
+      "count": {
+        "example": "3"
+      }
+    }
+  },
+  "activitySetup": "Setup of the server",
+  "@activitySetup": {
+    "description": "An entry on the activity page: somebody used the setup code to become the first admin. A line below says if it was refused."
+  },
+  "activityAdminNew": "New admin: {name}",
+  "@activityAdminNew": {
+    "description": "An entry on the activity page: a person became an admin. A line below says if it didn't work.",
+    "placeholders": {
+      "name": {
+        "example": "Ion"
+      }
+    }
+  },
+  "activityAdminPhrase": "New password for the admin {name}",
+  "@activityAdminPhrase": {
+    "description": "An entry on the activity page: an admin's password was changed. A line below says if it didn't work.",
+    "placeholders": {
+      "name": {
+        "example": "Ion"
+      }
+    }
+  },
+  "activityAdminGone": "No longer an admin: {name}",
+  "@activityAdminGone": {
+    "description": "An entry on the activity page: a person lost the admin role. A line below says if it didn't work.",
+    "placeholders": {
+      "name": {
+        "example": "Ion"
+      }
+    }
+  },
+  "activityAdminsReset": "Reset of all admins",
+  "@activityAdminsReset": {
+    "description": "An entry on the activity page: a command on the server removed every admin, so that the server is set up again."
+  },
+  "activityStartDamaged": "At the start, the admin passwords couldn't be checked",
+  "@activityStartDamaged": {
+    "description": "An entry on the activity page: the file with the admin passwords was damaged when the server started."
+  },
+  "activityUpdate": "Update of acasa from {from} to {to}",
+  "@activityUpdate": {
+    "description": "An entry on the activity page. A line below says if it didn't work.",
+    "placeholders": {
+      "from": {
+        "example": "1.0.0"
+      },
+      "to": {
+        "example": "1.1.0"
+      }
+    }
+  },
+  "activityUpdateFailed": "Didn't work. acasa is still version {from}.",
+  "@activityUpdateFailed": {
+    "description": "Below the entry about an update of acasa that failed and was undone.",
+    "placeholders": {
+      "from": {
+        "example": "1.0.0"
+      }
+    }
+  },
+  "activityUnknown": "Something that this version of acasa doesn't know: {action}",
+  "@activityUnknown": {
+    "description": "An entry on the activity page that a newer version of acasa wrote. {action} is a technical name.",
+    "placeholders": {
+      "action": {
+        "example": "rotate-keys"
+      }
+    }
+  },
+  "activityTask": "Task {kind} for {subject}",
+  "@activityTask": {
+    "description": "An entry on the activity page: long work that the server did. Both are technical names.",
+    "placeholders": {
+      "kind": {
+        "example": "backup"
+      },
+      "subject": {
+        "example": "app/immich"
+      }
+    }
+  },
+  "activityStarted": "Started. How it ended isn't known.",
+  "@activityStarted": {
+    "description": "Below an entry on the activity page, when its end isn't recorded, for example after a power cut, or because it still goes on."
+  },
+  "activityRunning": "Still going on",
+  "@activityRunning": {
+    "description": "Below a task on the activity page."
+  },
+  "activityFailed": "Didn't work",
+  "@activityFailed": {
+    "description": "Below an entry on the activity page."
+  },
+  "activityInterrupted": "Interrupted, because the server stopped",
+  "@activityInterrupted": {
+    "description": "Below a task on the activity page."
+  },
+  "activityRefused": "Refused",
+  "@activityRefused": {
+    "description": "Below an entry on the activity page: somebody tried it, but it wasn't allowed or the proof was wrong."
+  },
+  "activityLocked": "Refused, after several wrong attempts in a row",
+  "@activityLocked": {
+    "description": "Below an entry on the activity page."
+  },
+  "activityWrongFor": "Somebody entered a wrong password for {name}",
+  "@activityWrongFor": {
+    "description": "Below a refused entry on the activity page. It must not sound as if this person did it.",
+    "placeholders": {
+      "name": {
+        "example": "Ana"
+      }
+    }
+  },
+  "activityResult": "Result: {result}",
+  "@activityResult": {
+    "description": "Below an entry on the activity page, when a newer version of acasa wrote a result that this one doesn't know. {result} is a technical name.",
+    "placeholders": {
+      "result": {
+        "example": "postponed"
+      }
+    }
+  },
+  "activityBy": "by {name}",
+  "@activityBy": {
+    "description": "Who did it, below an entry on the activity page, after the time.",
+    "placeholders": {
+      "name": {
+        "example": "Ana"
+      }
+    }
+  },
+  "activityBySetupCode": "with the setup code",
+  "@activityBySetupCode": {
+    "description": "How somebody proved that they may do it, below an entry on the activity page, after the time."
+  },
+  "activityByRoot": "with a command on the server",
+  "@activityByRoot": {
+    "description": "How it was done, below an entry on the activity page, after the time."
+  },
+  "activityNobody": "a deleted account",
+  "@activityNobody": {
+    "description": "Instead of a person's name on the activity page, when the account is gone."
+  },
+  "activitySomebody": "an account",
+  "@activitySomebody": {
+    "description": "Instead of a person's name on the activity page, when the names couldn't be loaded."
   }
 }
