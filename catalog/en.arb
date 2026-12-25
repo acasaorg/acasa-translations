@@ -763,5 +763,249 @@
   "activitySomebody": "an account",
   "@activitySomebody": {
     "description": "Instead of a person's name on the activity page, when the names couldn't be loaded."
+  },
+  "navUpdates": "Updates",
+  "@navUpdates": {
+    "description": "Name of the page where admins update acasa, in the navigation and as its title."
+  },
+  "updateInstalled": "acasa {version} is installed.",
+  "@updateInstalled": {
+    "description": "Below the title of the page Updates.",
+    "placeholders": {
+      "version": {
+        "example": "1.4.0"
+      }
+    }
+  },
+  "updateNone": "acasa is up to date.",
+  "@updateNone": {
+    "description": "On the page Updates, when there is no newer version."
+  },
+  "updateNotYet": "This version of acasa doesn't look for updates yet.",
+  "@updateNotYet": {
+    "description": "On the page Updates of a version that can't look for updates."
+  },
+  "updateOwnBuild": "Somebody built this version of acasa themselves, so acasa doesn't look for updates.",
+  "@updateOwnBuild": {
+    "description": "On the page Updates of a version that isn't an official one."
+  },
+  "updateNotLooked": "acasa hasn't looked for updates yet.",
+  "@updateNotLooked": {
+    "description": "On the page Updates of a new server."
+  },
+  "updateUnknown": "acasa can't tell whether there is an update.",
+  "@updateUnknown": {
+    "description": "On the page Updates, when looking didn't work. The reason is below."
+  },
+  "updateNew": "acasa {version} is here.",
+  "@updateNew": {
+    "description": "On the home page and the page Updates, when there is a new version.",
+    "placeholders": {
+      "version": {
+        "example": "1.4.0"
+      }
+    }
+  },
+  "updateSecurity": "It closes a security hole. Install it soon.",
+  "@updateSecurity": {
+    "description": "Next to updateNew, when the new version fixes something that attackers could use."
+  },
+  "updateWithdrawn": "The installed version has a serious mistake. Install a newer one as soon as there is one.",
+  "@updateWithdrawn": {
+    "description": "On the home page and the page Updates, when the installed version was withdrawn."
+  },
+  "updateBefore": "The download has {size}. While acasa is being replaced, nobody can reach it for about 15 seconds. If the new version doesn't work, the old one comes back by itself.",
+  "@updateBefore": {
+    "description": "Above the button that starts an update.",
+    "placeholders": {
+      "size": {
+        "example": "25 MB"
+      }
+    }
+  },
+  "updateNoSpace": "{size} more must become free on the disk first.",
+  "@updateNoSpace": {
+    "description": "In place of the button that starts an update, when the disk is too full.",
+    "placeholders": {
+      "size": {
+        "example": "300 MB"
+      }
+    }
+  },
+  "updateWentBack": "This version didn't work on this server before.",
+  "@updateWentBack": {
+    "description": "Above the button that tries an update again."
+  },
+  "updateButton": "Update",
+  "@updateButton": {
+    "description": "Button that starts an update of acasa."
+  },
+  "updateTitle": "Update to acasa {version}?",
+  "@updateTitle": {
+    "description": "Title of the question for the password before an update.",
+    "placeholders": {
+      "version": {
+        "example": "1.4.0"
+      }
+    }
+  },
+  "updateText": "The download starts now, and everything else follows by itself.",
+  "@updateText": {
+    "description": "Below updateTitle."
+  },
+  "updateDownloading": "The new version is being downloaded.",
+  "@updateDownloading": {
+    "description": "Above the progress of the download."
+  },
+  "updateProgress": "{done} of {total}",
+  "@updateProgress": {
+    "description": "How much of the new version is downloaded.",
+    "placeholders": {
+      "done": {
+        "example": "12 MB"
+      },
+      "total": {
+        "example": "25 MB"
+      }
+    }
+  },
+  "updateStop": "Stop the download",
+  "@updateStop": {
+    "description": "Button below the progress of the download."
+  },
+  "updateInstalling": "The new version is being installed. This page comes back by itself.",
+  "@updateInstalling": {
+    "description": "On the page Updates, just before the server goes away for some seconds."
+  },
+  "updateStopped": "The download was stopped. Nothing has changed.",
+  "@updateStopped": {
+    "description": "On the page Updates, after somebody stopped the download."
+  },
+  "updateProofGone": "The download took too long. Start it again with your password, and it continues where it was.",
+  "@updateProofGone": {
+    "description": "On the page Updates, when the download took more than an hour."
+  },
+  "updateWorked": "acasa {version} is running now.",
+  "@updateWorked": {
+    "description": "On the home page and the page Updates, once after an update that worked.",
+    "placeholders": {
+      "version": {
+        "example": "1.4.0"
+      }
+    }
+  },
+  "updateFailed": "The update didn't work.",
+  "@updateFailed": {
+    "description": "On the home page and the page Updates, after an update that didn't work."
+  },
+  "updateFailedText": "acasa {version} is back with all its data.",
+  "@updateFailedText": {
+    "description": "Below updateFailed. The version is the one from before.",
+    "placeholders": {
+      "version": {
+        "example": "1.4.0"
+      }
+    }
+  },
+  "updateReason": "For people who know servers: {reason}",
+  "@updateReason": {
+    "description": "Below updateFailedText. The reason is a technical sentence in English.",
+    "placeholders": {
+      "reason": {
+        "example": "acasad doesn't answer"
+      }
+    }
+  },
+  "updateShow": "Show updates",
+  "@updateShow": {
+    "description": "Link on the home page to the page Updates."
+  },
+  "updateLookTitle": "Looking for updates",
+  "@updateLookTitle": {
+    "description": "Heading on the page Updates, above when acasa last looked and the settings."
+  },
+  "updateLooked": "Last looked {ago}",
+  "@updateLooked": {
+    "description": "When acasa last looked for updates.",
+    "placeholders": {
+      "ago": {
+        "example": "5 minutes ago"
+      }
+    }
+  },
+  "updateLookedWell": "It last worked {ago}",
+  "@updateLookedWell": {
+    "description": "When looking for updates worked for the last time. Shown when it doesn't work now.",
+    "placeholders": {
+      "ago": {
+        "example": "3 days ago"
+      }
+    }
+  },
+  "updateLook": "Look now",
+  "@updateLook": {
+    "description": "Button that looks for updates."
+  },
+  "updateDaily": "Look once a day",
+  "@updateDaily": {
+    "description": "Checkbox on the page Updates."
+  },
+  "updateDailyHelp": "acasa sends nothing about this server.",
+  "@updateDailyHelp": {
+    "description": "Below updateDaily."
+  },
+  "updateOverdue": "acasa can't find out about updates.",
+  "@updateOverdue": {
+    "description": "On the home page, when looking for updates hasn't worked for a week."
+  },
+  "updateUnreachable": "The website with the updates doesn't answer. Check the internet connection of the server.",
+  "@updateUnreachable": {
+    "description": "Why looking for updates didn't work."
+  },
+  "updateUntrusted": "What came doesn't seem to be from acasa, so it isn't used. Your server is unchanged.",
+  "@updateUntrusted": {
+    "description": "When a list of updates or a download has a wrong signature."
+  },
+  "updateEnded": "The newest list of updates is too old. Perhaps somebody hides a newer one, or the clock of the server is wrong. It says {time}.",
+  "@updateEnded": {
+    "description": "Why acasa can't find out about updates.",
+    "placeholders": {
+      "time": {
+        "example": "24 December 2026, 14:05"
+      }
+    }
+  },
+  "updateClock": "The clock of the server is behind, so acasa can't check the updates. It says {time}.",
+  "@updateClock": {
+    "description": "Why acasa can't find out about updates.",
+    "placeholders": {
+      "time": {
+        "example": "24 December 2026, 14:05"
+      }
+    }
+  },
+  "updatingTitle": "acasa is updating.",
+  "@updatingTitle": {
+    "description": "Title in place of every open page, while acasa is replaced."
+  },
+  "updatingText": "This page comes back by itself, usually in less than a minute.",
+  "@updatingText": {
+    "description": "Below updatingTitle."
+  },
+  "updatingLongTitle": "acasa hasn't come back.",
+  "@updatingLongTitle": {
+    "description": "Title in place of updatingTitle after 10 minutes."
+  },
+  "updatingLongText": "Somebody has to look at the server. Restarting it usually helps.",
+  "@updatingLongText": {
+    "description": "Below updatingLongTitle."
+  },
+  "errorUpdateChanged": "The new version is another one by now. Look at it before you install it.",
+  "@errorUpdateChanged": {
+    "description": "When somebody starts an update that isn't offered any more."
+  },
+  "errorNoSpace": "There isn't enough space on the disk.",
+  "@errorNoSpace": {
+    "description": "When something can't start because the disk is too full."
   }
 }
