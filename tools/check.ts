@@ -19,7 +19,8 @@ export function check(catalog: Catalog, source: Catalog): Report {
   }
   for (const [key, text] of texts) {
     if (!/^[a-z][a-zA-Z0-9]*$/.test(key)) fail(key, "names use camelCase letters and digits");
-    if (locale === "ro" && /[\u015E\u015F\u0162\u0163]/.test(text)) {
+    // NFC, because the letter and its cedilla can also be two characters that look the same.
+    if (locale === "ro" && /[\u015E\u015F\u0162\u0163]/.test(text.normalize("NFC"))) {
       fail(key, "uses a cedilla; use ș and ț with a comma below");
     }
     let shape;
