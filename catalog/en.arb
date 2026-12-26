@@ -122,6 +122,14 @@
       }
     }
   },
+  "homeAlert": "An important alert is waiting.",
+  "@homeAlert": {
+    "description": "The big sentence on the home page when there is a critical alert that nobody has read."
+  },
+  "homeAlertText": "Read what happened and what you can do.",
+  "@homeAlertText": {
+    "description": "Below homeAlert. A link to the alerts follows."
+  },
   "homeOffline": "No connection to the server.",
   "@homeOffline": {
     "description": "The big sentence on the home page when the server doesn't answer."
@@ -1080,6 +1088,14 @@
   "@alertDiskWritableBody": {
     "description": "Body when the server data filesystem becomes writable again."
   },
+  "alertDiskUnreadableTitle": "Server disk doesn't answer",
+  "@alertDiskUnreadableTitle": {
+    "description": "Title when the server can't ask its own disk about its state and free space."
+  },
+  "alertDiskUnreadableBody": "The server can't read the state of the disk that holds its data. New data may not be saved, and the disk may be failing. Make sure that you have a recent backup, then check the disk and its cable.",
+  "@alertDiskUnreadableBody": {
+    "description": "Body when the server can't ask its own disk about its state and free space."
+  },
   "alertBtrfsMissingDeviceTitle": "{count, plural, one {# disk is missing from a Btrfs pool} other {# disks are missing from a Btrfs pool}}",
   "@alertBtrfsMissingDeviceTitle": {
     "description": "Title when one or more disks in a mounted Btrfs pool are missing.",
@@ -1160,7 +1176,7 @@
   "@alertDatabaseDamagedTitle": {
     "description": "Title when acasa.db fails its health check."
   },
-  "alertDatabaseDamagedBody": "acasa.db failed its integrity check or cannot be read. Your user files are untouched, but accounts and server settings may be affected. Run acasa doctor on the server and restore from a backup if needed.",
+  "alertDatabaseDamagedBody": "acasa.db can't be read, or is no longer a valid database. Your user files are untouched, but accounts and server settings may be affected. Run acasa doctor on the server and restore from a backup if needed.",
   "@alertDatabaseDamagedBody": {
     "description": "Body when acasa.db fails its health check."
   },
@@ -1326,6 +1342,10 @@
   "alertsDeliveryFailed": "Failed",
   "@alertsDeliveryFailed": {
     "description": "Delivery outcome when sending to a channel failed."
+  },
+  "alertsDeliveryRetry": "acasa will try again by itself.",
+  "@alertsDeliveryRetry": {
+    "description": "Next to alertsDeliveryFailed, while more tries follow."
   },
   "alertsDeliveryUnknownChannel": "Removed channel",
   "@alertsDeliveryUnknownChannel": {
@@ -1513,6 +1533,10 @@
   "channelWebhookUrlLabel": "Webhook URL",
   "@channelWebhookUrlLabel": {
     "description": "Field label for webhook destination URL."
+  },
+  "channelWebhookUrlKeepHelp": "The full address is hidden, because it can work like a password. Leave empty to keep it.",
+  "@channelWebhookUrlKeepHelp": {
+    "description": "Help text below the webhook URL when editing a channel. The field is empty."
   },
   "channelSecretEmailLabel": "SMTP secret",
   "@channelSecretEmailLabel": {

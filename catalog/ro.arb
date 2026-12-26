@@ -140,6 +140,16 @@
     "x-author": "ai",
     "x-source": "87638a77d5da"
   },
+  "homeAlert": "Te așteaptă o alertă importantă.",
+  "@homeAlert": {
+    "x-author": "ai",
+    "x-source": "30f04d0978bf"
+  },
+  "homeAlertText": "Citește ce s-a întâmplat și ce poți face.",
+  "@homeAlertText": {
+    "x-author": "ai",
+    "x-source": "e4fed25eefc1"
+  },
   "homeOffline": "Nu există conexiune cu serverul.",
   "@homeOffline": {
     "x-author": "ai",
@@ -1045,6 +1055,16 @@
     "x-author": "ai",
     "x-source": "2112243dd599"
   },
+  "alertDiskUnreadableTitle": "Discul serverului nu răspunde",
+  "@alertDiskUnreadableTitle": {
+    "x-author": "ai",
+    "x-source": "099562e4a353"
+  },
+  "alertDiskUnreadableBody": "Serverul nu poate citi starea discului pe care își ține datele. S-ar putea ca datele noi să nu se salveze, iar discul să fie pe cale să se strice. Asigură-te că ai o copie de siguranță recentă, apoi verifică discul și cablul lui.",
+  "@alertDiskUnreadableBody": {
+    "x-author": "ai",
+    "x-source": "df8f2a514726"
+  },
   "alertBtrfsMissingDeviceTitle": "{count, plural, one {# disc lipsește dintr-un grup de discuri Btrfs} few {# discuri lipsesc dintr-un grup de discuri Btrfs} other {# de discuri lipsesc dintr-un grup de discuri Btrfs}}",
   "@alertBtrfsMissingDeviceTitle": {
     "x-author": "ai",
@@ -1120,10 +1140,10 @@
     "x-author": "ai",
     "x-source": "9ad94e2e8c90"
   },
-  "alertDatabaseDamagedBody": "acasa.db a eșuat verificarea de integritate sau nu poate fi citită. Fișierele tale personale nu au fost afectate, dar conturile și setările serverului pot fi afectate. Rulează acasa doctor pe server și restaurează dintr-o copie de siguranță dacă este nevoie.",
+  "alertDatabaseDamagedBody": "acasa.db nu poate fi citită sau nu mai este o bază de date validă. Fișierele tale personale nu au fost afectate, dar conturile și setările serverului pot fi afectate. Rulează acasa doctor pe server și restaurează dintr-o copie de siguranță dacă este nevoie.",
   "@alertDatabaseDamagedBody": {
     "x-author": "ai",
-    "x-source": "2a64eed3c9cb"
+    "x-source": "eddb04d4ea87"
   },
   "alertDatabaseOkTitle": "Baza de date a serverului este din nou sănătoasă",
   "@alertDatabaseOkTitle": {
@@ -1284,6 +1304,11 @@
   "@alertsDeliveryFailed": {
     "x-author": "ai",
     "x-source": "031a8f0f659d"
+  },
+  "alertsDeliveryRetry": "acasa va încerca din nou singură.",
+  "@alertsDeliveryRetry": {
+    "x-author": "ai",
+    "x-source": "b3252c15820d"
   },
   "alertsDeliveryUnknownChannel": "Canal șters",
   "@alertsDeliveryUnknownChannel": {
@@ -1499,6 +1524,11 @@
   "@channelWebhookUrlLabel": {
     "x-author": "ai",
     "x-source": "84805a7574a8"
+  },
+  "channelWebhookUrlKeepHelp": "Adresa completă este ascunsă, pentru că poate funcționa ca o parolă. Lasă gol ca să o păstrezi.",
+  "@channelWebhookUrlKeepHelp": {
+    "x-author": "ai",
+    "x-source": "9447ca0b00c6"
   },
   "channelSecretEmailLabel": "Secret SMTP",
   "@channelSecretEmailLabel": {
