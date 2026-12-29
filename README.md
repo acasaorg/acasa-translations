@@ -37,4 +37,4 @@ Corrections from native speakers are the most useful help. Read the [contributio
 
 ## Licence
 
-[Apache-2.0](LICENSE)
+[AGPL-3.0-or-later](LICENSE)
