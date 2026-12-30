@@ -2436,5 +2436,259 @@
   "errorInvalidBundle": "That JSON file is not a valid acasa app configs bundle.",
   "@errorInvalidBundle": {
     "description": "Error message when importing a malformed config bundle."
+  },
+  "specsCpu": "Processor",
+  "@specsCpu": {
+    "description": "Label for CPU model and core count in server specs."
+  },
+  "specsMemory": "Memory",
+  "@specsMemory": {
+    "description": "Label for total RAM in server specs."
+  },
+  "specsOs": "System",
+  "@specsOs": {
+    "description": "Label for operating system and kernel in server specs."
+  },
+  "specsUptime": "Uptime",
+  "@specsUptime": {
+    "description": "Label for server uptime in server specs."
+  },
+  "specsVersion": "acasa OS",
+  "@specsVersion": {
+    "description": "Label for installed acasa version in server specs."
+  },
+  "specsCores": "{count, plural, one {# core} other {# cores}}",
+  "@specsCores": {
+    "description": "Number of CPU cores.",
+    "placeholders": {
+      "count": {
+        "example": "8"
+      }
+    }
+  },
+  "remoteConnected": "{provider} connected",
+  "@remoteConnected": {
+    "description": "Status pill when remote access provider is connected.",
+    "placeholders": {
+      "provider": {
+        "example": "Tailscale"
+      }
+    }
+  },
+  "remoteNeedsSignIn": "{provider} sign-in needed",
+  "@remoteNeedsSignIn": {
+    "description": "Status pill when interactive provider sign-in is waiting.",
+    "placeholders": {
+      "provider": {
+        "example": "Tailscale"
+      }
+    }
+  },
+  "remoteConnecting": "Connecting {provider}…",
+  "@remoteConnecting": {
+    "description": "Status pill while remote access provider connects.",
+    "placeholders": {
+      "provider": {
+        "example": "Tailscale"
+      }
+    }
+  },
+  "remoteDisconnected": "{provider} disconnected",
+  "@remoteDisconnected": {
+    "description": "Status pill when configured provider is disconnected.",
+    "placeholders": {
+      "provider": {
+        "example": "Tailscale"
+      }
+    }
+  },
+  "remoteError": "{provider} error",
+  "@remoteError": {
+    "description": "Status pill when remote access provider encountered an error.",
+    "placeholders": {
+      "provider": {
+        "example": "Tailscale"
+      }
+    }
+  },
+  "remoteOff": "Remote access off",
+  "@remoteOff": {
+    "description": "Status pill when no remote access provider is configured yet."
+  },
+  "settingsSectionGeneral": "General",
+  "@settingsSectionGeneral": {
+    "description": "Sidebar item in floating Settings window."
+  },
+  "settingsSectionAppearance": "Appearance",
+  "@settingsSectionAppearance": {
+    "description": "Sidebar item in floating Settings window."
+  },
+  "settingsSectionRemote": "Remote Access",
+  "@settingsSectionRemote": {
+    "description": "Sidebar item in floating Settings window."
+  },
+  "settingsSectionUsers": "Users & Access",
+  "@settingsSectionUsers": {
+    "description": "Sidebar item in floating Settings window."
+  },
+  "settingsSectionStorage": "Storage",
+  "@settingsSectionStorage": {
+    "description": "Sidebar item in floating Settings window."
+  },
+  "settingsSectionNotifications": "Notifications",
+  "@settingsSectionNotifications": {
+    "description": "Sidebar item in floating Settings window."
+  },
+  "settingsSectionUpdates": "Updates & Activity",
+  "@settingsSectionUpdates": {
+    "description": "Sidebar item in floating Settings window."
+  },
+  "settingsAboutTitle": "About this server",
+  "@settingsAboutTitle": {
+    "description": "Heading for hardware and OS specifications card in Settings."
+  },
+  "settingsOpenPage": "Open full view",
+  "@settingsOpenPage": {
+    "description": "Button in Settings summary section linking to the dedicated page."
+  },
+  "settingsRemoteTitle": "Remote Access",
+  "@settingsRemoteTitle": {
+    "description": "Heading for Remote Access settings section."
+  },
+  "settingsRemoteIntro": "Reach your home server securely from anywhere using a private mesh network. Tailscale and Headscale run on the same encrypted tsnet engine with zero telemetry.",
+  "@settingsRemoteIntro": {
+    "description": "Introductory sentence for Remote Access settings."
+  },
+  "settingsRemoteChooseProvider": "Choose a provider",
+  "@settingsRemoteChooseProvider": {
+    "description": "Subheading above remote access provider cards."
+  },
+  "settingsRemoteComingSoon": "Coming soon",
+  "@settingsRemoteComingSoon": {
+    "description": "Badge on planned extensible remote access providers."
+  },
+  "settingsRemoteTailscaleDesc": "Connect acasa as a node on your Tailscale tailnet with automatic HTTPS and optional Services.",
+  "@settingsRemoteTailscaleDesc": {
+    "description": "Short summary for the Tailscale provider option."
+  },
+  "settingsRemoteHeadscaleDesc": "Use the same shared client engine to join an existing Headscale server or host your own Control Plane with Headplane.",
+  "@settingsRemoteHeadscaleDesc": {
+    "description": "Short summary for the Headscale provider option."
+  },
+  "settingsRemoteNetbirdDesc": "Self-hosted or cloud WireGuard mesh with granular peer policies on the same plugin contract.",
+  "@settingsRemoteNetbirdDesc": {
+    "description": "Short summary for the planned NetBird provider slot."
+  },
+  "settingsRemotePangolinDesc": "Self-hosted reverse tunnel for private and public apps with identity forwarding.",
+  "@settingsRemotePangolinDesc": {
+    "description": "Short summary for the planned Pangolin provider slot."
+  },
+  "settingsRemoteHeadscaleRoleLabel": "Headscale mode",
+  "@settingsRemoteHeadscaleRoleLabel": {
+    "description": "Label for switching between Headscale Client and Control Plane mode."
+  },
+  "settingsRemoteHeadscaleClient": "Connect as client",
+  "@settingsRemoteHeadscaleClient": {
+    "description": "Option to connect acasa to an existing Headscale server."
+  },
+  "settingsRemoteHeadscaleControlPlane": "Host Control Plane",
+  "@settingsRemoteHeadscaleControlPlane": {
+    "description": "Option to host Headscale (and optionally Headplane) directly on this server."
+  },
+  "settingsRemoteControlUrlLabel": "Control server URL (HTTPS)",
+  "@settingsRemoteControlUrlLabel": {
+    "description": "Input label for Headscale HTTPS control server URL."
+  },
+  "settingsRemoteBaseDomainLabel": "Tailnet base domain",
+  "@settingsRemoteBaseDomainLabel": {
+    "description": "Input label for Headscale MagicDNS base domain."
+  },
+  "settingsRemoteHeadplaneLabel": "Include Headplane web admin UI",
+  "@settingsRemoteHeadplaneLabel": {
+    "description": "Checkbox label to bundle Headplane alongside self-hosted Headscale."
+  },
+  "settingsRemoteHeadplaneHelp": "Installs Headscale and Headplane as a managed stack in your App Store with automatic backup and changelogs.",
+  "@settingsRemoteHeadplaneHelp": {
+    "description": "Help text explaining managed Headscale + Headplane provisioning."
+  },
+  "settingsRemoteControlPlaneNotice": "Hosting a Headscale control plane requires a public HTTPS domain pointing to this server so phones and laptops outside your home can connect.",
+  "@settingsRemoteControlPlaneNotice": {
+    "description": "Prerequisite notice when hosting Headscale Control Plane."
+  },
+  "settingsRemoteHostnameLabel": "Node hostname",
+  "@settingsRemoteHostnameLabel": {
+    "description": "Input label for the node name on Tailscale or Headscale."
+  },
+  "settingsRemoteAuthKeyLabel": "Auth key (optional)",
+  "@settingsRemoteAuthKeyLabel": {
+    "description": "Input label for optional one-time Tailscale auth key or Headscale pre-auth key."
+  },
+  "settingsRemoteAuthKeyHelp": "Used once to connect and never saved to disk. Leave blank to sign in through a browser link.",
+  "@settingsRemoteAuthKeyHelp": {
+    "description": "Security note explaining auth keys are transient and never stored."
+  },
+  "settingsRemoteServicesLabel": "Enable Tailscale Services",
+  "@settingsRemoteServicesLabel": {
+    "description": "Toggle label for opt-in Tailscale Services mode."
+  },
+  "settingsRemoteServicesHelp": "Give household apps separate Tailscale hostnames using a tagged node.",
+  "@settingsRemoteServicesHelp": {
+    "description": "Help text for Tailscale Services toggle."
+  },
+  "settingsRemoteTagsLabel": "ACL tags (comma-separated)",
+  "@settingsRemoteTagsLabel": {
+    "description": "Input label for optional Tailscale ACL tags."
+  },
+  "settingsRemoteConnect": "Connect",
+  "@settingsRemoteConnect": {
+    "description": "Button to connect the selected remote access provider."
+  },
+  "settingsRemoteDisconnect": "Disconnect",
+  "@settingsRemoteDisconnect": {
+    "description": "Button to disconnect the active remote access provider."
+  },
+  "settingsRemoteOpenSignIn": "Open sign-in link",
+  "@settingsRemoteOpenSignIn": {
+    "description": "Action link shown when Tailscale or Headscale waits for browser approval."
+  },
+  "settingsRemoteSignInHint": "Finish signing in with your provider to bring this server online.",
+  "@settingsRemoteSignInHint": {
+    "description": "Explanation shown next to the interactive sign-in link."
+  },
+  "settingsRemoteExistingTailscaled": "An existing tailscaled daemon is running on this host. acasa runs an isolated node beside it and never modifies your host daemon.",
+  "@settingsRemoteExistingTailscaled": {
+    "description": "Notice shown when host tailscaled is detected."
+  },
+  "settingsRemoteReachableAt": "Reachable addresses",
+  "@settingsRemoteReachableAt": {
+    "description": "Subheading above connected remote access addresses."
+  },
+  "errorInvalidRemoteProvider": "Choose a supported remote access provider.",
+  "@errorInvalidRemoteProvider": {
+    "description": "Error when an unknown remote access provider ID is sent."
+  },
+  "errorRemoteProviderComingSoon": "That remote access provider is planned and not enabled yet.",
+  "@errorRemoteProviderComingSoon": {
+    "description": "Error when attempting to connect a planned provider slot."
+  },
+  "errorInvalidControlUrl": "Enter a valid HTTPS URL for your Headscale control server.",
+  "@errorInvalidControlUrl": {
+    "description": "Error when Headscale control_url is missing or not HTTPS."
+  },
+  "errorInvalidRemoteHostname": "Node hostname must use lowercase letters, numbers, and hyphens only.",
+  "@errorInvalidRemoteHostname": {
+    "description": "Error for an invalid Tailscale/Headscale hostname."
+  },
+  "errorInvalidRemoteTags": "ACL tags must look like tag:acasa.",
+  "@errorInvalidRemoteTags": {
+    "description": "Error for invalid Tailscale ACL tag syntax."
+  },
+  "errorInvalidHeadscaleRole": "Choose either Client or Host Control Plane for Headscale.",
+  "@errorInvalidHeadscaleRole": {
+    "description": "Error for an invalid Headscale role."
+  },
+  "errorRemoteProviderUnavailable": "The remote access provider service is not running on this server yet.",
+  "@errorRemoteProviderUnavailable": {
+    "description": "Error when the provider Unix socket is not available."
   }
 }
