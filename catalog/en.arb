@@ -1669,5 +1669,396 @@
   "activityMore": "At most 100 refusals are recorded in 24 hours. This was the last one, so others may be missing.",
   "@activityMore": {
     "description": "Below a refused entry on the activity page, when the server stopped recording refusals for a while."
+  },
+  "navSettings": "Settings",
+  "@navSettings": {
+    "description": "Navigation label for the server settings page."
+  },
+  "settingsTitle": "Server settings",
+  "@settingsTitle": {
+    "description": "Heading on the server-wide settings page."
+  },
+  "settingsIntro": "Configure how this server looks and behaves across all your devices.",
+  "@settingsIntro": {
+    "description": "Subtitle on the server-wide settings page."
+  },
+  "settingsServerNameLabel": "Server name",
+  "@settingsServerNameLabel": {
+    "description": "Field label for the custom server display name."
+  },
+  "settingsServerNameHelp": "Shown in the sidebar and welcome screen. Leave empty to use the default name.",
+  "@settingsServerNameHelp": {
+    "description": "Helper text under the server display name field."
+  },
+  "settingsDefaultThemeLabel": "Default theme",
+  "@settingsDefaultThemeLabel": {
+    "description": "Field label for the default light/dark theme of the server."
+  },
+  "settingsDefaultBackdropLabel": "Default glass backdrop",
+  "@settingsDefaultBackdropLabel": {
+    "description": "Field label for the default ambient Liquid Glass backdrop preset."
+  },
+  "settingsSave": "Save settings",
+  "@settingsSave": {
+    "description": "Primary submit button on the server settings page."
+  },
+  "settingsSaved": "Server settings saved.",
+  "@settingsSaved": {
+    "description": "Confirmation text shown after saving server settings."
+  },
+  "backdropLabel": "Glass backdrop",
+  "@backdropLabel": {
+    "description": "Label for choosing the ambient Liquid Glass backdrop."
+  },
+  "backdropInherit": "Server default",
+  "@backdropInherit": {
+    "description": "Option for an account to follow the server's default backdrop."
+  },
+  "backdropMist": "Porcelain Mist",
+  "@backdropMist": {
+    "description": "Name of the soft neutral Liquid Glass backdrop preset."
+  },
+  "backdropRose": "Rose Quartz",
+  "@backdropRose": {
+    "description": "Name of the soft light-pink Liquid Glass backdrop preset."
+  },
+  "backdropSlate": "Cool Slate",
+  "@backdropSlate": {
+    "description": "Name of the cool silver-grey Liquid Glass backdrop preset."
+  },
+  "backdropGraphite": "Obsidian Bloom",
+  "@backdropGraphite": {
+    "description": "Name of the deeper charcoal Liquid Glass backdrop preset."
+  },
+  "onboardingStep": "Step {current} of {total}",
+  "@onboardingStep": {
+    "description": "Progress label during initial server onboarding.",
+    "placeholders": {
+      "current": {
+        "example": "2"
+      },
+      "total": {
+        "example": "3"
+      }
+    }
+  },
+  "onboardingSecurityTitle": "How you are connected",
+  "@onboardingSecurityTitle": {
+    "description": "Title of step 2 of server onboarding explaining HTTPS posture."
+  },
+  "onboardingSecurityIntro": "Before you start, check how your browser reaches this server.",
+  "@onboardingSecurityIntro": {
+    "description": "Subtitle of step 2 of server onboarding."
+  },
+  "onboardingHttpsSecureTitle": "Encrypted with HTTPS",
+  "@onboardingHttpsSecureTitle": {
+    "description": "Status title in onboarding when the browser is using HTTPS."
+  },
+  "onboardingHttpsSecureText": "Your connection is encrypted. Passkeys and app installation are ready to use.",
+  "@onboardingHttpsSecureText": {
+    "description": "Explanation in onboarding when the browser is using HTTPS."
+  },
+  "onboardingHttpsPlainTitle": "Connected over local HTTP",
+  "@onboardingHttpsPlainTitle": {
+    "description": "Status title in onboarding when the browser is using plain HTTP."
+  },
+  "onboardingHttpsPlainText": "Fine for setting up at home, though passwords sent over plain HTTP can be read on your local network. Passkeys and app installation unlock once HTTPS is enabled.",
+  "@onboardingHttpsPlainText": {
+    "description": "Explanation in onboarding when connected over plain HTTP."
+  },
+  "onboardingHttpsOptionsTitle": "Ways to enable HTTPS later",
+  "@onboardingHttpsOptionsTitle": {
+    "description": "Section heading listing available HTTPS options in onboarding."
+  },
+  "onboardingHttpsOptionTailscale": "Tailscale — automatic private HTTPS with no open ports",
+  "@onboardingHttpsOptionTailscale": {
+    "description": "Bullet item explaining Tailscale HTTPS in onboarding."
+  },
+  "onboardingHttpsOptionProvider": "Remote access provider — Headscale, Pangolin, NetBird or WireGuard",
+  "@onboardingHttpsOptionProvider": {
+    "description": "Bullet item explaining other remote access providers in onboarding."
+  },
+  "onboardingHttpsOptionDomain": "Custom domain — automatic Let's Encrypt certificates",
+  "@onboardingHttpsOptionDomain": {
+    "description": "Bullet item explaining custom domain ACME HTTPS in onboarding."
+  },
+  "onboardingReadyTitle": "Your server is ready",
+  "@onboardingReadyTitle": {
+    "description": "Title of the final onboarding step showing addresses and next steps."
+  },
+  "onboardingReadyIntro": "Bookmark one of these addresses so you can always find your home cloud.",
+  "@onboardingReadyIntro": {
+    "description": "Subtitle of the final onboarding step."
+  },
+  "onboardingNextStepsTitle": "Suggested next steps",
+  "@onboardingNextStepsTitle": {
+    "description": "Heading for optional post-setup links in onboarding."
+  },
+  "onboardingNextStorage": "Check disks and storage",
+  "@onboardingNextStorage": {
+    "description": "Quick link to the storage screen at the end of onboarding."
+  },
+  "onboardingNextSettings": "Personalize server settings",
+  "@onboardingNextSettings": {
+    "description": "Quick link to the server settings screen at the end of onboarding."
+  },
+  "onboardingNextAlerts": "Set up alert channels",
+  "@onboardingNextAlerts": {
+    "description": "Quick link to notification channels at the end of onboarding."
+  },
+  "onboardingContinue": "Continue",
+  "@onboardingContinue": {
+    "description": "Button to move to the next onboarding step."
+  },
+  "onboardingFinish": "Open Home",
+  "@onboardingFinish": {
+    "description": "Primary button on the final onboarding step to enter the Home screen."
+  },
+  "onboardingSkip": "Skip for now",
+  "@onboardingSkip": {
+    "description": "Secondary button to skip onboarding orientation and go directly to Home."
+  },
+  "homeCustomize": "Customize",
+  "@homeCustomize": {
+    "description": "Button on the Home screen that opens the widget customization drawer."
+  },
+  "homeCustomizeTitle": "Customize Home",
+  "@homeCustomizeTitle": {
+    "description": "Title of the Customize Home slide-over drawer."
+  },
+  "homeCustomizeIntro": "Choose which widgets appear, their order and size. Changes follow you on every device.",
+  "@homeCustomizeIntro": {
+    "description": "Short explanation inside the Customize Home drawer."
+  },
+  "homeCustomizeReset": "Reset to default",
+  "@homeCustomizeReset": {
+    "description": "Button to restore the default Home screen widget layout."
+  },
+  "homeCustomizeBackdrop": "Ambient backdrop",
+  "@homeCustomizeBackdrop": {
+    "description": "Section title for picking the Liquid Glass backdrop in Customize Home."
+  },
+  "homeCustomizeWidgets": "Widgets",
+  "@homeCustomizeWidgets": {
+    "description": "Section title for toggling and ordering widgets in Customize Home."
+  },
+  "homeWidgetMoveUp": "Move {name} up",
+  "@homeWidgetMoveUp": {
+    "description": "Accessible button label to move a widget earlier in the Home grid.",
+    "placeholders": {
+      "name": {
+        "example": "CPU"
+      }
+    }
+  },
+  "homeWidgetMoveDown": "Move {name} down",
+  "@homeWidgetMoveDown": {
+    "description": "Accessible button label to move a widget later in the Home grid.",
+    "placeholders": {
+      "name": {
+        "example": "CPU"
+      }
+    }
+  },
+  "homeWidgetSizeCompact": "Compact",
+  "@homeWidgetSizeCompact": {
+    "description": "Compact width option for a Home screen widget."
+  },
+  "homeWidgetSizeWide": "Wide",
+  "@homeWidgetSizeWide": {
+    "description": "Wide width option for a Home screen widget."
+  },
+  "homeWidgetApps": "Apps",
+  "@homeWidgetApps": {
+    "description": "Widget title for installed apps on the Home screen."
+  },
+  "homeWidgetCpu": "CPU",
+  "@homeWidgetCpu": {
+    "description": "Widget title for live CPU telemetry on the Home screen."
+  },
+  "homeWidgetMemory": "Memory",
+  "@homeWidgetMemory": {
+    "description": "Widget title for live memory usage on the Home screen."
+  },
+  "homeWidgetStorage": "Storage",
+  "@homeWidgetStorage": {
+    "description": "Widget title for storage and disk health on the Home screen."
+  },
+  "homeWidgetNetwork": "Network",
+  "@homeWidgetNetwork": {
+    "description": "Widget title for live network throughput and interfaces on the Home screen."
+  },
+  "homeWidgetBackups": "Backups",
+  "@homeWidgetBackups": {
+    "description": "Widget title for verified backup status on the Home screen."
+  },
+  "homeWidgetAddresses": "Server addresses",
+  "@homeWidgetAddresses": {
+    "description": "Widget title for local, domain and remote server addresses on the Home screen."
+  },
+  "homeWidgetActivity": "Recent activity",
+  "@homeWidgetActivity": {
+    "description": "Widget title for recent server activity on the Home screen."
+  },
+  "homeWidgetAlerts": "Alerts",
+  "@homeWidgetAlerts": {
+    "description": "Widget title for alerts summary on the Home screen."
+  },
+  "widgetNetworkDown": "Download",
+  "@widgetNetworkDown": {
+    "description": "Label for live network download rate."
+  },
+  "widgetNetworkUp": "Upload",
+  "@widgetNetworkUp": {
+    "description": "Label for live network upload rate."
+  },
+  "widgetNetworkInterfaces": "{count, plural, one {# active interface} other {# active interfaces}}",
+  "@widgetNetworkInterfaces": {
+    "description": "Summary of active network links inside the Network widget.",
+    "placeholders": {
+      "count": {
+        "example": "2"
+      }
+    }
+  },
+  "widgetNetworkNoLink": "No active link",
+  "@widgetNetworkNoLink": {
+    "description": "Shown in the Network widget when no interface reports an active link."
+  },
+  "widgetStorageDrives": "{count, plural, one {# disk detected} other {# disks detected}}",
+  "@widgetStorageDrives": {
+    "description": "Summary count of physical disks inside the Storage widget.",
+    "placeholders": {
+      "count": {
+        "example": "3"
+      }
+    }
+  },
+  "widgetStorageManage": "Open storage",
+  "@widgetStorageManage": {
+    "description": "Link inside the Storage widget to open the full Storage page."
+  },
+  "widgetBackupsNotConfigured": "Not configured",
+  "@widgetBackupsNotConfigured": {
+    "description": "Status pill inside the Backups widget when no backup repository is configured yet."
+  },
+  "widgetBackupsNotConfiguredText": "Set up encrypted backups with verified restore checks before storing irreplaceable files.",
+  "@widgetBackupsNotConfiguredText": {
+    "description": "Guidance inside the Backups widget when backups are not set up yet."
+  },
+  "widgetBackupsHealthy": "Verified",
+  "@widgetBackupsHealthy": {
+    "description": "Status pill inside the Backups widget when the latest backup passed verification."
+  },
+  "widgetBackupsWarning": "Needs attention",
+  "@widgetBackupsWarning": {
+    "description": "Status pill inside the Backups widget when backups are overdue or need review."
+  },
+  "widgetBackupsFailed": "Backup failed",
+  "@widgetBackupsFailed": {
+    "description": "Status pill inside the Backups widget when the latest backup failed."
+  },
+  "widgetBackupsSnapshots": "{count, plural, one {# verified snapshot} other {# verified snapshots}}",
+  "@widgetBackupsSnapshots": {
+    "description": "Count of verified snapshots shown in the Backups widget.",
+    "placeholders": {
+      "count": {
+        "example": "14"
+      }
+    }
+  },
+  "widgetBackupsLastVerified": "Last verified {ago}",
+  "@widgetBackupsLastVerified": {
+    "description": "Timestamp line inside the Backups widget.",
+    "placeholders": {
+      "ago": {
+        "example": "2 hours ago"
+      }
+    }
+  },
+  "widgetAddressesLocal": "Local network",
+  "@widgetAddressesLocal": {
+    "description": "Label for LAN IP addresses inside the Server Addresses widget."
+  },
+  "widgetAddressesMdns": "Local name",
+  "@widgetAddressesMdns": {
+    "description": "Label for the mDNS .local hostname inside the Server Addresses widget."
+  },
+  "widgetAddressesHttps": "HTTPS domain",
+  "@widgetAddressesHttps": {
+    "description": "Label for a configured custom HTTPS domain inside the Server Addresses widget."
+  },
+  "widgetAddressesRemote": "Remote access",
+  "@widgetAddressesRemote": {
+    "description": "Label for remote access provider addresses inside the Server Addresses widget."
+  },
+  "widgetAddressesCurrent": "Current address",
+  "@widgetAddressesCurrent": {
+    "description": "Label for the browser's current origin in the Server Addresses widget."
+  },
+  "widgetAddressesRemoteOff": "Remote access is not connected yet.",
+  "@widgetAddressesRemoteOff": {
+    "description": "Muted note inside the Server Addresses widget when no remote access provider is connected."
+  },
+  "widgetAddressesHttpsBadge": "HTTPS",
+  "@widgetAddressesHttpsBadge": {
+    "description": "Short status badge indicating encrypted HTTPS."
+  },
+  "widgetAddressesHttpBadge": "HTTP (LAN)",
+  "@widgetAddressesHttpBadge": {
+    "description": "Short status badge indicating plain HTTP on the local network."
+  },
+  "widgetAppsOpen": "Open",
+  "@widgetAppsOpen": {
+    "description": "Status label for a running app tile on the Home screen."
+  },
+  "widgetAppsClosed": "Updating",
+  "@widgetAppsClosed": {
+    "description": "Status label for an app temporarily closed during an update."
+  },
+  "widgetAppsNoPort": "Port busy",
+  "@widgetAppsNoPort": {
+    "description": "Status label for an app whose port is held by another program."
+  },
+  "widgetAppsExploreHint": "Curated apps with tested updates and rollback will appear here once installed.",
+  "@widgetAppsExploreHint": {
+    "description": "Calm helper sentence inside the empty Apps widget on the Home screen."
+  },
+  "widgetActivityEmpty": "No recent server activity yet.",
+  "@widgetActivityEmpty": {
+    "description": "Empty state text inside the Recent Activity Home widget."
+  },
+  "widgetAlertsAllClear": "No unread alerts.",
+  "@widgetAlertsAllClear": {
+    "description": "Calm empty state text inside the Alerts Home widget."
+  },
+  "widgetAlertsUnread": "{count, plural, one {# unread alert} other {# unread alerts}}",
+  "@widgetAlertsUnread": {
+    "description": "Count of unread alerts shown inside the Alerts Home widget.",
+    "placeholders": {
+      "count": {
+        "example": "3"
+      }
+    }
+  },
+  "copyAddress": "Copy",
+  "@copyAddress": {
+    "description": "Button to copy a server address to the clipboard."
+  },
+  "copiedAddress": "Copied",
+  "@copiedAddress": {
+    "description": "Short confirmation shown after copying an address."
+  },
+  "closeLabel": "Close",
+  "@closeLabel": {
+    "description": "Accessible label for closing a drawer or modal."
+  },
+  "errorInvalidServerName": "The server name must be at most 64 characters without control characters.",
+  "@errorInvalidServerName": {
+    "description": "Error message when saving an invalid server name."
+  },
+  "errorInvalidSettings": "Check the settings values and try again.",
+  "@errorInvalidSettings": {
+    "description": "Error message when saving invalid server settings or preferences."
   }
 }
