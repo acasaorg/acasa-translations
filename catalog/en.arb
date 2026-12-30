@@ -2060,5 +2060,381 @@
   "errorInvalidSettings": "Check the settings values and try again.",
   "@errorInvalidSettings": {
     "description": "Error message when saving invalid server settings or preferences."
+  },
+  "navApps": "Apps",
+  "@navApps": {
+    "description": "Navigation label for the App Store and installed apps page."
+  },
+  "storeTitle": "App Store",
+  "@storeTitle": {
+    "description": "Main heading on the App Store page."
+  },
+  "storeIntro": "Install community-maintained apps with tested updates and rollback, or run your own Docker Compose stacks.",
+  "@storeIntro": {
+    "description": "Subtitle on the App Store page."
+  },
+  "storeSearchPlaceholder": "Search apps…",
+  "@storeSearchPlaceholder": {
+    "description": "Search input placeholder on the App Store page."
+  },
+  "storeCategoryAll": "All",
+  "@storeCategoryAll": {
+    "description": "Category filter pill showing all apps."
+  },
+  "storeCategoryInstalled": "Installed",
+  "@storeCategoryInstalled": {
+    "description": "Category filter pill showing installed apps."
+  },
+  "storeCategoryAi": "AI",
+  "@storeCategoryAi": {
+    "description": "App Store category label for AI apps."
+  },
+  "storeCategoryMedia": "Media",
+  "@storeCategoryMedia": {
+    "description": "App Store category label for media apps."
+  },
+  "storeCategoryFiles": "Files",
+  "@storeCategoryFiles": {
+    "description": "App Store category label for file sync and storage apps."
+  },
+  "storeCategoryNetwork": "Network",
+  "@storeCategoryNetwork": {
+    "description": "App Store category label for network apps."
+  },
+  "storeCategoryPasswords": "Passwords",
+  "@storeCategoryPasswords": {
+    "description": "App Store category label for password manager apps."
+  },
+  "storeCategoryMonitoring": "Monitoring",
+  "@storeCategoryMonitoring": {
+    "description": "App Store category label for monitoring apps."
+  },
+  "storeCategoryPhotos": "Photos",
+  "@storeCategoryPhotos": {
+    "description": "App Store category label for photo apps."
+  },
+  "storeCategoryDocuments": "Documents",
+  "@storeCategoryDocuments": {
+    "description": "App Store category label for document apps."
+  },
+  "storeCategoryHome": "Home",
+  "@storeCategoryHome": {
+    "description": "App Store category label for smart home apps."
+  },
+  "storeCategoryTools": "Tools",
+  "@storeCategoryTools": {
+    "description": "App Store category label for general tool apps."
+  },
+  "storeCustomButton": "Custom app",
+  "@storeCustomButton": {
+    "description": "Button to create a standalone custom Docker Compose app."
+  },
+  "storeExportButton": "Export configs",
+  "@storeExportButton": {
+    "description": "Button to export all installed apps' .env and Compose configurations."
+  },
+  "storeImportButton": "Import configs",
+  "@storeImportButton": {
+    "description": "Button to import an exported app configs bundle."
+  },
+  "storeEmpty": "No apps match your filter.",
+  "@storeEmpty": {
+    "description": "Empty state shown when no apps match the active store search or category."
+  },
+  "storeInstalledBadge": "Installed",
+  "@storeInstalledBadge": {
+    "description": "Status pill on an installed app card."
+  },
+  "storeUpdateBadge": "Update",
+  "@storeUpdateBadge": {
+    "description": "Status pill indicating an update is available for an installed app."
+  },
+  "storeModeCurated": "Curated",
+  "@storeModeCurated": {
+    "description": "Badge showing an app runs the unmodified curated Compose template."
+  },
+  "storeModeOverride": "Override",
+  "@storeModeOverride": {
+    "description": "Badge showing an app layers compose.override.yaml on top of a curated template."
+  },
+  "storeModeCustom": "Custom",
+  "@storeModeCustom": {
+    "description": "Badge showing an app runs a custom Docker Compose file."
+  },
+  "storeBackToStore": "Back to App Store",
+  "@storeBackToStore": {
+    "description": "Link returning from an app detail screen to the App Store grid."
+  },
+  "storeMetaVersion": "Version",
+  "@storeMetaVersion": {
+    "description": "Metadata column label for app version."
+  },
+  "storeMetaCategory": "Category",
+  "@storeMetaCategory": {
+    "description": "Metadata column label for app category."
+  },
+  "storeMetaSource": "Source code",
+  "@storeMetaSource": {
+    "description": "Metadata column label for app source repository."
+  },
+  "storeMetaDeveloper": "Developed by",
+  "@storeMetaDeveloper": {
+    "description": "Metadata column label for the upstream app developer."
+  },
+  "storeMetaMaintainers": "Maintained by",
+  "@storeMetaMaintainers": {
+    "description": "Metadata column label for the acasa-apps maintainers."
+  },
+  "storeMetaCompatible": "Compatible with",
+  "@storeMetaCompatible": {
+    "description": "Metadata column label for minimum compatible acasa version."
+  },
+  "storeMetaPublic": "Public",
+  "@storeMetaPublic": {
+    "description": "Link label pointing to the public source code repository."
+  },
+  "storeAboutTitle": "About {name}",
+  "@storeAboutTitle": {
+    "description": "Section heading for an app's detailed description.",
+    "placeholders": {
+      "name": {
+        "example": "Jellyfin"
+      }
+    }
+  },
+  "storeWhatsNewTitle": "What's new",
+  "@storeWhatsNewTitle": {
+    "description": "Heading for the vertical version changelog timeline on an app detail page."
+  },
+  "storeReleaseVersion": "Version {version}",
+  "@storeReleaseVersion": {
+    "description": "Version heading inside the What's new changelog timeline.",
+    "placeholders": {
+      "version": {
+        "example": "2.6.7"
+      }
+    }
+  },
+  "storeBreakingBadge": "Action required",
+  "@storeBreakingBadge": {
+    "description": "Warning pill on a changelog entry that requires human review before updating."
+  },
+  "storeSecurityBadge": "Security fix",
+  "@storeSecurityBadge": {
+    "description": "Badge on a changelog entry that includes a security fix."
+  },
+  "storeViewGithubRelease": "View on GitHub",
+  "@storeViewGithubRelease": {
+    "description": "Link opening the upstream GitHub release page for a changelog entry."
+  },
+  "storeNoChangelog": "No version changelog recorded yet.",
+  "@storeNoChangelog": {
+    "description": "Empty state inside the What's new section when an app has no changelog entries."
+  },
+  "storePermissionsTitle": "Permissions & storage",
+  "@storePermissionsTitle": {
+    "description": "Heading for the app permissions and data folders summary card."
+  },
+  "storeDataFoldersLabel": "App data folders",
+  "@storeDataFoldersLabel": {
+    "description": "Label listing folders inside the app's data directory."
+  },
+  "storeExtraPortsLabel": "Network ports",
+  "@storeExtraPortsLabel": {
+    "description": "Label listing non-gateway network ports used by an app."
+  },
+  "storeMemoryLabel": "Minimum memory",
+  "@storeMemoryLabel": {
+    "description": "Label for minimum recommended RAM for an app."
+  },
+  "storeGpuLabel": "GPU support",
+  "@storeGpuLabel": {
+    "description": "Label for whether an app uses a GPU."
+  },
+  "storeInstallButton": "Install",
+  "@storeInstallButton": {
+    "description": "Primary button to install an app from the App Store."
+  },
+  "storeUninstallButton": "Uninstall",
+  "@storeUninstallButton": {
+    "description": "Button to uninstall an installed app."
+  },
+  "storeRollbackButton": "Roll back to {version}",
+  "@storeRollbackButton": {
+    "description": "Button to roll an installed app back to its previous configuration snapshot.",
+    "placeholders": {
+      "version": {
+        "example": "12.4"
+      }
+    }
+  },
+  "storeResetCuratedButton": "Reset to curated",
+  "@storeResetCuratedButton": {
+    "description": "Button to restore the maintained catalogue Compose template for an overridden app."
+  },
+  "storeTabOverview": "Overview",
+  "@storeTabOverview": {
+    "description": "Tab showing app description, permissions, and version changelog."
+  },
+  "storeTabEnv": "Environment (.env)",
+  "@storeTabEnv": {
+    "description": "Tab for viewing and editing an app's .env variables."
+  },
+  "storeTabCompose": "Docker Compose",
+  "@storeTabCompose": {
+    "description": "Tab for editing single or multi-file Docker Compose definitions."
+  },
+  "storeEnvIntro": "All environment variables are visible and editable by admins. Saved values are included automatically in encrypted server backups.",
+  "@storeEnvIntro": {
+    "description": "Introductory note inside the Environment (.env) editor tab."
+  },
+  "storeEnvGuided": "Guided",
+  "@storeEnvGuided": {
+    "description": "Toggle button for the guided key-value form view of .env."
+  },
+  "storeEnvRaw": "Raw .env",
+  "@storeEnvRaw": {
+    "description": "Toggle button for the raw text editor view of .env."
+  },
+  "storeEnvSave": "Save & apply",
+  "@storeEnvSave": {
+    "description": "Primary button to save .env and Compose changes."
+  },
+  "storeEnvSaved": "Configuration saved. Previous state kept for rollback.",
+  "@storeEnvSaved": {
+    "description": "Confirmation pill shown after saving app config."
+  },
+  "storeComposeIntro": "Layer compose.override.yaml to customize without losing curated updates, or edit compose.yaml directly.",
+  "@storeComposeIntro": {
+    "description": "Introductory note inside the Docker Compose editor tab."
+  },
+  "storeComposeAddOverride": "Add override file",
+  "@storeComposeAddOverride": {
+    "description": "Button to add compose.override.yaml or another Compose layer."
+  },
+  "storeComposeRemoveFile": "Remove file",
+  "@storeComposeRemoveFile": {
+    "description": "Button to remove an extra Compose override file."
+  },
+  "storeComposeInspect": "Check capabilities",
+  "@storeComposeInspect": {
+    "description": "Button to dry-run compose-go validation and inspect host capabilities."
+  },
+  "storeComposeNoWarnings": "No elevated host capabilities detected.",
+  "@storeComposeNoWarnings": {
+    "description": "Calm message when a Compose inspection finds no elevated host capabilities."
+  },
+  "storeComposeWarningsTitle": "Capabilities requested by this stack",
+  "@storeComposeWarningsTitle": {
+    "description": "Heading listing host capabilities requested by a Compose stack."
+  },
+  "storeComposeConfirmCheck": "I reviewed these host capabilities and want to apply this stack",
+  "@storeComposeConfirmCheck": {
+    "description": "Checkbox confirming elevated host capabilities before saving custom Compose."
+  },
+  "storeAutoUpdateLabel": "Update policy",
+  "@storeAutoUpdateLabel": {
+    "description": "Label for choosing per-app automatic update behaviour."
+  },
+  "storeAutoUpdateSafe": "Auto (safe)",
+  "@storeAutoUpdateSafe": {
+    "description": "Auto-update policy that installs non-breaking curated updates automatically."
+  },
+  "storeAutoUpdateSecurity": "Security only",
+  "@storeAutoUpdateSecurity": {
+    "description": "Auto-update policy that installs only security fixes automatically."
+  },
+  "storeAutoUpdateManual": "Manual",
+  "@storeAutoUpdateManual": {
+    "description": "Auto-update policy that notifies without applying updates automatically."
+  },
+  "storeCustomTitle": "Install a custom app",
+  "@storeCustomTitle": {
+    "description": "Dialog heading for creating a standalone custom Docker Compose app."
+  },
+  "storeCustomPrCallout": "Running an app others would love? Open a pull request in acasaorg/acasa-apps so everyone gets 1-click install, changelogs, and tested updates.",
+  "@storeCustomPrCallout": {
+    "description": "Friendly callout inviting admins to contribute custom apps to the community catalogue."
+  },
+  "storeCustomPrLink": "Contribute to acasa-apps",
+  "@storeCustomPrLink": {
+    "description": "Link to the acasa-apps repository contribution guide."
+  },
+  "storeCustomIdLabel": "App ID",
+  "@storeCustomIdLabel": {
+    "description": "Input label for the slug identifier of a custom app."
+  },
+  "storeCustomIdHelp": "Lowercase letters, numbers, and hyphens, such as my-app.",
+  "@storeCustomIdHelp": {
+    "description": "Helper text under the custom app ID input."
+  },
+  "storeCustomNameLabel": "Display name",
+  "@storeCustomNameLabel": {
+    "description": "Input label for the display name of a custom app."
+  },
+  "storeCustomRepoLabel": "GitHub repository (optional)",
+  "@storeCustomRepoLabel": {
+    "description": "Input label for the optional upstream GitHub URL of a custom app."
+  },
+  "storeCustomCreate": "Create app",
+  "@storeCustomCreate": {
+    "description": "Submit button inside the Install a custom app dialog."
+  },
+  "storeImportTitle": "Import app configs",
+  "@storeImportTitle": {
+    "description": "Dialog heading for importing an exported app configs bundle."
+  },
+  "storeImportIntro": "Paste a previously exported acasa app configs JSON bundle to restore your .env and Compose stacks.",
+  "@storeImportIntro": {
+    "description": "Helper text inside the Import app configs dialog."
+  },
+  "storeImportAction": "Import bundle",
+  "@storeImportAction": {
+    "description": "Submit button inside the Import app configs dialog."
+  },
+  "storeImportDone": "{count, plural, one {Imported # app configuration.} other {Imported # app configurations.}}",
+  "@storeImportDone": {
+    "description": "Confirmation text shown after importing an app configs bundle.",
+    "placeholders": {
+      "count": {
+        "example": "3"
+      }
+    }
+  },
+  "storeExportCopied": "Config bundle downloaded.",
+  "@storeExportCopied": {
+    "description": "Confirmation text shown after downloading the exported app configs bundle."
+  },
+  "errorAppNotFound": "That app could not be found.",
+  "@errorAppNotFound": {
+    "description": "Error message when an app ID does not exist."
+  },
+  "errorAppAlreadyInstalled": "That app is already installed.",
+  "@errorAppAlreadyInstalled": {
+    "description": "Error message when attempting to install an already installed app."
+  },
+  "errorInvalidAppId": "App ID must use lowercase letters, numbers, and hyphens only.",
+  "@errorInvalidAppId": {
+    "description": "Error message for an invalid custom app ID."
+  },
+  "errorInvalidEnv": "Check the .env syntax. Reserved system variables cannot be overwritten.",
+  "@errorInvalidEnv": {
+    "description": "Error message when .env validation fails."
+  },
+  "errorInvalidCompose": "Check the Docker Compose YAML syntax and try again.",
+  "@errorInvalidCompose": {
+    "description": "Error message when Docker Compose validation fails."
+  },
+  "errorCapabilitiesRequired": "Review and confirm the elevated host capabilities before applying.",
+  "@errorCapabilitiesRequired": {
+    "description": "Error message when custom Compose requires explicit confirmation of elevated capabilities."
+  },
+  "errorNoRollback": "No previous configuration snapshot is available for rollback.",
+  "@errorNoRollback": {
+    "description": "Error message when rollback is requested with no saved snapshot."
+  },
+  "errorInvalidBundle": "That JSON file is not a valid acasa app configs bundle.",
+  "@errorInvalidBundle": {
+    "description": "Error message when importing a malformed config bundle."
   }
 }
