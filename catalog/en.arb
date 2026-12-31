@@ -2551,6 +2551,18 @@
   "@settingsOpenPage": {
     "description": "Button in Settings summary section linking to the dedicated page."
   },
+  "settingsSearch": "Search settings",
+  "@settingsSearch": {
+    "description": "Label and empty text of the search field above the list of settings."
+  },
+  "settingsSearchNothing": "No setting has that name.",
+  "@settingsSearchNothing": {
+    "description": "Below the search field of the settings, when nothing matches."
+  },
+  "settingsBack": "All settings",
+  "@settingsBack": {
+    "description": "Button on a phone that leads from one group of settings back to the list."
+  },
   "settingsRemoteTitle": "Remote Access",
   "@settingsRemoteTitle": {
     "description": "Heading for Remote Access settings section."

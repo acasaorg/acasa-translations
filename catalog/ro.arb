@@ -1669,5 +1669,20 @@
   "@activityMore": {
     "x-author": "ai",
     "x-source": "cd91bb96ff41"
+  },
+  "settingsSearch": "Caută în setări",
+  "@settingsSearch": {
+    "x-author": "ai",
+    "x-source": "255b076dd828"
+  },
+  "settingsSearchNothing": "Nicio setare nu are acest nume.",
+  "@settingsSearchNothing": {
+    "x-author": "ai",
+    "x-source": "2d285b7e9068"
+  },
+  "settingsBack": "Toate setările",
+  "@settingsBack": {
+    "x-author": "ai",
+    "x-source": "04d2e8f940a5"
   }
 }
