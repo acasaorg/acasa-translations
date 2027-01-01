@@ -545,6 +545,50 @@
   "@appWhoText": {
     "description": "Below the switches that say which members may open an app."
   },
+  "undo": "Undo",
+  "@undo": {
+    "description": "A button in a short message. It takes back what just happened."
+  },
+  "homeResetDone": "The home screen is as it was at first.",
+  "@homeResetDone": {
+    "description": "A short message after the arrangement of the home screen was reset. Beside it is the button Undo."
+  },
+  "appInstalled": "{name} is installed.",
+  "@appInstalled": {
+    "description": "A short message after an app was installed.",
+    "placeholders": {
+      "name": {
+        "example": "Jellyfin"
+      }
+    }
+  },
+  "appRemoved": "{name} is uninstalled.",
+  "@appRemoved": {
+    "description": "A short message after an app was uninstalled.",
+    "placeholders": {
+      "name": {
+        "example": "Jellyfin"
+      }
+    }
+  },
+  "appRolledBack": "{name} has its earlier version again.",
+  "@appRolledBack": {
+    "description": "A short message after an app went back to the version before.",
+    "placeholders": {
+      "name": {
+        "example": "Jellyfin"
+      }
+    }
+  },
+  "somethingDeleted": "{name} is deleted.",
+  "@somethingDeleted": {
+    "description": "A short message after a person or a way to send alerts was deleted.",
+    "placeholders": {
+      "name": {
+        "example": "Ion"
+      }
+    }
+  },
   "serverOnline": "Server online",
   "@serverOnline": {
     "description": "At the bottom of the sidebar, beside the version, while this browser is connected to the server."

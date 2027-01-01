@@ -580,6 +580,36 @@
     "x-author": "ai",
     "x-source": "e5bcdd0e92e1"
   },
+  "undo": "Anulează",
+  "@undo": {
+    "x-author": "ai",
+    "x-source": "a8283ade3185"
+  },
+  "homeResetDone": "Ecranul principal este ca la început.",
+  "@homeResetDone": {
+    "x-author": "ai",
+    "x-source": "dbb4623cdecc"
+  },
+  "appInstalled": "{name} este instalată.",
+  "@appInstalled": {
+    "x-author": "ai",
+    "x-source": "c4c86765104b"
+  },
+  "appRemoved": "{name} este dezinstalată.",
+  "@appRemoved": {
+    "x-author": "ai",
+    "x-source": "69e020b30342"
+  },
+  "appRolledBack": "{name} are din nou versiunea anterioară.",
+  "@appRolledBack": {
+    "x-author": "ai",
+    "x-source": "9cf4bb9a0ef2"
+  },
+  "somethingDeleted": "„{name}” a fost șters.",
+  "@somethingDeleted": {
+    "x-author": "ai",
+    "x-source": "b9197fdd64ef"
+  },
   "serverOnline": "Server online",
   "@serverOnline": {
     "x-author": "ai",
