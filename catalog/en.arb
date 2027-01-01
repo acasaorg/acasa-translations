@@ -2702,5 +2702,118 @@
   "errorRemoteProviderUnavailable": "The remote access provider service is not running on this server yet.",
   "@errorRemoteProviderUnavailable": {
     "description": "Error when the provider Unix socket is not available."
+  },
+  "homeUp": "Up for {time}.",
+  "@homeUp": {
+    "description": "On the home screen, after the sentence that all is well. The time is uptimeDays or uptimeHours.",
+    "placeholders": {
+      "time": {
+        "example": "5 days"
+      }
+    }
+  },
+  "uptimeDays": "{days, plural, one {# day} other {# days}}",
+  "@uptimeDays": {
+    "description": "How long the server has been running, when it is a day or more.",
+    "placeholders": {
+      "days": {
+        "example": "5"
+      }
+    }
+  },
+  "uptimeHours": "{hours, plural, =0 {less than an hour} one {# hour} other {# hours}}",
+  "@uptimeHours": {
+    "description": "How long the server has been running, when it is less than a day.",
+    "placeholders": {
+      "hours": {
+        "example": "7"
+      }
+    }
+  },
+  "homeAppsAdd": "Add an app",
+  "@homeAppsAdd": {
+    "description": "Button above the apps on the home screen. It opens the App Store."
+  },
+  "homeLastBackup": "Last backup",
+  "@homeLastBackup": {
+    "description": "Title of a card on the home screen about the newest backup."
+  },
+  "themeSwitch": "Switch between light and dark",
+  "@themeSwitch": {
+    "description": "Button with only an icon, at the top of every page."
+  },
+  "settingsGroupAccount": "Account",
+  "@settingsGroupAccount": {
+    "description": "Heading of the settings about the person, and a button that shows only those."
+  },
+  "settingsGroupSystem": "System",
+  "@settingsGroupSystem": {
+    "description": "Heading of the settings about the server, and a button that shows only those."
+  },
+  "settingsGroupHelp": "Help",
+  "@settingsGroupHelp": {
+    "description": "Heading of the settings that explain something, and a button that shows only those."
+  },
+  "settingsGroups": "Show only",
+  "@settingsGroups": {
+    "description": "For screen readers: the group of buttons that choose which settings are shown."
+  },
+  "settingsAccount": "Your account",
+  "@settingsAccount": {
+    "description": "Title of a row in the settings."
+  },
+  "settingsAccountText": "Your password, and where you are signed in",
+  "@settingsAccountText": {
+    "description": "Below the title \"Your account\" in the settings."
+  },
+  "settingsPeopleText": "{count, plural, one {# person uses this server} other {# people use this server}}",
+  "@settingsPeopleText": {
+    "description": "Below the title \"People\" in the settings.",
+    "placeholders": {
+      "count": {
+        "example": "3"
+      }
+    }
+  },
+  "settingsDisks": "Disks",
+  "@settingsDisks": {
+    "description": "Title of a row in the settings. It leads to the disks of the server."
+  },
+  "settingsChannelsCount": "{count, plural, =0 {Alerts only appear in acasa} one {Alerts also go to # channel} other {Alerts also go to # channels}}",
+  "@settingsChannelsCount": {
+    "description": "Below the title \"Notifications\" in the settings. A channel is for example an email address.",
+    "placeholders": {
+      "count": {
+        "example": "2"
+      }
+    }
+  },
+  "settingsRunning": "Running",
+  "@settingsRunning": {
+    "description": "In the summary of the settings, before the version of acasa."
+  },
+  "settingsLocalAddress": "Local address",
+  "@settingsLocalAddress": {
+    "description": "In the summary of the settings, before the address of the server on the home network."
+  },
+  "settingsUpFor": "Up for",
+  "@settingsUpFor": {
+    "description": "In the summary of the settings, before how long the server has been running."
+  },
+  "settingsNameHelp": "This is the hostname of the device.",
+  "@settingsNameHelp": {
+    "description": "Below the name of the server in the settings."
+  },
+  "settingsThemeHelp": "Only for you, on every device.",
+  "@settingsThemeHelp": {
+    "description": "Below the choice between light and dark colours."
+  },
+  "settingsDefaultThemeHelp": "For everybody who has not chosen colours.",
+  "@settingsDefaultThemeHelp": {
+    "description": "Below the default colours of the server. Only admins see it."
+  },
+  "settingsLanguageHelp": "Only in this browser.",
+  "@settingsLanguageHelp": {
+    "description": "Below the choice of the language."
   }
 }

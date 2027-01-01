@@ -1684,5 +1684,115 @@
   "@settingsBack": {
     "x-author": "ai",
     "x-source": "04d2e8f940a5"
+  },
+  "homeUp": "Funcționează de {time}.",
+  "@homeUp": {
+    "x-author": "ai",
+    "x-source": "1798d3fef3f0"
+  },
+  "uptimeDays": "{days, plural, one {o zi} few {# zile} other {# de zile}}",
+  "@uptimeDays": {
+    "x-author": "ai",
+    "x-source": "0096f49edf5f"
+  },
+  "uptimeHours": "{hours, plural, =0 {mai puțin de o oră} one {o oră} few {# ore} other {# de ore}}",
+  "@uptimeHours": {
+    "x-author": "ai",
+    "x-source": "9a34c7911ca6"
+  },
+  "homeAppsAdd": "Adaugă o aplicație",
+  "@homeAppsAdd": {
+    "x-author": "ai",
+    "x-source": "0338d3742c99"
+  },
+  "homeLastBackup": "Ultimul backup",
+  "@homeLastBackup": {
+    "x-author": "ai",
+    "x-source": "8462b632f3ab"
+  },
+  "themeSwitch": "Schimbă între deschis și închis",
+  "@themeSwitch": {
+    "x-author": "ai",
+    "x-source": "19d8d295e681"
+  },
+  "settingsGroupAccount": "Cont",
+  "@settingsGroupAccount": {
+    "x-author": "ai",
+    "x-source": "7e1b0d5641f2"
+  },
+  "settingsGroupSystem": "Sistem",
+  "@settingsGroupSystem": {
+    "x-author": "ai",
+    "x-source": "6725e7bbcd28"
+  },
+  "settingsGroupHelp": "Ajutor",
+  "@settingsGroupHelp": {
+    "x-author": "ai",
+    "x-source": "b79cac926e0b"
+  },
+  "settingsGroups": "Arată doar",
+  "@settingsGroups": {
+    "x-author": "ai",
+    "x-source": "a8d71c961005"
+  },
+  "settingsAccount": "Contul tău",
+  "@settingsAccount": {
+    "x-author": "ai",
+    "x-source": "dbb5f6371b6a"
+  },
+  "settingsAccountText": "Parola ta și unde ești conectat",
+  "@settingsAccountText": {
+    "x-author": "ai",
+    "x-source": "7dd9c87a46a9"
+  },
+  "settingsPeopleText": "{count, plural, one {# persoană folosește acest server} few {# persoane folosesc acest server} other {# de persoane folosesc acest server}}",
+  "@settingsPeopleText": {
+    "x-author": "ai",
+    "x-source": "59c9a2814652"
+  },
+  "settingsDisks": "Discuri",
+  "@settingsDisks": {
+    "x-author": "ai",
+    "x-source": "7d48657c36cd"
+  },
+  "settingsChannelsCount": "{count, plural, =0 {Alertele apar doar în acasa} one {Alertele ajung și pe # canal} few {Alertele ajung și pe # canale} other {Alertele ajung și pe # de canale}}",
+  "@settingsChannelsCount": {
+    "x-author": "ai",
+    "x-source": "ee06a88b333d"
+  },
+  "settingsRunning": "Rulează",
+  "@settingsRunning": {
+    "x-author": "ai",
+    "x-source": "f4ccae29e1bb"
+  },
+  "settingsLocalAddress": "Adresă locală",
+  "@settingsLocalAddress": {
+    "x-author": "ai",
+    "x-source": "8e0cf9d30891"
+  },
+  "settingsUpFor": "Funcționează de",
+  "@settingsUpFor": {
+    "x-author": "ai",
+    "x-source": "3602a6ca9ff9"
+  },
+  "settingsNameHelp": "Acesta este numele de gazdă al dispozitivului.",
+  "@settingsNameHelp": {
+    "x-author": "ai",
+    "x-source": "e49cda84b445"
+  },
+  "settingsThemeHelp": "Doar pentru tine, pe fiecare dispozitiv.",
+  "@settingsThemeHelp": {
+    "x-author": "ai",
+    "x-source": "d9658ddb5421"
+  },
+  "settingsDefaultThemeHelp": "Pentru toți cei care nu au ales culori.",
+  "@settingsDefaultThemeHelp": {
+    "x-author": "ai",
+    "x-source": "68311501d531"
+  },
+  "settingsLanguageHelp": "Doar în acest browser.",
+  "@settingsLanguageHelp": {
+    "x-author": "ai",
+    "x-source": "9121d6a29cc6"
   }
 }
