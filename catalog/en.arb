@@ -589,6 +589,26 @@
       }
     }
   },
+  "appDetails": "Details",
+  "@appDetails": {
+    "description": "In the menu of an app icon. It opens the page of the app."
+  },
+  "appInstalling": "Installing…",
+  "@appInstalling": {
+    "description": "In place of the button Install, while it works."
+  },
+  "storeDiscover": "Discover",
+  "@storeDiscover": {
+    "description": "The tab beside Installed on the page with the apps. It shows every app that can be installed."
+  },
+  "storeNoneInstalled": "No app is installed yet.",
+  "@storeNoneInstalled": {
+    "description": "On the tab Installed when there is none. Below it, a button leads to all apps."
+  },
+  "storeShowAll": "Show all apps",
+  "@storeShowAll": {
+    "description": "A button below a search for apps that found nothing, and on an empty list of installed apps."
+  },
   "serverOnline": "Server online",
   "@serverOnline": {
     "description": "At the bottom of the sidebar, beside the version, while this browser is connected to the server."

@@ -610,6 +610,31 @@
     "x-author": "ai",
     "x-source": "b9197fdd64ef"
   },
+  "appDetails": "Detalii",
+  "@appDetails": {
+    "x-author": "ai",
+    "x-source": "45989de49fb7"
+  },
+  "appInstalling": "Se instalează…",
+  "@appInstalling": {
+    "x-author": "ai",
+    "x-source": "530bcc355f0a"
+  },
+  "storeDiscover": "Descoperă",
+  "@storeDiscover": {
+    "x-author": "ai",
+    "x-source": "d4a33d5b78bc"
+  },
+  "storeNoneInstalled": "Nicio aplicație nu este instalată încă.",
+  "@storeNoneInstalled": {
+    "x-author": "ai",
+    "x-source": "8b4dac15a494"
+  },
+  "storeShowAll": "Arată toate aplicațiile",
+  "@storeShowAll": {
+    "x-author": "ai",
+    "x-source": "28b366d1f673"
+  },
   "serverOnline": "Server online",
   "@serverOnline": {
     "x-author": "ai",
