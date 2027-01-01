@@ -508,6 +508,14 @@
   "@errorUpdating": {
     "description": "When a change of the admins is refused because an update of acasa is open."
   },
+  "serverOnline": "Server online",
+  "@serverOnline": {
+    "description": "At the bottom of the sidebar, beside the version, while this browser is connected to the server."
+  },
+  "serverOffline": "Server offline",
+  "@serverOffline": {
+    "description": "At the bottom of the sidebar, when this browser has lost the connection to the server."
+  },
   "navStorage": "Storage",
   "@navStorage": {
     "description": "Link to the page with the disks of the server, and its title. Only for admins."

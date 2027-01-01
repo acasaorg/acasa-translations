@@ -540,6 +540,16 @@
     "x-author": "ai",
     "x-source": "494e8333c8f0"
   },
+  "serverOnline": "Server online",
+  "@serverOnline": {
+    "x-author": "ai",
+    "x-source": "ae7534bf9e8f"
+  },
+  "serverOffline": "Server offline",
+  "@serverOffline": {
+    "x-author": "ai",
+    "x-source": "87ba7b35bb43"
+  },
   "navStorage": "Stocare",
   "@navStorage": {
     "x-author": "ai",
