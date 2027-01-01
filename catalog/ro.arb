@@ -550,6 +550,36 @@
     "x-author": "ai",
     "x-source": "9e3856eef37c"
   },
+  "appReady": "Gata de deschis",
+  "@appReady": {
+    "x-author": "ai",
+    "x-source": "fe322672eda1"
+  },
+  "appMore": "Mai multe acțiuni",
+  "@appMore": {
+    "x-author": "ai",
+    "x-source": "f8d46c2570e7"
+  },
+  "appRemoveTitle": "Dezinstalezi {name}?",
+  "@appRemoveTitle": {
+    "x-author": "ai",
+    "x-source": "1725586dc91f"
+  },
+  "appRemoveText": "acasa uită configurarea acestei aplicații, inclusiv valorile introduse de tine. O poți instala din nou, dar trebuie să le introduci din nou.",
+  "@appRemoveText": {
+    "x-author": "ai",
+    "x-source": "26aa74bff448"
+  },
+  "appWhoTitle": "Cine o poate deschide",
+  "@appWhoTitle": {
+    "x-author": "ai",
+    "x-source": "ed1e4dee61be"
+  },
+  "appWhoText": "Administratorii pot deschide orice aplicație.",
+  "@appWhoText": {
+    "x-author": "ai",
+    "x-source": "e5bcdd0e92e1"
+  },
   "serverOnline": "Server online",
   "@serverOnline": {
     "x-author": "ai",

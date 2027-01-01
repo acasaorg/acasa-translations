@@ -516,6 +516,35 @@
   "@appNotRunning": {
     "description": "Beside the button that opens an app, when the app is installed but doesn't run."
   },
+  "appReady": "Ready to open",
+  "@appReady": {
+    "description": "On the page of an app, beside a green dot: the app can be opened."
+  },
+  "appMore": "More actions",
+  "@appMore": {
+    "description": "The button beside Open on the page of an app. It opens a menu, for example to uninstall the app."
+  },
+  "appRemoveTitle": "Uninstall {name}?",
+  "@appRemoveTitle": {
+    "description": "The question before an app is uninstalled.",
+    "placeholders": {
+      "name": {
+        "example": "Jellyfin"
+      }
+    }
+  },
+  "appRemoveText": "acasa forgets the setup of this app, also the values that you entered. You can install it again, but you have to enter them again.",
+  "@appRemoveText": {
+    "description": "The question before an app is uninstalled."
+  },
+  "appWhoTitle": "Who may open it",
+  "@appWhoTitle": {
+    "description": "Above a switch for each member on the page of an app. Only admins see it."
+  },
+  "appWhoText": "Admins may open every app.",
+  "@appWhoText": {
+    "description": "Below the switches that say which members may open an app."
+  },
   "serverOnline": "Server online",
   "@serverOnline": {
     "description": "At the bottom of the sidebar, beside the version, while this browser is connected to the server."
