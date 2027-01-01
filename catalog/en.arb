@@ -508,6 +508,14 @@
   "@errorUpdating": {
     "description": "When a change of the admins is refused because an update of acasa is open."
   },
+  "serverVersionUnknown": "Unknown",
+  "@serverVersionUnknown": {
+    "description": "The version of the server at the bottom of the sidebar, when this browser has never heard it."
+  },
+  "appNotRunning": "Not running",
+  "@appNotRunning": {
+    "description": "Beside the button that opens an app, when the app is installed but doesn't run."
+  },
   "serverOnline": "Server online",
   "@serverOnline": {
     "description": "At the bottom of the sidebar, beside the version, while this browser is connected to the server."
