@@ -1899,5 +1899,150 @@
   "@settingsLanguageHelp": {
     "x-author": "ai",
     "x-source": "9121d6a29cc6"
+  },
+  "storeIntro": "Instalează aplicații verificate cu actualizări testate și revenire sigură.",
+  "@storeIntro": {
+    "x-author": "ai",
+    "x-source": "77f41f1423ab"
+  },
+  "appStartButton": "Pornește",
+  "@appStartButton": {
+    "x-author": "ai",
+    "x-source": "e4bb9f1ece9a"
+  },
+  "appStopButton": "Oprește",
+  "@appStopButton": {
+    "x-author": "ai",
+    "x-source": "cae7d57bc067"
+  },
+  "appStarted": "{name} rulează.",
+  "@appStarted": {
+    "x-author": "ai",
+    "x-source": "428f2e1cc6ba"
+  },
+  "appStopped": "{name} s-a oprit.",
+  "@appStopped": {
+    "x-author": "ai",
+    "x-source": "21b987fed444"
+  },
+  "appRunning": "Rulează",
+  "@appRunning": {
+    "x-author": "ai",
+    "x-source": "f4ccae29e1bb"
+  },
+  "appStateStopped": "Oprită",
+  "@appStateStopped": {
+    "x-author": "ai",
+    "x-source": "1a4f630ac1b6"
+  },
+  "appDockerUnavailable": "Docker nu rulează",
+  "@appDockerUnavailable": {
+    "x-author": "ai",
+    "x-source": "6ff98f8eacb3"
+  },
+  "appDockerUnavailableNotice": "Docker nu rulează pe acest server. Pornește Docker înainte de a instala sau porni aplicații.",
+  "@appDockerUnavailableNotice": {
+    "x-author": "ai",
+    "x-source": "45d9801f3e3e"
+  },
+  "appStatusUnknown": "Stare indisponibilă",
+  "@appStatusUnknown": {
+    "x-author": "ai",
+    "x-source": "7eb5af92e49c"
+  },
+  "errorForbiddenCapabilities": "Această aplicație cere permisiuni pe server pe care acasa nu le permite. Nimic nu a fost instalat sau modificat.",
+  "@errorForbiddenCapabilities": {
+    "x-author": "ai",
+    "x-source": "328de2baa98e"
+  },
+  "errorComposeOverrideNotAllowed": "Suprascrierile Compose personalizate nu sunt disponibile în această versiune de acasa. Nimic nu a fost modificat.",
+  "@errorComposeOverrideNotAllowed": {
+    "x-author": "ai",
+    "x-source": "d9460857bce4"
+  },
+  "errorCustomAppsNotSupported": "Aplicațiile Compose personalizate nu sunt disponibile în această versiune de acasa. Alege o aplicație verificată din magazin.",
+  "@errorCustomAppsNotSupported": {
+    "x-author": "ai",
+    "x-source": "51a59743bcaa"
+  },
+  "errorRollbackNotSupported": "Revenirea la o versiune anterioară a aplicației nu este disponibilă încă. Nimic nu a fost modificat.",
+  "@errorRollbackNotSupported": {
+    "x-author": "ai",
+    "x-source": "9132d75038d7"
+  },
+  "errorDockerUnavailable": "Docker nu rulează pe acest server. Datele aplicațiilor tale sunt intacte. Pornește Docker și încearcă din nou.",
+  "@errorDockerUnavailable": {
+    "x-author": "ai",
+    "x-source": "9fa883132095"
+  },
+  "errorCatalogueUnavailable": "Catalogul semnat de aplicații nu este disponibil acum. Nimic nu a fost instalat. Verifică configurarea serverului și încearcă din nou.",
+  "@errorCatalogueUnavailable": {
+    "x-author": "ai",
+    "x-source": "880754583a22"
+  },
+  "errorCatalogueUntrusted": "Semnătura catalogului de aplicații nu a putut fi verificată, așa că nimic nu a fost instalat. Serverul tău este neschimbat.",
+  "@errorCatalogueUntrusted": {
+    "x-author": "ai",
+    "x-source": "f48f69651db5"
+  },
+  "errorCatalogueExpired": "Catalogul de aplicații este expirat, așa că nimic nu a fost instalat. Verifică ceasul serverului și reîmprospătează catalogul.",
+  "@errorCatalogueExpired": {
+    "x-author": "ai",
+    "x-source": "a122589fca4b"
+  },
+  "errorCatalogueRollback": "Catalogul de aplicații este mai vechi decât unul văzut deja de acest server, așa că nimic nu a fost instalat.",
+  "@errorCatalogueRollback": {
+    "x-author": "ai",
+    "x-source": "37a2078d6670"
+  },
+  "errorVersionBlocked": "Această versiune a aplicației a fost retrasă din cauza unei probleme grave, așa că acasa a refuzat să o pornească.",
+  "@errorVersionBlocked": {
+    "x-author": "ai",
+    "x-source": "42752aadd62e"
+  },
+  "errorVersionMismatch": "Datele existente pentru această aplicație aparțin altei versiuni. Nimic nu a fost suprascris.",
+  "@errorVersionMismatch": {
+    "x-author": "ai",
+    "x-source": "2bf4490d064e"
+  },
+  "errorAppDataDamaged": "Metadatele salvate ale acestei aplicații nu au putut fi citite. Verifică folderul aplicației pe server înainte să încerci din nou.",
+  "@errorAppDataDamaged": {
+    "x-author": "ai",
+    "x-source": "ac4ec343f567"
+  },
+  "errorImagePullFailed": "Imaginea aplicației nu a putut fi descărcată. Nimic nu a fost modificat. Verifică conexiunea la internet a serverului și încearcă din nou.",
+  "@errorImagePullFailed": {
+    "x-author": "ai",
+    "x-source": "89e490b4f539"
+  },
+  "errorContainerStartFailed": "Containerele aplicației nu au putut porni. Datele existente sunt intacte. Verifică jurnalele serverului și încearcă din nou.",
+  "@errorContainerStartFailed": {
+    "x-author": "ai",
+    "x-source": "fef2c0a9e475"
+  },
+  "errorContainerStopFailed": "Containerele aplicației nu au putut fi oprite. Verifică Docker pe server și încearcă din nou.",
+  "@errorContainerStopFailed": {
+    "x-author": "ai",
+    "x-source": "794b9881b271"
+  },
+  "errorContainerRemoveFailed": "Containerele aplicației nu au putut fi eliminate. Datele aplicației sunt intacte. Verifică Docker pe server și încearcă din nou.",
+  "@errorContainerRemoveFailed": {
+    "x-author": "ai",
+    "x-source": "dbe8772a2f6a"
+  },
+  "errorHealthCheckFailed": "Aplicația a pornit, dar nu a răspuns la verificarea de stare la timp. Încearcă din nou peste puțin timp.",
+  "@errorHealthCheckFailed": {
+    "x-author": "ai",
+    "x-source": "f4449bdd4144"
+  },
+  "errorNoAppPorts": "Nu există niciun port intern liber pentru o altă aplicație acum.",
+  "@errorNoAppPorts": {
+    "x-author": "ai",
+    "x-source": "edeba8f4fa40"
+  },
+  "errorUnsupportedAppFeature": "Această aplicație are nevoie de o funcție a serverului care nu este activă încă în această versiune de acasa. Nimic nu a fost instalat.",
+  "@errorUnsupportedAppFeature": {
+    "x-author": "ai",
+    "x-source": "bdd71adb2cfa"
   }
 }

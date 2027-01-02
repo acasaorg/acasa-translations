@@ -2178,7 +2178,7 @@
   "@storeTitle": {
     "description": "Main heading on the App Store page."
   },
-  "storeIntro": "Install community-maintained apps with tested updates and rollback, or run your own Docker Compose stacks.",
+  "storeIntro": "Install curated apps with tested updates and rollback.",
   "@storeIntro": {
     "description": "Subtitle on the App Store page."
   },
@@ -2924,5 +2924,127 @@
   "settingsLanguageHelp": "Only in this browser.",
   "@settingsLanguageHelp": {
     "description": "Below the choice of the language."
+  },
+  "appStartButton": "Start",
+  "@appStartButton": {
+    "description": "Button that starts a stopped app."
+  },
+  "appStopButton": "Stop",
+  "@appStopButton": {
+    "description": "Button that stops a running app."
+  },
+  "appStarted": "{name} is running.",
+  "@appStarted": {
+    "description": "Toast shown after an admin starts an app.",
+    "placeholders": {
+      "name": {
+        "example": "Uptime Kuma"
+      }
+    }
+  },
+  "appStopped": "{name} is stopped.",
+  "@appStopped": {
+    "description": "Toast shown after an admin stops an app.",
+    "placeholders": {
+      "name": {
+        "example": "Uptime Kuma"
+      }
+    }
+  },
+  "appRunning": "Running",
+  "@appRunning": {
+    "description": "Status label for an installed app whose containers are running."
+  },
+  "appStateStopped": "Stopped",
+  "@appStateStopped": {
+    "description": "Status label for an installed app whose containers are stopped."
+  },
+  "appDockerUnavailable": "Docker is not running",
+  "@appDockerUnavailable": {
+    "description": "Short status label when Docker is not reachable on the server."
+  },
+  "appDockerUnavailableNotice": "Docker is not running on this server. Start Docker before installing or starting apps.",
+  "@appDockerUnavailableNotice": {
+    "description": "Inline notice on an app detail page when Docker is unavailable."
+  },
+  "appStatusUnknown": "Status unavailable",
+  "@appStatusUnknown": {
+    "description": "Short status label when acasa-hostd cannot be reached to read app state."
+  },
+  "errorForbiddenCapabilities": "This app asks for host permissions that acasa does not allow. Nothing was installed or changed.",
+  "@errorForbiddenCapabilities": {
+    "description": "Error shown when an app requests privileged mode, host networking, the Docker socket, Linux capabilities, or host devices."
+  },
+  "errorComposeOverrideNotAllowed": "Custom Compose overrides are not available in this version of acasa. Nothing was changed.",
+  "@errorComposeOverrideNotAllowed": {
+    "description": "Error shown when custom Compose overrides are submitted in a curated-only release."
+  },
+  "errorCustomAppsNotSupported": "Custom Compose apps are not available in this version of acasa. Choose a curated app from the store instead.",
+  "@errorCustomAppsNotSupported": {
+    "description": "Error shown when creating or importing a custom Compose app in a curated-only release."
+  },
+  "errorRollbackNotSupported": "App rollback is not available yet. Nothing was changed.",
+  "@errorRollbackNotSupported": {
+    "description": "Error shown when requesting app rollback before quiesced app updates are enabled."
+  },
+  "errorDockerUnavailable": "Docker is not running on this server. Your app data is untouched. Start Docker and try again.",
+  "@errorDockerUnavailable": {
+    "description": "Error shown when an app action fails because Docker is stopped or unreachable."
+  },
+  "errorCatalogueUnavailable": "The signed app catalogue isn't available right now. Nothing was installed. Check the server setup and try again.",
+  "@errorCatalogueUnavailable": {
+    "description": "Error shown when signed catalogue files cannot be loaded during install."
+  },
+  "errorCatalogueUntrusted": "The app catalogue signature could not be verified, so nothing was installed. Your server is unchanged.",
+  "@errorCatalogueUntrusted": {
+    "description": "Error shown when acasa-hostd rejects a catalogue signature or payload digest."
+  },
+  "errorCatalogueExpired": "The app catalogue is out of date, so nothing was installed. Check the server clock and refresh the catalogue.",
+  "@errorCatalogueExpired": {
+    "description": "Error shown when the signed app catalogue has expired."
+  },
+  "errorCatalogueRollback": "The app catalogue is older than one this server has already seen, so nothing was installed.",
+  "@errorCatalogueRollback": {
+    "description": "Error shown when the signed app catalogue sequence number goes backwards."
+  },
+  "errorVersionBlocked": "This app version was withdrawn because of a serious problem, so acasa refused to run it.",
+  "@errorVersionBlocked": {
+    "description": "Error shown when an app version is on the catalogue bad-version blocklist."
+  },
+  "errorVersionMismatch": "Existing data for this app belongs to a different version. Nothing was overwritten.",
+  "@errorVersionMismatch": {
+    "description": "Error shown when reinstalling over retained data from a different app version."
+  },
+  "errorAppDataDamaged": "The saved metadata for this app could not be read. Check the app folder on the server before trying again.",
+  "@errorAppDataDamaged": {
+    "description": "Error shown when acasa-hostd cannot read an app's stored metadata or resolved Compose file."
+  },
+  "errorImagePullFailed": "The app image could not be downloaded. Nothing was changed. Check the server's internet connection and try again.",
+  "@errorImagePullFailed": {
+    "description": "Error shown when pulling container images for an app fails."
+  },
+  "errorContainerStartFailed": "The app containers failed to start. Your existing data is untouched. Check server logs and try again.",
+  "@errorContainerStartFailed": {
+    "description": "Error shown when Compose fails to start an app's containers."
+  },
+  "errorContainerStopFailed": "The app containers could not be stopped. Check Docker on the server and try again.",
+  "@errorContainerStopFailed": {
+    "description": "Error shown when Compose fails to stop an app's containers."
+  },
+  "errorContainerRemoveFailed": "The app containers could not be removed. Your app data is untouched. Check Docker on the server and try again.",
+  "@errorContainerRemoveFailed": {
+    "description": "Error shown when Compose fails to remove an app's containers."
+  },
+  "errorHealthCheckFailed": "The app started, but did not answer its health check in time. Try again in a moment.",
+  "@errorHealthCheckFailed": {
+    "description": "Error shown when an app fails its loopback HTTP health check after starting."
+  },
+  "errorNoAppPorts": "No free internal port is available for another app right now.",
+  "@errorNoAppPorts": {
+    "description": "Error shown when acasa-hostd cannot allocate a loopback port for a new app."
+  },
+  "errorUnsupportedAppFeature": "This app needs a server feature that isn't enabled in this version of acasa yet. Nothing was installed.",
+  "@errorUnsupportedAppFeature": {
+    "description": "Error shown when an app manifest requires a feature not yet supported in this release."
   }
 }
